@@ -120,21 +120,41 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           python -m scripts.persist_daily_state --commit --push
-      - name: Upload complete outputs and logs
+      - name: Prepare compact artifacts against published main
+        id: artifacts
         if: always()
+        run: python -m scripts.prepare_daily_artifacts
+      - name: Upload current diagnostics and publication manifest
+        if: always() && steps.artifacts.outcome == 'success'
         uses: actions/upload-artifact@v4
         with:
-          name: daily-lstm-${{ github.run_id }}-${{ github.run_attempt }}
+          name: daily-lstm-diagnostics-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 7
+          compression-level: 9
+          if-no-files-found: error
+          path: ${{ steps.artifacts.outputs.diagnostics_path }}
+      - name: Preserve unique models and unpublished research
+        if: always() && steps.artifacts.outcome == 'success' && steps.artifacts.outputs.research_files != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-lstm-research-${{ github.run_id }}-${{ github.run_attempt }}
           retention-days: 90
-          if-no-files-found: warn
-          path: |
-            logs/
-            outputs/
-            reports/daily/
-            reports/attempts/
-            reports/latest/
-            data/snapshots/
-            experiments/results/v2/v211/status.json
+          compression-level: 9
+          if-no-files-found: error
+          path: ${{ steps.artifacts.outputs.research_path }}
+      - name: Validate original evidence after a packaging failure
+        id: fallback_artifacts
+        if: always() && steps.artifacts.outcome == 'failure'
+        run: python -m scripts.prepare_daily_artifacts --fallback
+      - name: Preserve validated original evidence without staging
+        if: always() && steps.fallback_artifacts.outcome == 'success' && steps.fallback_artifacts.outputs.fallback_files != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: daily-lstm-uncompacted-fallback-${{ github.run_id }}-${{ github.run_attempt }}
+          retention-days: 90
+          compression-level: 9
+          if-no-files-found: error
+          path: ${{ steps.fallback_artifacts.outputs.fallback_paths }}
       - name: Report complete, waiting or failed
         if: always() && (steps.daily.outcome == 'success' || steps.daily.outcome == 'failure')
         env:
@@ -148,7 +168,8 @@ jobs:
             echo "Pipeline exit code: ${PIPELINE_EXIT:-unavailable} (0 research complete, possibly with an explicitly deferred tracker; 2 waiting; 1 failed)."
             echo "Updated state health: $UPDATED_HEALTH_OUTCOME."
             echo "State persistence: $PERSIST_OUTCOME."
-            echo 'Full outputs and logs are attached as the daily-lstm artifact.'
+            echo 'Artifact policy: current diagnostics 7 days; unique models, scalers and unpublished research 90 days. Exact published copies remain in Git at the manifest commit.'
+            echo 'If packaging failed, inspect the validated 90-day original-evidence fallback step; unsafe sources never bypass validation.'
           } >> "$GITHUB_STEP_SUMMARY"
           python - <<'PY'
           import json

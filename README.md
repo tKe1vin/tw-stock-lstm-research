@@ -104,7 +104,7 @@ python -m scripts.replay_extension_archive --run reports/research_extension/2026
 python -m scripts.replay_extension_archive --run reports/research_extension/2026-11-06 --mode forecast --as-of 2026-11-06
 ```
 
-配對研究的原始預測、價格、情緒、協議及建議以內容雜湊永久壓縮保存於 `data/research_snapshots/`，可逐位元重算投資組合 CSV；這不等於宣稱神經網路重新訓練必然逐位元一致。原始模型訓練檔、權重與日誌在 Actions artifacts 保留 **90 天**。延伸模型另保存本次訓練權重、Scaler、輸入、原始／修正來源及重現驗證。
+配對研究的原始預測、價格、情緒、協議及建議以內容雜湊永久壓縮保存於 `data/research_snapshots/`，可逐位元重算投資組合 CSV；這不等於宣稱神經網路重新訓練必然逐位元一致。唯一的模型權重、Scaler、訓練設定與尚未發布的研究輸出在獨立 Actions research artifact 保留 **90 天**；當次日誌、最新嘗試與檔案清單另以 diagnostics artifact 保留 **7 天**。準備工具只在內容與真正已發布的 `origin/main` blob 或其中可驗證的無損輸入快照逐 byte 相同時省略重複上傳，清單記錄該遠端 commit、路徑與 SHA-256。僅有本機 commit、不確定 push 是否成功或遠端無法確認時，仍保存研究輸出；週末／快取重試不再重複上傳全部歷史報告。一般打包錯誤會先檢查原始檔案路徑，再直接上傳90天保留的 fallback；不需要再複製整份研究資料。Symlink、隱藏環境檔與金鑰不會因此被放行。這不刪除既有 artifacts，也不縮短唯一權重的保存期。延伸模型另保存本次訓練權重、Scaler、輸入、原始／修正來源及重現驗證。
 
 修正現行程式後，舊報告仍嚴格檢查原來源雜湊。上述歷史重播命令在暫存目錄使用固定Git版本，不修改舊manifest、不重訓；需要Git與該歷史commit。新V3使用自身保存模型與外部固定輸入重播。
 
