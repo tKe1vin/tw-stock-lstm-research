@@ -92,6 +92,23 @@ def test_cached_retry_omits_exact_published_history_and_does_not_recollect_stagi
     assert not list((root / OUTPUT / "research").rglob("*.csv"))
 
 
+def test_blocked_publication_preserves_new_tracker_evidence_without_raw_market_caches(repository):
+    root = repository
+    base = "experiments/results/v2/v211"
+    added = {f"{base}/matured_scores.csv": b"new mature label evidence",
+             f"{base}/daily/2026-12-01.csv": b"new original published-time signal",
+             f"{base}/live_nav.csv": b"new portfolio valuation",
+             f"{base}/ledger_integrity.json": b"source binding"}
+    for name, data in added.items():
+        write(root, name, data)
+    write(root, f"{base}/market/prices.csv", b"must not add a raw cache to recovery scope")
+    result = prepare(root)
+    assert result["research_files"] == len(added)
+    for name, data in added.items():
+        assert (root / OUTPUT / "research" / name).read_bytes() == data
+    assert not (root / OUTPUT / "research" / base / "market/prices.csv").exists()
+
+
 def test_local_commit_after_a_failed_push_cannot_omit_unpublished_results(repository):
     root = repository
     published = git(root, "rev-parse", "origin/main").stdout.decode().strip()

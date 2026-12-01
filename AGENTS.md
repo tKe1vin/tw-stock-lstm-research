@@ -9,3 +9,5 @@
 - FinMind's current terms prohibit redistributing provider raw data. Keep new raw responses and full normalized price caches outside Git, public ZIPs and CI artifacts. Publish derived summaries, model artifacts, source hashes and acquisition code instead. See `research/v3/data_contract.md`.
 - Run `python -m pytest -q` for code changes. Run `python -m scripts.verify_models` after reviewed inference-source changes; verify old predictions before explicitly maintaining the bundle manifest.
 - Record actual validation evidence and remaining limitations. Passing unit tests does not certify missing historical source or publication timestamps.
+- After every pushed change, run the affected complete GitHub workflow and verify persisted outputs before reporting the change as operational. Local tests alone are insufficient.
+- Operational delivery must identify the real data/decision/fill dates, actionable versus deferred signals, holdings/cash/risk, costs and later performance versus the proper benchmark. Debugging and green tests are prerequisites, not investment-research results. Keep unavailable execution evidence explicit.

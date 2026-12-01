@@ -14,9 +14,12 @@ from datetime import datetime
 import pandas as pd
 
 from experiments.v2.guard import sha256, snapshot, assert_unchanged
-from experiments.v2.v211 import LIVE, WEIGHT_DIR, score_matured, seal_signals, update_book, write_status
+from experiments.v2.v211 import (
+    LIVE, V211, WEIGHT_DIR, recommendation, rebalance_state,
+    score_matured, seal_signals, update_book, write_status,
+)
 from experiments.v2.v211_market import update_market
-from scripts.common import TZ
+from scripts.common import TZ, current_completed_session
 
 
 def classify_exit(status, report, signal_exists, now):
@@ -81,12 +84,47 @@ def update_recorded_results(now):
 
     if not PRICES.exists():
         return {"book": {"status": "no_prices", "first_fill_completed": False}, "scoring": {"matured_signal_days": 0, "pending_predictions": 0, "matured_today": [], "next_label_end": None}}
+    status_path = V211 / "status.json"
+    if status_path.is_symlink():
+        raise ValueError("Maintenance status cannot be a symlink")
+    status = json.loads(status_path.read_text(encoding="utf-8")) if status_path.exists() else {}
+    if not isinstance(status, dict):
+        raise ValueError("Maintenance status must be an object")
     panel = load_panel(PRICES)
+    last = panel.index.max()
+    if pd.isna(last) or last > current_completed_session(now):
+        raise ValueError("Recorded maintenance prices exceed the latest completed session")
     _one, five, _excess = executable_labels(panel)
     context = (panel, None, None, _one, five, None)
     scored = score_matured(context)
     book = update_book(context)
-    return {"scoring": scored, "book": book, "as_of": str(now.astimezone(TZ).date())}
+    rebalance = rebalance_state(panel, now)
+    # This path also runs directly after midnight, without main()/run(). Keep
+    # the display cutoff in the same generation as its newly matured labels.
+    # Do not carry yesterday's feature-completeness claim onto a newer price day.
+    if not status.get("maintenance_only") and status.get("data"):
+        status["last_prediction_data"] = status["data"]
+    data = {"prices_through": str(last.date()),
+            "price_names_on_last_day": sorted(panel.columns),
+            "context_source": "recorded_market_prices",
+            "tracker_downloads_data": False,
+            "feature_validation_performed": False}
+    status.update({"clock": now.astimezone(TZ).isoformat(), "maintenance_only": True,
+                   "maintenance_updated_at": now.astimezone(TZ).isoformat(),
+                   "data": data, "scoring": scored, "book": book,
+                   "data_updated_through_latest_completed_session": last == current_completed_session(now),
+                   "signal_published": False,
+                   "labels_matured_today": scored.get("matured_today", []),
+                   "scorable_signal_days": scored["matured_signal_days"],
+                   "immature_predictions": scored["pending_predictions"],
+                   "first_fill_completed": bool(book.get("first_fill_completed")),
+                   "next_label_date": scored.get("next_label_end"),
+                   "rebalance_today": rebalance["rebalance_today"], "rebalance": rebalance,
+                   "review": recommendation(scored),
+                   "official_555_replacement": False, "tracker_downloads_data": False})
+    write_status(status)
+    return {"scoring": scored, "book": book, "data": data,
+            "as_of": str(now.astimezone(TZ).date())}
 
 
 def main(clock=None):
@@ -113,6 +151,8 @@ def main(clock=None):
             status = run(now, fetch=report, publication_clock=clock)
         else:
             status = waiting_status(now, report)
+            if recorded.get("data"):
+                status["data"] = recorded["data"]
             status["scoring"] = recorded["scoring"]
             status["book"] = recorded["book"]
             status["first_fill_completed"] = bool(recorded["book"].get("first_fill_completed"))

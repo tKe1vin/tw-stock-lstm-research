@@ -24,7 +24,13 @@ import uuid
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = Path("logs/artifact-staging")  # logs/ is ignored; never collect this subtree.
 OWNED = ("outputs", "reports/daily", "reports/attempts", "reports/latest",
-         "data/snapshots", "experiments/results/v2/v211/status.json")
+         "data/snapshots") + tuple(
+    f"{book}/{name}"
+    for book in ("experiments/results/v2/v211", "research/v211/independent_ledger")
+    for name in ("status.json", "daily", "signal_registry.json", "signal_audit.json",
+                 "matured_scores.csv", "live_fills.csv", "live_nav.csv", "equal_nav.csv",
+                 "live_book.csv", "ledger_integrity.json", "ledger_source_audit.jsonl", "LEDGER_ORIGIN.json")
+)  # Preserve unpublished derived ledger evidence; do not collect market/raw caches.
 MARKER = ".daily-artifact-staging.json"
 SCHEMA = "daily-artifact-staging-v1"
 MAX_ARCHIVE_INPUT_BYTES = 64 * 1024 * 1024
