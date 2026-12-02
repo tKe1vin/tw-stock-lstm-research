@@ -3,154 +3,7 @@
   "error": null,
   "data_updated_through_latest_completed_session": true,
   "data": {
-    "prices_through": "2026-12-01",
-    "price_names_on_last_day": [
-      "2002.TW",
-      "2317.TW",
-      "2330.TW",
-      "2603.TW",
-      "2891.TW",
-      "^TWII"
-    ],
-    "context_source": "recorded_market_prices",
-    "tracker_downloads_data": false,
-    "feature_validation_performed": false
-  },
-  "model_version": "rolling_selected_fold16_window756_carried",
-  "model_sha256": "53a1467fdba66e7f22a45e5f2fbc1cb78fc99825b15d516b3e7153d7bfc28144",
-  "weights_reused": true,
-  "signal": {
-    "publish": true,
-    "reason": "today_close_is_stored",
-    "completed_session": "2026-11-30",
-    "path": "experiments/results/v2/v211/daily/2026-11-30.csv",
-    "created_at": "2026-11-30T17:57:42.434234+08:00",
-    "reread_rows": 5,
-    "planned_execution": "2026-12-01",
-    "forecast_entry_date": "2026-12-01",
-    "scheduled_rebalance_date": "2026-12-04",
-    "trade_eligible": false,
-    "execution_anchor": "2026-11-06",
-    "execution_policy": "exact_previous_session_signal_only; no carry-forward"
-  },
-  "signal_published": false,
-  "rebalance_today": false,
-  "rebalance": {
-    "rebalance_today": false,
-    "reason": "today_not_in_prices",
-    "first_execution": "2026-11-06",
-    "today": "2026-12-02"
-  },
-  "labels_matured_today": [
-    "2026-11-23"
-  ],
-  "scorable_signal_days": 9,
-  "immature_predictions": 25,
-  "scoring": {
-    "matured_signal_days": 9,
-    "pending_predictions": 25,
-    "matured_today": [
-      "2026-11-23"
-    ],
-    "pending_labels": [
-      {
-        "signal": "2026-11-24",
-        "label_end": "2026-12-02"
-      },
-      {
-        "signal": "2026-11-25",
-        "label_end": "2026-12-03"
-      },
-      {
-        "signal": "2026-11-26",
-        "label_end": "2026-12-04"
-      },
-      {
-        "signal": "2026-11-27",
-        "label_end": "2026-12-07"
-      },
-      {
-        "signal": "2026-11-30",
-        "label_end": "2026-12-08"
-      }
-    ],
-    "next_label_end": "2026-12-02",
-    "metrics": {
-      "Direction_Accuracy": 0.5555555555555556,
-      "Balanced_Accuracy": 0.5714285714285714,
-      "True_Positive_Rate": 1.0,
-      "True_Negative_Rate": 0.14285714285714285,
-      "Positive_Rate": 0.9333333333333333,
-      "Up_Rate": 0.4888888888888889,
-      "Prediction_Zero_Rate": 0.0,
-      "Actual_Zero_Rate": 0.044444444444444446,
-      "MAE": 4.698625632210246,
-      "RMSE": 5.805223542940787,
-      "Cross_Section_Spearman": 0.12222222222222218,
-      "Matured_Signal_Days": 9,
-      "Label_Overlap_Sessions": 5
-    }
-  },
-  "book": {
-    "status": "updated",
-    "first_fill_completed": true,
-    "signals": 14,
-    "rebalance_is_every": 5,
-    "prediction_is": "daily",
-    "fill_price": "next_session_close",
-    "sessions": 18,
-    "open_nav": 99695.7883282951,
-    "cash_weight": 0.49471311228926634,
-    "entry_cost": 90.68830922066006
-  },
-  "first_fill_completed": true,
-  "next_label_date": "2026-12-02",
-  "review": {
-    "minimum_matured_signal_days": 60,
-    "matured_signal_days": 9,
-    "ready_for_first_review": false,
-    "recommend_replace_official_555": false,
-    "reason": "60 個重疊的五日標籤只是最低觀察數。程式不能更換正式 555。"
-  },
-  "fetch": {
-    "ready_to_predict": true,
-    "completed_session": "2026-11-30",
-    "clock": "2026-11-30T17:57:36.431577+08:00",
-    "run_started_at": "2026-11-30T17:57:36.431577+08:00",
-    "prices_ready": true,
-    "sentiment_ready": true,
-    "price_source": "yfinance unadjusted Close",
-    "sentiment_source": "cnyes tw_stock + IDEA-CCNL/Erlangshen-Roberta-110M-Sentiment",
-    "calendar": "exchange_calendars XTAI, excluding scripts.common.SPECIAL_MARKET_CLOSURES",
-    "used_previous_day_sentiment": false,
-    "v211_module_downloads": false,
-    "error": null,
-    "price_error": null,
-    "sentiment_error": null,
-    "historical_sentiment_provenance": "retrospective_unverified",
-    "news_provenance_schema_version": 1,
-    "appended_price_dates": [],
-    "appended_sentiment_dates": [],
-    "prices_through": "2026-11-30",
-    "price_sha256": "54dc0037d585cceb8168ca59f82215c2151add3b28f1e39b2c653f8f353b5ed8",
-    "sentiment_through": "2026-11-30",
-    "sentiment_sha256": "ebe517272c6d461435ba09afc95678d9bcf7d077932e21153c94d9e76c6aad39",
-    "gate": "ready",
-    "fetched_at": "2026-11-30T17:57:23.821074+08:00",
-    "fetched_at_kind": "observed_completion",
-    "news_provenance_status": "observed_at_recorded_time",
-    "news_scoring_provenance_status": "resolved_checkpoint_recorded",
-    "news_provenance_path": "/home/runner/work/tw-stock-lstm-research/tw-stock-lstm-research/experiments/results/v2/v211/market/news_cache_provenance.jsonl",
-    "news_available_at": "2026-11-30T17:57:23.312353+08:00",
-    "official_price_changed_since_seed": true,
-    "official_sentiment_changed_since_seed": true,
-    "skipped_download": true
-  },
-  "risk_cap": 0.5,
-  "official_555_replacement": false,
-  "tracker_downloads_data": false,
-  "last_prediction_data": {
-    "prices_through": "2026-11-30",
+    "prices_through": "2026-12-02",
     "price_names_on_last_day": [
       "2002.TW",
       "2317.TW",
@@ -169,7 +22,140 @@
     "context_source": "v211_market",
     "tracker_downloads_data": false
   },
-  "clock": "2026-12-02T11:41:04.331232+08:00",
-  "maintenance_only": true,
-  "maintenance_updated_at": "2026-12-02T11:41:04.331232+08:00"
+  "model_version": "rolling_selected_fold16_window756_carried",
+  "model_sha256": "53a1467fdba66e7f22a45e5f2fbc1cb78fc99825b15d516b3e7153d7bfc28144",
+  "weights_reused": true,
+  "signal": {
+    "publish": true,
+    "reason": "today_close_is_stored",
+    "completed_session": "2026-12-02",
+    "path": "experiments/results/v2/v211/daily/2026-12-02.csv",
+    "created_at": "2026-12-02T15:14:58.764901+08:00",
+    "reread_rows": 5,
+    "planned_execution": "2026-12-03",
+    "forecast_entry_date": "2026-12-03",
+    "scheduled_rebalance_date": "2026-12-04",
+    "trade_eligible": false,
+    "execution_anchor": "2026-11-06",
+    "execution_policy": "exact_previous_session_signal_only; no carry-forward"
+  },
+  "signal_published": true,
+  "rebalance_today": false,
+  "rebalance": {
+    "rebalance_today": false,
+    "reason": "every_5_sessions_from_first_fill",
+    "first_execution": "2026-11-06",
+    "today": "2026-12-02",
+    "required_signal_date": null,
+    "required_signal_present": false,
+    "signal_carry_forward_allowed": false
+  },
+  "labels_matured_today": [
+    "2026-11-24"
+  ],
+  "scorable_signal_days": 10,
+  "immature_predictions": 25,
+  "scoring": {
+    "matured_signal_days": 10,
+    "pending_predictions": 25,
+    "matured_today": [
+      "2026-11-24"
+    ],
+    "pending_labels": [
+      {
+        "signal": "2026-11-25",
+        "label_end": "2026-12-03"
+      },
+      {
+        "signal": "2026-11-26",
+        "label_end": "2026-12-04"
+      },
+      {
+        "signal": "2026-11-27",
+        "label_end": "2026-12-07"
+      },
+      {
+        "signal": "2026-11-30",
+        "label_end": "2026-12-08"
+      },
+      {
+        "signal": "2026-12-02",
+        "label_end": "2026-12-10"
+      }
+    ],
+    "next_label_end": "2026-12-03",
+    "metrics": {
+      "Direction_Accuracy": 0.6,
+      "Balanced_Accuracy": 0.5714285714285714,
+      "True_Positive_Rate": 1.0,
+      "True_Negative_Rate": 0.14285714285714285,
+      "Positive_Rate": 0.94,
+      "Up_Rate": 0.54,
+      "Prediction_Zero_Rate": 0.0,
+      "Actual_Zero_Rate": 0.04,
+      "MAE": 4.5851434960945285,
+      "RMSE": 5.714001601491504,
+      "Cross_Section_Spearman": 0.06999999999999998,
+      "Matured_Signal_Days": 10,
+      "Label_Overlap_Sessions": 5
+    }
+  },
+  "book": {
+    "status": "updated",
+    "first_fill_completed": true,
+    "signals": 15,
+    "rebalance_is_every": 5,
+    "prediction_is": "daily",
+    "fill_price": "next_session_close",
+    "sessions": 19,
+    "open_nav": 99416.4888403093,
+    "cash_weight": 0.4961029533566188,
+    "entry_cost": 90.68830922066006
+  },
+  "first_fill_completed": true,
+  "next_label_date": "2026-12-03",
+  "review": {
+    "minimum_matured_signal_days": 60,
+    "matured_signal_days": 10,
+    "ready_for_first_review": false,
+    "recommend_replace_official_555": false,
+    "reason": "60 個重疊的五日標籤只是最低觀察數。程式不能更換正式 555。"
+  },
+  "fetch": {
+    "ready_to_predict": true,
+    "completed_session": "2026-12-02",
+    "clock": "2026-12-02T15:14:53.766642+08:00",
+    "run_started_at": "2026-12-02T15:14:53.766642+08:00",
+    "prices_ready": true,
+    "sentiment_ready": true,
+    "price_source": "yfinance unadjusted Close",
+    "sentiment_source": "cnyes tw_stock + IDEA-CCNL/Erlangshen-Roberta-110M-Sentiment",
+    "calendar": "exchange_calendars XTAI, excluding scripts.common.SPECIAL_MARKET_CLOSURES",
+    "used_previous_day_sentiment": false,
+    "v211_module_downloads": false,
+    "error": null,
+    "price_error": null,
+    "sentiment_error": null,
+    "historical_sentiment_provenance": "retrospective_unverified",
+    "news_provenance_schema_version": 1,
+    "appended_price_dates": [],
+    "appended_sentiment_dates": [],
+    "prices_through": "2026-12-02",
+    "price_sha256": "991d90854ded8ac60ddb60e6a1856a4bd1c480c3501dcd486493eb07ba2d9c53",
+    "sentiment_through": "2026-12-02",
+    "sentiment_sha256": "166b32060ae30b200228d9aed773dbd519358344a8a3b9d23365acdb351e34d9",
+    "gate": "ready",
+    "fetched_at": "2026-12-02T15:14:45.518739+08:00",
+    "fetched_at_kind": "observed_completion",
+    "news_provenance_status": "observed_at_recorded_time",
+    "news_scoring_provenance_status": "resolved_checkpoint_recorded",
+    "news_provenance_path": "/home/runner/work/tw-stock-lstm-research/tw-stock-lstm-research/experiments/results/v2/v211/market/news_cache_provenance.jsonl",
+    "news_available_at": "2026-12-02T15:14:45.345334+08:00",
+    "official_price_changed_since_seed": true,
+    "official_sentiment_changed_since_seed": true,
+    "skipped_download": true
+  },
+  "risk_cap": 0.5,
+  "official_555_replacement": false,
+  "tracker_downloads_data": false
 }
