@@ -1,0 +1,64 @@
+{
+  "schema": "news-source-quality-disclosure-v1",
+  "data_date": "2026-12-04",
+  "scope": "published_signal_source_disclosure",
+  "status": "incomplete",
+  "source_complete": false,
+  "disclosed_at": "2026-12-04T16:39:00.479912+08:00",
+  "audit_observed_at": "2026-12-04T16:29:45.231849+08:00",
+  "earliest_published_decision_at": "2026-12-04T16:27:09.606622+08:00",
+  "published_source_commit": "b5aa5b77ab9e155e7d7670101bdd82159cbeeb76",
+  "published_run_url": "https://github.com/tKe1vin/tw-stock-lstm-research/actions/runs/47297173396",
+  "evidence_path": "reports/source_quality/2026-12-04/metadata_evidence.json",
+  "evidence_sha256": "04e2c37b1485f9f732f1f003e7f1b64e437462362acb967a8b2f9e218cf593e6",
+  "reason": "provider_per_page_smaller_than_requested_limit_false_completion",
+  "requested_limit": 50,
+  "provider_per_page": 30,
+  "observed_total": 44,
+  "omitted_article_count": 14,
+  "omitted_publication_range": [
+    "2026-12-04T05:10:03+08:00",
+    "2026-12-04T09:54:54+08:00"
+  ],
+  "recorded_article_timing_checks_pass": true,
+  "timing_evidence_sha256": "0d7be436515dec7873b29070fbf718fe39d70deba09bfcfd403d75e30988709f",
+  "by_ticker": {
+    "2330.TW": {
+      "saved_news_count": 1,
+      "saved_sentiment": 0.9772,
+      "saved_source_status": "observed_article",
+      "coverage_interpretation": "observed_sample_only"
+    },
+    "2317.TW": {
+      "saved_news_count": 1,
+      "saved_sentiment": 0.9948,
+      "saved_source_status": "observed_article",
+      "coverage_interpretation": "observed_sample_only"
+    },
+    "2603.TW": {
+      "saved_news_count": 0,
+      "saved_sentiment": 0.0,
+      "saved_source_status": "verified_no_matching_article",
+      "coverage_interpretation": "absence_not_certified"
+    },
+    "2002.TW": {
+      "saved_news_count": 0,
+      "saved_sentiment": 0.0,
+      "saved_source_status": "verified_no_matching_article",
+      "coverage_interpretation": "absence_not_certified"
+    },
+    "2891.TW": {
+      "saved_news_count": 0,
+      "saved_sentiment": 0.0,
+      "saved_source_status": "verified_no_matching_article",
+      "coverage_interpretation": "absence_not_certified"
+    }
+  },
+  "historical_pagination_without_page_evidence": "unverified",
+  "historical_availability_certified": false,
+  "canonical_data_modified_by_disclosure": false,
+  "published_fills_use_previous_signal": true,
+  "current_signal_has_no_fill": true,
+  "action": "preserve_published_values_and_disclose_source_completeness_gap",
+  "retroactive_signal_or_score_repair": false
+}

@@ -9,6 +9,7 @@ import pytest
 
 from experiments.v2 import v211_market as market
 from scripts import news_update, update_market_data as snapshots
+from scripts import news_acquisition_v2 as acquisition
 from scripts.common import TZ
 
 
@@ -146,7 +147,7 @@ def test_shared_snapshot_updates_once_and_keeps_official_fixtures(ledger, monkey
         calls.append(now)
         return market.inspect_market(now)
 
-    monkeypatch.setattr(market, "update_market", update)
+    monkeypatch.setattr(acquisition, "update_market_v2", update)
     report = snapshots.build_snapshot(datetime(2026, 11, 6, 17, 37, tzinfo=TZ))
     folder = snapshots.snapshot_dir("2026-11-06")
     assert len(calls) == 1
@@ -166,7 +167,7 @@ def test_read_only_snapshot_does_not_create_any_files(ledger, monkeypatch):
     def forbidden(*args, **kwargs):
         raise AssertionError("read-only inspection attempted an update")
 
-    monkeypatch.setattr(market, "update_market", forbidden)
+    monkeypatch.setattr(acquisition, "update_market_v2", forbidden)
     report = snapshots.build_snapshot(datetime(2026, 11, 6, 17, 37, tzinfo=TZ), allow_download=False)
     after = {path.relative_to(ledger["MARKET_DIR"].parents[2]): path.read_bytes()
              for path in ledger["MARKET_DIR"].parents[2].rglob("*") if path.is_file()}
@@ -180,10 +181,10 @@ def test_price_success_is_available_when_news_fetch_fails(ledger, monkeypatch):
     _calendar(monkeypatch, "2026-11-09")
     pd.concat([_prices("2026-11-06"), _prices("2026-11-09")]).to_csv(market.PRICES, index=False)
 
-    def fetch(day):
+    def fetch(*args, **kwargs):
         raise RuntimeError("news unavailable")
 
-    monkeypatch.setattr(news_update, "fetch_day", fetch)
+    monkeypatch.setattr(acquisition, "extend_sentiment_v2", fetch)
     report = snapshots.build_snapshot(datetime(2026, 11, 9, 17, 37, tzinfo=TZ))
     folder = snapshots.snapshot_dir("2026-11-09")
     assert report["prices_ready"] is True

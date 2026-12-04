@@ -120,6 +120,10 @@ def market_clock(root, now):
             details[filename]["source_evidence_ready"] = bool(ready)
             details["waiting"] |= not ready
     details["waiting_note"] = "Missing current-session data can be retried; unknown news is not certified as neutral."
+    from scripts.news_source_quality import session_source_quality
+    quality = session_source_quality(root, details["sentiment.csv"]["through"], now)
+    details["news_source_quality"] = quality
+    details["waiting"] |= quality["source_complete"] is False
     return details
 
 
@@ -166,8 +170,14 @@ def latest_research(root, now, profile):
     if profile == "core":
         from scripts.common import current_completed_session
         waiting |= parsed < pd.Timestamp(current_completed_session(now))
+    from scripts.news_source_quality import retained_previous_session, session_source_quality
+    from scripts.news_pagination_contract import FIRST_SIGNAL_SESSION
+    previous = retained_previous_session(root, day) if profile == "dashboard" and day >= FIRST_SIGNAL_SESSION else None
+    quality = session_source_quality(root, day, now, previous_session=previous)
+    waiting |= quality["source_complete"] is False
     return {"as_of_date": day, "saved_run_date": state.get("run_date"), "status": state.get("status"),
             "research_status": state.get("research_status"), "waiting": bool(waiting),
+            "news_source_quality": quality,
             "paired_outputs": len(manifest["outputs_sha256"]), "retained_input_archives": len(manifest["inputs"]),
             "note": "The actual retry date may be newer than this preserved completed research report."}
 

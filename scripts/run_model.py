@@ -224,10 +224,23 @@ def _price_file_ready(path: Path, completed: pd.Timestamp) -> tuple[bool, str]:
     return True, "ready"
 
 
-def _sentiment_file_ready(path: Path, completed: pd.Timestamp) -> tuple[bool, str]:
+def _new_acquisition_ready(completed, now=None, *, coverage_path=None, feature_rows=None):
+    from scripts.news_pagination_contract import FIRST_SIGNAL_SESSION
+
+    if str(pd.Timestamp(completed).date()) < FIRST_SIGNAL_SESSION:
+        return True, "legacy_source_not_recertified"
+    from scripts.news_source_quality import session_source_quality
+
+    quality = session_source_quality(ROOT, str(pd.Timestamp(completed).date()), now,
+                                     coverage_path=coverage_path, feature_rows=feature_rows)
+    return (True, "validated_complete_pagination") if quality["source_complete"] is True else (
+        False, "news_pagination_unverified: " + str(quality.get("reason")))
+
+
+def _sentiment_file_ready(path: Path, completed: pd.Timestamp, now=None) -> tuple[bool, str]:
     if not path.exists():
         return False, "sentiment_snapshot_missing"
-    frame = pd.read_csv(path)
+    frame = pd.read_csv(path, float_precision="round_trip")
     if not {"Date", "ticker", "Daily_Sentiment"}.issubset(frame.columns):
         return False, "sentiment_columns_missing"
     frame["Date"] = pd.to_datetime(frame.Date).dt.normalize()
@@ -253,7 +266,8 @@ def _sentiment_file_ready(path: Path, completed: pd.Timestamp) -> tuple[bool, st
                 return False, "sentiment_provenance_invalid"
         else:
             return False, "sentiment_provenance_invalid"
-    return True, "ready"
+    ready, reason = _new_acquisition_ready(completed, now, feature_rows=day.fillna("").to_dict("records"))
+    return (True, "ready") if ready else (False, reason)
 
 
 def _price_snapshot(completed: pd.Timestamp) -> tuple[Path | None, str]:
@@ -262,9 +276,9 @@ def _price_snapshot(completed: pd.Timestamp) -> tuple[Path | None, str]:
     return (path if ready else None), reason
 
 
-def _sentiment_snapshot(completed: pd.Timestamp) -> tuple[Path | None, str]:
+def _sentiment_snapshot(completed: pd.Timestamp, now=None) -> tuple[Path | None, str]:
     path = ROOT / "data" / "snapshots" / str(completed.date()) / "sentiment.csv"
-    ready, reason = _sentiment_file_ready(path, completed)
+    ready, reason = _sentiment_file_ready(path, completed, now)
     return (path if ready else None), reason
 
 
@@ -291,7 +305,7 @@ def inspect_model(model: str, now=None, fixture: str = "") -> dict:
             payload["completed_session"] = str(completed.date())
         elif model in {"444", "555"}:
             price, price_reason = _price_snapshot(completed)
-            sentiment, sent_reason = _sentiment_snapshot(completed) if model == "555" else (None, "not_used")
+            sentiment, sent_reason = _sentiment_snapshot(completed, now) if model == "555" else (None, "not_used")
             price_ready, sent_ready = price is not None, model == "444" or sentiment is not None
         else:
             ledger = ROOT / "experiments" / "results" / "v2" / "v211"
@@ -299,7 +313,10 @@ def inspect_model(model: str, now=None, fixture: str = "") -> dict:
                 ledger = ROOT / "research" / "v211" / "independent_ledger"
             price, sentiment = ledger / "market" / "prices.csv", ledger / "market" / "sentiment.csv"
             price_ready, price_reason = _price_file_ready(price, completed)
-            sent_ready, sent_reason = _sentiment_file_ready(sentiment, completed)
+            sent_ready, sent_reason = _sentiment_file_ready(sentiment, completed, now)
+            if sent_ready:
+                sent_ready, sent_reason = _new_acquisition_ready(completed, now,
+                                          coverage_path=ledger / "market/news_scan_coverage.json")
             weights = ROOT / "experiments" / "results" / "v2" / "v211" / "weights"
             digest = sha256(weights / "weights.npz")
             card = json.loads((weights / "model_card.json").read_text(encoding="utf-8"))
@@ -362,7 +379,7 @@ def run_notebook(kind: str, mode: str, fixture: str = "") -> int:
     else:
         price, price_reason = _price_snapshot(completed)
         if kind == "555":
-            feature, feature_reason = _sentiment_snapshot(completed)
+            feature, feature_reason = _sentiment_snapshot(completed, now)
         output_name = str(_output_day(today, completed).date())
     ready = price is not None and (kind == "444" or feature is not None)
     payload = {
@@ -564,6 +581,8 @@ def run_555_v2(mode: str) -> int:
         print(json.dumps(payload, ensure_ascii=False), flush=True)
         return 2
     ready, reason = prediction_gate(pd.read_csv(PRICES), pd.read_csv(SENTIMENT), completed)
+    if ready:
+        ready, reason = _new_acquisition_ready(completed, now)
     if not ready:
         payload["reason"] = reason
         _write_status("555_v2", today, payload)

@@ -142,7 +142,16 @@ def test_saved_evidence_checks_do_not_import_training_fetch_or_write_files(monke
     result = health.evaluate(profile="dashboard")
     # A production-only test environment need not install the optional UI. All
     # retained checks must still run; environment availability is separately visible.
-    assert all(item["status"] == "pass" for item in result["checks"] if item["name"] != "environment")
+    from scripts.news_source_quality import read_disclosure
+    day = json.loads((root / "reports/latest/four_systems.json").read_text())["as_of_date"]
+    incomplete = (read_disclosure(root, day) or {}).get("source_complete") is False
+    for item in result["checks"]:
+        if item["name"] == "environment":
+            continue
+        assert item["status"] == ("waiting" if incomplete and item["name"] == "latest_research" else "pass")
+    if incomplete:
+        latest = next(item for item in result["checks"] if item["name"] == "latest_research")
+        assert latest["details"]["news_source_quality"]["status"] == "incomplete"
     assert snapshot() == before
 
 

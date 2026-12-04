@@ -97,6 +97,8 @@ def allowed_path(name: str) -> bool:
                 and parts[1].endswith(".csv") and bool(DATE.fullmatch(parts[1][:-4]))
             )
     parts = path.parts
+    if len(parts) == 4 and parts[:2] == ("reports", "source_quality") and DATE.fullmatch(parts[2]):
+        return parts[3] in {"metadata_evidence.json", "status.json", "summary.md"}
     if len(parts) == 4 and parts[:2] == ("reports", "attempts") and DATE.fullmatch(parts[2]):
         return (parts[3] == "summary.md" or bool(re.fullmatch(
             r"[0-9]{8}T[0-9]{12}\+0800_[0-9a-f]{16}\.json", parts[3])))
@@ -158,6 +160,19 @@ def validate_state(root: Path, immutable: dict[str, str] | None = None, *, basel
         prior = git(root, "show", f"{baseline_ref}:{name}").stdout
         if path.is_symlink() or not path.is_file() or path.read_bytes() != prior:
             raise ValueError(f"Published daily attempt changed or missing: {name}")
+    disclosures = git(root, "ls-tree", "-r", "--name-only", "-z", baseline_ref, "--", "reports/source_quality/")
+    for raw in disclosures.stdout.split(b"\0"):
+        if not raw:
+            continue
+        name = raw.decode("utf-8")
+        path = root / name
+        prior = git(root, "show", f"{baseline_ref}:{name}").stdout
+        if path.is_symlink() or not path.is_file() or path.read_bytes() != prior:
+            raise ValueError(f"Published source-quality disclosure changed or missing: {name}")
+    from scripts.news_source_quality import read_disclosure
+    for folder in (root / "reports/source_quality").glob("????-??-??"):
+        if folder.is_symlink() or read_disclosure(root, folder.name) is None:
+            raise ValueError("Incomplete or unsafe source-quality disclosure")
     for book in BOOK_ROOTS:
         base = root / book
         from scripts.ledger_integrity import validate_ledger_sources

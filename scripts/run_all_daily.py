@@ -207,6 +207,12 @@ def _completed_model(model: str, session: str, run_date: str) -> dict | None:
     """Only skip successful model exports, never the V2.11 fill/label maintenance."""
     if model == "v211":
         return None
+    if model in {"555", "555_v2"}:
+        from scripts.news_pagination_contract import FIRST_SIGNAL_SESSION
+        if session >= FIRST_SIGNAL_SESSION:
+            from scripts.news_source_quality import session_source_quality
+            if session_source_quality(ROOT, session)["source_complete"] is not True:
+                return None
     folder = ROOT / "outputs" / model / session
     if not (folder / "status.json").exists():
         folder = ROOT / "outputs" / model / run_date  # Legacy calendar-keyed exports.
@@ -278,7 +284,7 @@ def main(argv=None, now=None) -> int:
                "delayed_run": session != run_date, "mode": args.mode, "steps": {}}
     if args.mode == "check":
         from scripts.run_model import inspect_model
-        from experiments.v2.v211_market import inspect_market
+        from scripts.news_acquisition_v2 import inspect_market_v2 as inspect_market
         summary["market"] = inspect_market(now)
         for model in ORDER:
             summary["steps"][model] = inspect_model(model, now=now)

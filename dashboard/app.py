@@ -183,7 +183,16 @@ def daily():
     if status.get("status") != "complete":
         st.info("四系統狀態仍為部分完成：延遲V2.11只維護既有紀錄，沒有補造過去前瞻訊號。444／555的研究已分開呈現。")
     news = status.get("news", {})
-    st.write(f"新聞來源掃描至 **{news.get('calendar_scan_through') or '未提供'}**；資料日完整掃描：**{'是' if news.get('signal_session_scan_complete') else '否'}**。")
+    from dashboard.source_quality import SourceQualityError, load_source_quality
+    try:
+        correction = load_source_quality(status.get("as_of_date")) if status.get("as_of_date") else None
+        completeness = ("不完整（已確認漏頁）" if correction else
+                        "完整（分頁證據已驗證）" if news.get("source_completeness") == "complete"
+                        and news.get("pagination_complete") is True else "未提供獨立分頁認證")
+    except (SourceQualityError, OSError):
+        completeness = "更正側錄無法驗證"
+    st.write(f"新聞來源掃描至 **{news.get('calendar_scan_through') or '未提供'}**；資料日來源完整性：**{completeness}**。")
+    st.caption(f"原保存掃描完成標記：{'是' if news.get('signal_session_scan_complete') else '否'}；標記本身不證明所有來源頁面已取得。")
     st.caption(f"實際完成時間：{news.get('completed_at') or '未提供'}。舊新聞不因現在取得而被認證為當時已可用。")
     cols = st.columns(3)
     for col, key, label in zip(cols, ("444", "555", "attempts"), ("444累積日誌", "555累積日誌", "實際執行紀錄")):
@@ -347,6 +356,8 @@ def main():
         if st.button("重新讀取保存報告", width="stretch"):
             st.rerun()
         st.page_link("https://github.com/tKe1vin/tw-stock-lstm-research", label="GitHub完整專案", icon="↗️")
+    from dashboard.source_quality import render_source_quality
+    render_source_quality(root=ROOT)
     if page == "專案總覽":
         project_overview()
     elif page == "模型與結果":

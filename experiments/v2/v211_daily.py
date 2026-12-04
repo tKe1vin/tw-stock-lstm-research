@@ -18,7 +18,7 @@ from experiments.v2.v211 import (
     LIVE, V211, WEIGHT_DIR, recommendation, rebalance_state,
     score_matured, seal_signals, update_book, write_status,
 )
-from experiments.v2.v211_market import update_market
+from scripts.news_acquisition_v2 import update_market_v2 as update_market
 from scripts.common import TZ, current_completed_session
 
 
@@ -136,7 +136,7 @@ def main(clock=None):
         before_hash = sha256(weights)
         now = clock()
         if os.environ.get("TW_LSTM_SKIP_MARKET_UPDATE") == "1":
-            from experiments.v2.v211_market import inspect_market
+            from scripts.news_acquisition_v2 import inspect_market_v2 as inspect_market
             report = inspect_market(now)
             report["skipped_download"] = True
         else:

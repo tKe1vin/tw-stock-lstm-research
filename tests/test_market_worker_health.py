@@ -13,6 +13,7 @@ import pytest
 from experiments.v2 import v211_daily
 from experiments.v2 import v211_market as market
 from scripts import update_market_data as snapshots
+from scripts import news_acquisition_v2 as acquisition
 
 
 NOW = datetime.fromisoformat("2026-11-09T17:37:00+08:00")
@@ -219,7 +220,7 @@ def test_worker_entry_only_updates_canonical_sources_and_transports_its_report(t
     report_file = tmp_path / "report.json"
     calls = []
     report = {"completed_session": "2026-11-09", "ready_to_predict": False}
-    monkeypatch.setattr(market, "update_market", lambda now: calls.append(now) or report)
+    monkeypatch.setattr(acquisition, "update_market_v2", lambda now: calls.append(now) or report)
     monkeypatch.setattr(snapshots, "build_snapshot", lambda *a, **k: pytest.fail("worker cannot materialize snapshots"))
     assert snapshots.main(["--worker", "--started-at", NOW.isoformat(), "--report-file", str(report_file)]) == 0
     assert calls == [NOW]

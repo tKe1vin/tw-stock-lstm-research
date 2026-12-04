@@ -1,0 +1,159 @@
+{
+  "schema": "news-pagination-disclosure-evidence-v1",
+  "data_date": "2026-12-04",
+  "source_commit": "b5aa5b77ab9e155e7d7670101bdd82159cbeeb76",
+  "published_run_url": "https://github.com/tKe1vin/tw-stock-lstm-research/actions/runs/47297173396",
+  "read_only": true,
+  "canonical_data_mutated": false,
+  "article_fulltext_requested": false,
+  "disclosure_recorded_at": "2026-12-04T16:39:00.479912+08:00",
+  "metadata_audit_sha256": "f4cfe7c1eee76156f348c2852338c596f4e494b128fa028d691f7e70595a23ce",
+  "timing_audit_sha256": "0d7be436515dec7873b29070fbf718fe39d70deba09bfcfd403d75e30988709f",
+  "timing_audit_checked_at": "2026-12-04T16:31:28.261117+08:00",
+  "earliest_published_decision_at": "2026-12-04T16:27:09.606622+08:00",
+  "recorded_article_timing_checks_pass": true,
+  "endpoint": "https://api.cnyes.com/media/api/v1/newslist/category/tw_stock",
+  "pages": [
+    {
+      "page": 1,
+      "query": {
+        "limit": 50,
+        "page": 1,
+        "startAt": 1796313600,
+        "endAt": 1796399999
+      },
+      "started_at": "2026-12-04T16:29:43.471787+08:00",
+      "observed_at": "2026-12-04T16:29:44.466797+08:00",
+      "status": 200,
+      "response_sha256": "53b4c4e9b82f22d23172a25c99dc6c65c2f371ea6c36e33bb732128a1eda434c",
+      "items_metadata": {
+        "total": 44,
+        "per_page": 30,
+        "current_page": 1,
+        "last_page": 2,
+        "next_page_url": "/media/api/v1/newslist/category/tw_stock?page=2",
+        "prev_page_url": null,
+        "from": 1,
+        "to": 30
+      },
+      "returned_count": 30
+    },
+    {
+      "page": 2,
+      "query": {
+        "limit": 50,
+        "page": 2,
+        "startAt": 1796313600,
+        "endAt": 1796399999
+      },
+      "started_at": "2026-12-04T16:29:44.468499+08:00",
+      "observed_at": "2026-12-04T16:29:45.231849+08:00",
+      "status": 200,
+      "response_sha256": "6e3e2a9cd42d1371044b2c8d5a7b9be4e16fb12bbdcaef7e1b9c8c448e5b4667",
+      "items_metadata": {
+        "total": 44,
+        "per_page": 30,
+        "current_page": 2,
+        "last_page": 2,
+        "next_page_url": null,
+        "prev_page_url": "/media/api/v1/newslist/category/tw_stock?page=1",
+        "from": 31,
+        "to": 44
+      },
+      "returned_count": 14
+    }
+  ],
+  "omitted_articles": [
+    {
+      "news_id": "6680118",
+      "publish_at": "2026-12-04T09:54:54+08:00"
+    },
+    {
+      "news_id": "6680103",
+      "publish_at": "2026-12-04T09:36:01+08:00"
+    },
+    {
+      "news_id": "6680092",
+      "publish_at": "2026-12-04T09:31:32+08:00"
+    },
+    {
+      "news_id": "6680039",
+      "publish_at": "2026-12-04T08:55:27+08:00"
+    },
+    {
+      "news_id": "6680030",
+      "publish_at": "2026-12-04T08:48:37+08:00"
+    },
+    {
+      "news_id": "6680001",
+      "publish_at": "2026-12-04T08:40:05+08:00"
+    },
+    {
+      "news_id": "6680000",
+      "publish_at": "2026-12-04T08:10:56+08:00"
+    },
+    {
+      "news_id": "6679999",
+      "publish_at": "2026-12-04T08:10:54+08:00"
+    },
+    {
+      "news_id": "6679998",
+      "publish_at": "2026-12-04T08:10:53+08:00"
+    },
+    {
+      "news_id": "6679997",
+      "publish_at": "2026-12-04T08:10:51+08:00"
+    },
+    {
+      "news_id": "6679996",
+      "publish_at": "2026-12-04T08:10:39+08:00"
+    },
+    {
+      "news_id": "6679973",
+      "publish_at": "2026-12-04T07:55:10+08:00"
+    },
+    {
+      "news_id": "6679972",
+      "publish_at": "2026-12-04T07:55:09+08:00"
+    },
+    {
+      "news_id": "6679783",
+      "publish_at": "2026-12-04T05:10:03+08:00"
+    }
+  ],
+  "recorded_tickers": [
+    {
+      "ticker": "2330.TW",
+      "news_count": 1.0,
+      "saved_sentiment": 0.9772,
+      "saved_source_status": "observed_article"
+    },
+    {
+      "ticker": "2317.TW",
+      "news_count": 1.0,
+      "saved_sentiment": 0.9948,
+      "saved_source_status": "observed_article"
+    },
+    {
+      "ticker": "2603.TW",
+      "news_count": 0.0,
+      "saved_sentiment": 0.0,
+      "saved_source_status": "verified_no_matching_article"
+    },
+    {
+      "ticker": "2002.TW",
+      "news_count": 0.0,
+      "saved_sentiment": 0.0,
+      "saved_source_status": "verified_no_matching_article"
+    },
+    {
+      "ticker": "2891.TW",
+      "news_count": 0.0,
+      "saved_sentiment": 0.0,
+      "saved_source_status": "verified_no_matching_article"
+    }
+  ],
+  "published_fills_use_previous_signal": true,
+  "current_signal_has_no_fill": true,
+  "preservation": "No published signal, score, source cache, daily report, fill, weights, model card, or frozen source binding was rewritten by this disclosure."
+}

@@ -186,6 +186,13 @@ jobs:
                   attempt = (run.get('reports') or {}).get('attempt_journal')
                   if attempt:
                       output.write(f"\nPermanent attempt journal: `{attempt}`.\n")
+                  from scripts.news_source_quality import session_source_quality
+                  quality = session_source_quality(Path('.'), run.get('completed_session'))
+                  output.write(f"\nNews source completeness: **{quality['status']}** for {quality['data_date']}.\n")
+                  if quality.get('source_complete') is False:
+                      output.write('\nSource-quality warning: completed execution does not certify complete news coverage. Published values were preserved; inspect the retained source-quality evidence.\n')
+                  elif quality.get('source_complete') is None:
+                      output.write('\nLegacy pagination has not been retroactively certified.\n')
           PY
           if [[ "$UPDATED_HEALTH_OUTCOME" != 'success' ]]; then
             echo 'Updated state failed its health contract and was not published. Inspect the updated health check and attached outputs before retrying.'

@@ -75,6 +75,33 @@ def notebook(root, model, price_hash="same", day=DAY):
     return native
 
 
+def test_new_news_waiting_cannot_publish_a_paired_fallback_from_neutral_rows(root, monkeypatch):
+    import sys
+    from scripts import paired_delivery
+
+    day = "2026-12-07"
+    monkeypatch.setattr(sys.modules[__name__], "DAY", day)
+    native = notebook(root, "444", day=day)
+    recommendation = pd.read_csv(native / "next_day_recommendation.csv")
+    recommendation["Target_Date"] = "2026-12-08"
+    recommendation.to_csv(native / "next_day_recommendation.csv", index=False)
+    (native / "test_predictions.csv").write_text("saved core predictions")
+    market = root / "experiments/results/v2/v211/market"
+    market.mkdir(parents=True)
+    pd.DataFrame([{"Date": day, "ticker": ticker, "Close": 100} for ticker in [*TICKERS, "^TWII"]]).to_csv(market / "prices.csv", index=False)
+    pd.DataFrame([{"Date": day, "ticker": ticker, "Daily_Sentiment": 0,
+                   "News_Count": 0, "Latest_News_Timestamp": "", "Source_Status": "verified_no_matching_article",
+                   "Scoring_Model": "neutral_no_news"} for ticker in TICKERS]).to_csv(market / "sentiment.csv", index=False)
+    monkeypatch.setattr(paired_delivery, "build_paired_report",
+                        lambda *a, **k: pytest.fail("Unverified news escaped through the paired fallback"))
+    run = summary({"444": "success", "555": "waiting", "555_v2": "waiting", "v211": "waiting"})
+    run["started"] = "2026-12-07T16:00:00+08:00"
+    report = daily_reports.build_reports(run, day)
+    assert report["primary_research"] == {"status": "waiting", "reason": "news_pagination_unverified"}
+    assert report["research_status"] == "partial"
+    assert not (root / "reports/daily" / day / "paired/555_next_day_recommendation.csv").exists()
+
+
 def test_partial_preserves_previous_results_and_marks_currentness(root):
     save_json(root / "reports/latest/four_systems.json", {
         "as_of_date": "2026-11-05", "status": "complete",

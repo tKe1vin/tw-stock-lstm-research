@@ -105,7 +105,7 @@ def _news_summary(day: str) -> dict:
     sessions = coverage.get("signal_sessions") or {}
     observed = sessions.get(day) or {}
     latest = max(calendar, default=None)
-    return {
+    result = {
         "provider": "cnyes",
         "calendar_scan_through": latest,
         "signal_session": day,
@@ -117,6 +117,20 @@ def _news_summary(day: str) -> dict:
         "article_text_included": False,
         "historical_availability_retroactively_certified": False,
     }
+    from scripts.news_source_quality import session_source_quality
+    quality = session_source_quality(ROOT, day)
+    result["source_completeness"] = quality["status"]
+    result["source_complete"] = quality["source_complete"]
+    if quality["source_complete"] is False:
+        result["signal_session_scan_complete"] = False
+        result["source_quality_reason"] = quality.get("reason")
+    if quality["status"] == "complete":
+        scan = coverage.get("acquisition_v2_scans", {}).get(observed.get("acquisition_scan_id"), {})
+        source_days = scan.get("calendar_days", {})
+        result.update(calendar_scan_through=max(source_days, default=None),
+                      articles_on_signal_calendar_day=(source_days.get(day) or {}).get("articles"),
+                      pagination_complete=True, source_contract=observed.get("source_contract"))
+    return result
 
 
 def _attempt_path(summary: dict, day: str) -> Path:
@@ -344,6 +358,9 @@ def _markdown(report: dict, destination: Path) -> str:
 def _build_reports(summary: dict, completed_session, *, attempt_path: Path) -> dict:
     """Write status for partial runs, and validate all current comparison inputs."""
     day = str(pd.Timestamp(completed_session).date())
+    from scripts.news_pagination_contract import FIRST_SIGNAL_SESSION
+    from scripts.news_source_quality import session_source_quality
+    news_allowed = day < FIRST_SIGNAL_SESSION or session_source_quality(ROOT, day)["source_complete"] is True
     run_date = str(summary.get("run_date") or day)
     latest = ROOT / "reports" / "latest"
     previous = _read(latest / "four_systems.json") or _read(latest / "metadata.json")
@@ -360,6 +377,9 @@ def _build_reports(summary: dict, completed_session, *, attempt_path: Path) -> d
         current = success and payload.get("status") == "success" and observed == day
         if success and not current:
             raise ValueError(f"{model} success is missing its current {day} status record")
+        news_blocked = current and model != "444" and not news_allowed
+        if news_blocked:
+            current = False
         record = {
             "status": step.get("status", "not_run"),
             "exit_code": step.get("exit_code"),
@@ -373,6 +393,8 @@ def _build_reports(summary: dict, completed_session, *, attempt_path: Path) -> d
             "recommendation_execution_status": payload.get("recommendation_execution_status") or step.get("recommendation_execution_status"),
             "generated_at": payload.get("generated_at"),
         }
+        if news_blocked:
+            record.update(status="waiting", exit_code=2, reason="news_pagination_unverified")
         if current and model in ("444", "555"):
             native[model] = _native(model, payload, day)
             record["current_output"] = f"reports/latest/{model}/next_day_recommendation.csv"
@@ -446,8 +468,9 @@ def _build_reports(summary: dict, completed_session, *, attempt_path: Path) -> d
                 shutil.copy2(source_file, target / name)
 
     if primary_research is None:
-        primary_research = {"status": "waiting", "reason": "waiting_for_444_and_shared_market"}
-    if primary_research.get("status") != "complete" and "444" in native:
+        primary_research = {"status": "waiting", "reason": ("waiting_for_444_and_shared_market" if news_allowed
+                                                              else "news_pagination_unverified")}
+    if primary_research.get("status") != "complete" and "444" in native and news_allowed:
         market = ROOT / "experiments/results/v2/v211/market"
         needed = (native["444"] / "test_predictions.csv", market / "prices.csv", market / "sentiment.csv")
         if all(path.is_file() for path in needed):

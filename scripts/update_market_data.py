@@ -72,7 +72,7 @@ def _snapshot_from_report(now, report, *, materialize, completed=None) -> dict:
         "snapshot_dir": folder.relative_to(ROOT).as_posix(),
         "used_previous_day_as_today": False,
         "read_only": not materialize,
-        "shared_source": "v211_market",
+        "shared_source": "v211_market_ledger_with_versioned_news_acquisition",
     })
     if materialize:
         folder.mkdir(parents=True, exist_ok=True)
@@ -108,17 +108,17 @@ def build_snapshot(now=None, allow_download=True) -> dict:
     mode readiness describes the canonical source; the ``snapshot_*_ready``
     fields separately report whether model snapshot files exist.
     """
-    from experiments.v2 import v211_market as market
+    from scripts.news_acquisition_v2 import inspect_market_v2, update_market_v2
 
     now = now or datetime.now(TZ)
     if allow_download:
         try:
-            report = market.update_market(now)
+            report = update_market_v2(now)
         except Exception as exc:
-            report = market.inspect_market(now)
+            report = inspect_market_v2(now)
             report["update_error"] = f"{type(exc).__name__}: {exc}"
     else:
-        report = market.inspect_market(now)
+        report = inspect_market_v2(now)
     return _snapshot_from_report(now, report, materialize=allow_download)
 
 
@@ -189,15 +189,15 @@ def _run_market_worker(now, timeout_seconds):
 
 def _inspect_saved_session(completed, decision_time):
     """Inspect the run's frozen session while retaining its real decision clock."""
-    from experiments.v2 import v211_market as market
+    from scripts.news_acquisition_v2 import inspect_market_v2
 
-    actual = market.inspect_market(decision_time)
+    actual = inspect_market_v2(decision_time)
     if actual.get("completed_session") == str(completed.date()) or actual.get("gate") == "integrity_error":
         return actual
     # The source inspector selects a session from its clock. A close crossed
     # during acquisition must not retarget the orchestrator's four children.
     reference = completed.tz_localize(TZ) + pd.Timedelta(hours=15)
-    report = market.inspect_market(reference.to_pydatetime())
+    report = inspect_market_v2(reference.to_pydatetime())
     report["clock"] = decision_time.astimezone(TZ).isoformat()
     report["inspection_reference_clock"] = reference.isoformat()
     report["latest_completed_session"] = actual.get("completed_session")
@@ -276,14 +276,14 @@ def main(argv=None) -> int:
     parser.add_argument("--report-file", type=Path, help=argparse.SUPPRESS)
     args = parser.parse_args(argv)
     if args.worker:
-        from experiments.v2.v211_market import update_market
+        from scripts.news_acquisition_v2 import update_market_v2
 
         if not args.started_at or not args.report_file:
             return 1
         now = datetime.fromisoformat(args.started_at)
         if now.tzinfo is None:
             return 1
-        report = update_market(now)
+        report = update_market_v2(now)
         temporary = args.report_file.with_suffix(".tmp")
         temporary.write_text(json.dumps(report, ensure_ascii=False), encoding="utf-8")
         temporary.replace(args.report_file)
