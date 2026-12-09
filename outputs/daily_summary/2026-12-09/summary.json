@@ -1,5 +1,5 @@
 {
-  "started": "2026-12-09T16:19:21.611248+08:00",
+  "started": "2026-12-09T20:52:08.390616+08:00",
   "run_date": "2026-12-09",
   "completed_session": "2026-12-09",
   "output_day": "2026-12-09",
@@ -10,7 +10,7 @@
       "model": "v211",
       "status": "success",
       "exit_code": 0,
-      "log": "logs/orchestrator/20261209T161957582716_v211.log",
+      "log": "logs/orchestrator/20261209T205211264150_v211.log",
       "output_day": "2026-12-09",
       "completed_session": "2026-12-09",
       "run_date": "2026-12-09",
@@ -20,52 +20,29 @@
       "model": "555_v2",
       "status": "success",
       "exit_code": 0,
-      "log": "logs/orchestrator/20261209T162027117119_555_v2.log",
-      "reason": "prediction_written_not_a_research_signal",
-      "signal_published": false,
-      "output_day": "2026-12-09",
-      "completed_session": "2026-12-09",
-      "run_date": "2026-12-09",
-      "unified_csv": "outputs/555_v2/2026-12-09/unified_signal.csv",
-      "forecast_timing": "future_entry",
-      "generated_at": "2026-12-09T16:20:30.875742+08:00",
-      "recommendation_execution_status": "forecast_only",
+      "reason": "already_completed_for_this_session",
       "outputs_retained": true
     },
     "444": {
       "model": "444",
       "status": "success",
       "exit_code": 0,
-      "log": "logs/orchestrator/20261209T162031846071_444.log",
-      "output_day": "2026-12-09",
-      "completed_session": "2026-12-09",
-      "run_date": "2026-12-09",
-      "unified_csv": "outputs/444/2026-12-09/unified_signal.csv",
-      "daily_native_dir": "outputs/444/2026-12-09/native",
+      "reason": "already_completed_for_this_session",
       "outputs_retained": true
     },
     "555": {
       "model": "555",
       "status": "success",
       "exit_code": 0,
-      "log": "logs/orchestrator/20261209T162118626983_555.log",
-      "reason": "shared_444_core_dynamic_news_risk_exported",
-      "output_day": "2026-12-09",
-      "completed_session": "2026-12-09",
-      "run_date": "2026-12-09",
-      "unified_csv": "outputs/555/2026-12-09/unified_signal.csv",
-      "daily_native_dir": "outputs/555/2026-12-09/native",
-      "forecast_timing": "future_entry",
-      "generated_at": "2026-12-09T16:21:20.844825+08:00",
-      "recommendation_execution_status": "research_target_only_no_order",
+      "reason": "already_completed_for_this_session",
       "outputs_retained": true
     }
   },
   "market": {
     "ready_to_predict": true,
     "completed_session": "2026-12-09",
-    "clock": "2026-12-09T16:19:56.411080+08:00",
-    "run_started_at": "2026-12-09T16:19:21.969588+08:00",
+    "clock": "2026-12-09T20:52:10.373638+08:00",
+    "run_started_at": "2026-12-09T20:52:08.743148+08:00",
     "prices_ready": true,
     "sentiment_ready": true,
     "price_source": "yfinance unadjusted Close",
@@ -78,12 +55,8 @@
     "sentiment_error": null,
     "historical_sentiment_provenance": "retrospective_unverified",
     "news_provenance_schema_version": 1,
-    "appended_price_dates": [
-      "2026-12-09"
-    ],
-    "appended_sentiment_dates": [
-      "2026-12-09"
-    ],
+    "appended_price_dates": [],
+    "appended_sentiment_dates": [],
     "prices_through": "2026-12-09",
     "price_sha256": "32ec116853d87078d36842572d6f5cfc41c56287c3fb89acfe7456cdf8e35863",
     "sentiment_through": "2026-12-09",
@@ -128,25 +101,7 @@
     "news_acquisition_contract": "cnyes_tw_stock_pagination_v2",
     "source_completeness": "validated_complete_pagination",
     "news_pagination_complete": true,
-    "price_overlap_relative_diff": {
-      "2330.TW": 0.0,
-      "2317.TW": 0.0,
-      "2603.TW": 0.0,
-      "2002.TW": 0.0,
-      "2891.TW": 0.0,
-      "^TWII": 0.0
-    },
-    "price_fetched_at": "2026-12-09T16:19:42.783999+08:00",
-    "news_feature_materialized_at": "2026-12-09T16:19:54.851972+08:00",
-    "news_feature_materialization_recovered": false,
-    "sentiment_fetched_at": "2026-12-09T16:19:54.658549+08:00",
-    "news_acquisition_scan_id": "426617fc7f5d07cd66152cc9c17c5a4a8c21265cb8d1c955b31f0cd88165d153",
-    "new_articles": 11,
-    "skipped_previous_session_articles": 34,
-    "deferred_future_session_articles": 27,
-    "news_source_start": "2026-12-08",
-    "news_source_end": "2026-12-09",
-    "completed_at": "2026-12-09T16:19:54.941359+08:00",
+    "completed_at": "2026-12-09T20:52:10.051638+08:00",
     "update_timed_out": false,
     "update_timeout_seconds": 1800.0,
     "worker_returncode": 0,
@@ -160,26 +115,25 @@
     "snapshot_sentiment_sha256": "e5ac1ef314125106422f9b92c493d8c7e6c1cec9848426428fce971fc50f4045",
     "exit_code": 0,
     "status": "success",
-    "log": "logs/orchestrator/20261209T161921745529_market.log"
+    "log": "logs/orchestrator/20261209T205208524462_market.log"
   },
   "reports": {
     "report_schema": "four-systems-v1",
     "as_of_date": "2026-12-09",
     "run_date": "2026-12-09",
     "output_day": "2026-12-09",
-    "started": "2026-12-09T16:19:21.611248+08:00",
+    "started": "2026-12-09T20:52:08.390616+08:00",
     "finished": null,
     "delayed_run": false,
     "status": "complete",
     "research_status": "complete",
-    "last_successful_as_of_date": "2026-12-09",
     "models": {
       "444": {
         "status": "success",
         "exit_code": 0,
         "current": true,
         "observed_as_of_date": "2026-12-09",
-        "reason": null,
+        "reason": "already_completed_for_this_session",
         "current_output": "reports/latest/444/next_day_recommendation.csv",
         "maintenance_only": false,
         "forecast_timing": null,
@@ -223,12 +177,15 @@
         "generated_at": null
       }
     },
-    "comparison_status": "paired_444_core_next_close",
+    "publication_status": "attempt_only",
+    "preserved_reason": "already_published_completed_session_report",
+    "last_successful_as_of_date": "2026-12-09",
+    "comparison_status": "not_recomputed_for_preserved_attempt",
     "market": {
       "ready_to_predict": true,
       "completed_session": "2026-12-09",
-      "clock": "2026-12-09T16:19:56.411080+08:00",
-      "run_started_at": "2026-12-09T16:19:21.969588+08:00",
+      "clock": "2026-12-09T20:52:10.373638+08:00",
+      "run_started_at": "2026-12-09T20:52:08.743148+08:00",
       "prices_ready": true,
       "sentiment_ready": true,
       "price_source": "yfinance unadjusted Close",
@@ -241,12 +198,8 @@
       "sentiment_error": null,
       "historical_sentiment_provenance": "retrospective_unverified",
       "news_provenance_schema_version": 1,
-      "appended_price_dates": [
-        "2026-12-09"
-      ],
-      "appended_sentiment_dates": [
-        "2026-12-09"
-      ],
+      "appended_price_dates": [],
+      "appended_sentiment_dates": [],
       "prices_through": "2026-12-09",
       "price_sha256": "32ec116853d87078d36842572d6f5cfc41c56287c3fb89acfe7456cdf8e35863",
       "sentiment_through": "2026-12-09",
@@ -291,25 +244,7 @@
       "news_acquisition_contract": "cnyes_tw_stock_pagination_v2",
       "source_completeness": "validated_complete_pagination",
       "news_pagination_complete": true,
-      "price_overlap_relative_diff": {
-        "2330.TW": 0.0,
-        "2317.TW": 0.0,
-        "2603.TW": 0.0,
-        "2002.TW": 0.0,
-        "2891.TW": 0.0,
-        "^TWII": 0.0
-      },
-      "price_fetched_at": "2026-12-09T16:19:42.783999+08:00",
-      "news_feature_materialized_at": "2026-12-09T16:19:54.851972+08:00",
-      "news_feature_materialization_recovered": false,
-      "sentiment_fetched_at": "2026-12-09T16:19:54.658549+08:00",
-      "news_acquisition_scan_id": "426617fc7f5d07cd66152cc9c17c5a4a8c21265cb8d1c955b31f0cd88165d153",
-      "new_articles": 11,
-      "skipped_previous_session_articles": 34,
-      "deferred_future_session_articles": 27,
-      "news_source_start": "2026-12-08",
-      "news_source_end": "2026-12-09",
-      "completed_at": "2026-12-09T16:19:54.941359+08:00",
+      "completed_at": "2026-12-09T20:52:10.051638+08:00",
       "update_timed_out": false,
       "update_timeout_seconds": 1800.0,
       "worker_returncode": 0,
@@ -323,7 +258,7 @@
       "snapshot_sentiment_sha256": "e5ac1ef314125106422f9b92c493d8c7e6c1cec9848426428fce971fc50f4045",
       "exit_code": 0,
       "status": "success",
-      "log": "logs/orchestrator/20261209T161921745529_market.log"
+      "log": "logs/orchestrator/20261209T205208524462_market.log"
     },
     "news": {
       "provider": "cnyes",
@@ -341,22 +276,10 @@
       "pagination_complete": true,
       "source_contract": "cnyes_tw_stock_pagination_v2"
     },
-    "attempt_journal": "reports/attempts/2026-12-09/20261209T161921611248+0800_11af5e27b6ef18ca.json",
-    "publication_status": "published",
-    "performance_protocols_combined": false,
-    "primary_research": {
-      "status": "complete",
-      "protocol": "paired-444-core-allocation-v1",
-      "as_of_date": "2026-12-09",
-      "research_status": "exploratory",
-      "core_model": "444",
-      "source_prediction_sha256": "bd332e6a8bd49b68155bf26663e24e044b08c616aead5237f20f1d71453ec515",
-      "report": "reports/daily/2026-12-09/paired/comparison.md",
-      "recommendation": "reports/daily/2026-12-09/paired/555_next_day_recommendation.csv",
-      "news_increment_roi_pp": -3.931350872512007
-    }
+    "attempt_journal": "reports/attempts/2026-12-09/20261209T205208390616+0800_c5b2f2a4c126a6ed.json",
+    "performance_protocols_combined": false
   },
   "status": "complete",
   "exit_code": 0,
-  "finished": "2026-12-09T16:21:21.967318+08:00"
+  "finished": "2026-12-09T20:52:37.580069+08:00"
 }
