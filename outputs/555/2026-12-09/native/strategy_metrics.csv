@@ -1,0 +1,2 @@
+﻿Strategy_ID,Strategy,Run_ID,As_Of_Date,Protocol_Version,ROI_Pct,Sharpe,MDD_Pct,Direction_Accuracy_Pct,Test_Days,Test_Start,Test_End,Core_Model,Total_Transaction_Cost,Direction_Definition,Result_Status
+555_shared_444_core_dynamic_news_risk,dynamic_news_risk555,20261209T162119890629,2026-12-09,paired-444-core-allocation-v1,-7.2655570707264694,-0.85924172392313247,-12.035266163119907,50.133333333333333,150,2026-05-05,2026-12-09,444,9902.4415975402426,same saved 444 next-day model-label accuracy; not trade win rate,exploratory
