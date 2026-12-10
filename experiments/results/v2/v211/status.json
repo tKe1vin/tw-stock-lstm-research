@@ -12,15 +12,9 @@
       "2891.TW",
       "^TWII"
     ],
-    "official_sentiment_through": "2026-11-05",
-    "official_sentiment_missing_since_october": 0,
-    "last_day_features_complete": true,
-    "incomplete_tickers": [],
-    "frozen_window": 756,
-    "frozen_window_source": "v29c window_choices fold 16 validation Spearman 0.3067",
-    "weights_present_before_run": true,
-    "context_source": "v211_market",
-    "tracker_downloads_data": false
+    "context_source": "recorded_market_prices",
+    "tracker_downloads_data": false,
+    "feature_validation_performed": false
   },
   "model_version": "rolling_selected_fold16_window756_carried",
   "model_sha256": "53a1467fdba66e7f22a45e5f2fbc1cb78fc99825b15d516b3e7153d7bfc28144",
@@ -37,12 +31,9 @@
   "rebalance_today": false,
   "rebalance": {
     "rebalance_today": false,
-    "reason": "every_5_sessions_from_first_fill",
+    "reason": "today_not_in_prices",
     "first_execution": "2026-11-06",
-    "today": "2026-12-09",
-    "required_signal_date": null,
-    "required_signal_present": false,
-    "signal_carry_forward_allowed": false
+    "today": "2026-12-10"
   },
   "labels_matured_today": [],
   "scorable_signal_days": 14,
@@ -182,5 +173,28 @@
   },
   "risk_cap": 0.5,
   "official_555_replacement": false,
-  "tracker_downloads_data": false
+  "tracker_downloads_data": false,
+  "last_prediction_data": {
+    "prices_through": "2026-12-09",
+    "price_names_on_last_day": [
+      "2002.TW",
+      "2317.TW",
+      "2330.TW",
+      "2603.TW",
+      "2891.TW",
+      "^TWII"
+    ],
+    "official_sentiment_through": "2026-11-05",
+    "official_sentiment_missing_since_october": 0,
+    "last_day_features_complete": true,
+    "incomplete_tickers": [],
+    "frozen_window": 756,
+    "frozen_window_source": "v29c window_choices fold 16 validation Spearman 0.3067",
+    "weights_present_before_run": true,
+    "context_source": "v211_market",
+    "tracker_downloads_data": false
+  },
+  "clock": "2026-12-10T08:21:30.334332+08:00",
+  "maintenance_only": true,
+  "maintenance_updated_at": "2026-12-10T08:21:30.334332+08:00"
 }
