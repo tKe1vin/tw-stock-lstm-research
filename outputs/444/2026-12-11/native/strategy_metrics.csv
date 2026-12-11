@@ -1,0 +1,2 @@
+﻿Strategy_ID,Strategy,Run_ID,As_Of_Date,Protocol_Version,ROI_Pct,Sharpe,MDD_Pct,Direction_Accuracy_Pct,Test_Days,Test_Start,Test_End
+444_univariate_fixed,444 univariate fixed shares net,20261211T161808270431,2026-12-11,lstm-evaluation-v1,-3.5917659440515726,-0.09646345978140435,-15.939926793498781,52.666666666666664,150,2026-05-07,2026-12-11
