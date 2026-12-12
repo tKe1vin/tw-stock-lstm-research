@@ -1,5 +1,5 @@
 {
-  "started": "2026-12-12T10:50:00.699320+08:00",
+  "started": "2026-12-12T14:46:23.286882+08:00",
   "run_date": "2026-12-12",
   "completed_session": "2026-12-11",
   "output_day": "2026-12-11",
@@ -10,7 +10,7 @@
       "model": "v211",
       "status": "maintenance_only",
       "exit_code": 2,
-      "log": "logs/orchestrator/20261212T105004736353_v211.log",
+      "log": "logs/orchestrator/20261212T144626263554_v211.log",
       "reason": "delayed_session_maintenance_only",
       "maintenance_successful": true,
       "signal_published": false,
@@ -44,8 +44,8 @@
   "market": {
     "ready_to_predict": true,
     "completed_session": "2026-12-11",
-    "clock": "2026-12-12T10:50:03.513116+08:00",
-    "run_started_at": "2026-12-12T10:50:01.180631+08:00",
+    "clock": "2026-12-12T14:46:25.343453+08:00",
+    "run_started_at": "2026-12-12T14:46:23.661087+08:00",
     "prices_ready": true,
     "sentiment_ready": true,
     "price_source": "yfinance unadjusted Close",
@@ -104,7 +104,7 @@
     "news_acquisition_contract": "cnyes_tw_stock_pagination_v2",
     "source_completeness": "validated_complete_pagination",
     "news_pagination_complete": true,
-    "completed_at": "2026-12-12T10:50:03.078315+08:00",
+    "completed_at": "2026-12-12T14:46:25.004186+08:00",
     "update_timed_out": false,
     "update_timeout_seconds": 1800.0,
     "worker_returncode": 0,
@@ -118,14 +118,14 @@
     "snapshot_sentiment_sha256": "469d7e994ac53b683b4137fc23d9742cee649c72553e13e5d71c82ccf9a6d078",
     "exit_code": 0,
     "status": "success",
-    "log": "logs/orchestrator/20261212T105000896438_market.log"
+    "log": "logs/orchestrator/20261212T144623425223_market.log"
   },
   "reports": {
     "report_schema": "four-systems-v1",
     "as_of_date": "2026-12-11",
     "run_date": "2026-12-12",
     "output_day": "2026-12-11",
-    "started": "2026-12-12T10:50:00.699320+08:00",
+    "started": "2026-12-12T14:46:23.286882+08:00",
     "finished": null,
     "delayed_run": true,
     "status": "partial",
@@ -187,8 +187,8 @@
     "market": {
       "ready_to_predict": true,
       "completed_session": "2026-12-11",
-      "clock": "2026-12-12T10:50:03.513116+08:00",
-      "run_started_at": "2026-12-12T10:50:01.180631+08:00",
+      "clock": "2026-12-12T14:46:25.343453+08:00",
+      "run_started_at": "2026-12-12T14:46:23.661087+08:00",
       "prices_ready": true,
       "sentiment_ready": true,
       "price_source": "yfinance unadjusted Close",
@@ -247,7 +247,7 @@
       "news_acquisition_contract": "cnyes_tw_stock_pagination_v2",
       "source_completeness": "validated_complete_pagination",
       "news_pagination_complete": true,
-      "completed_at": "2026-12-12T10:50:03.078315+08:00",
+      "completed_at": "2026-12-12T14:46:25.004186+08:00",
       "update_timed_out": false,
       "update_timeout_seconds": 1800.0,
       "worker_returncode": 0,
@@ -261,7 +261,7 @@
       "snapshot_sentiment_sha256": "469d7e994ac53b683b4137fc23d9742cee649c72553e13e5d71c82ccf9a6d078",
       "exit_code": 0,
       "status": "success",
-      "log": "logs/orchestrator/20261212T105000896438_market.log"
+      "log": "logs/orchestrator/20261212T144623425223_market.log"
     },
     "news": {
       "provider": "cnyes",
@@ -279,10 +279,10 @@
       "pagination_complete": true,
       "source_contract": "cnyes_tw_stock_pagination_v2"
     },
-    "attempt_journal": "reports/attempts/2026-12-12/20261212T105000699320+0800_4c920ba75e5e8e78.json",
+    "attempt_journal": "reports/attempts/2026-12-12/20261212T144623286882+0800_f458e07617cfd452.json",
     "performance_protocols_combined": false
   },
   "status": "research_complete_tracker_deferred",
   "exit_code": 0,
-  "finished": "2026-12-12T10:50:13.082103+08:00"
+  "finished": "2026-12-12T14:46:31.897595+08:00"
 }
