@@ -1,11 +1,11 @@
 {
   "status": "complete",
   "protocol": "paired-444-core-allocation-v1",
-  "as_of_date": "2026-12-11",
+  "as_of_date": "2026-12-14",
   "research_status": "exploratory",
   "core_model": "444",
-  "source_prediction_sha256": "da994f659944bdf43df4708f449edd0941c91224064b7db3e1d86eafc008e433",
-  "report": "reports/daily/2026-12-11/paired/comparison.md",
-  "recommendation": "reports/daily/2026-12-11/paired/555_next_day_recommendation.csv",
-  "news_increment_roi_pp": -3.1674807699802905
+  "source_prediction_sha256": "d137c34744ede9329d12713b49e4dfa97beb4817ada386011c93fdffe7533977",
+  "report": "reports/daily/2026-12-14/paired/comparison.md",
+  "recommendation": "reports/daily/2026-12-14/paired/555_next_day_recommendation.csv",
+  "news_increment_roi_pp": -3.9609937681070573
 }

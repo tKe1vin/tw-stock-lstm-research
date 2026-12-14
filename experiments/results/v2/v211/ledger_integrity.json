@@ -2,28 +2,28 @@
   "schema_version": 1,
   "prefixes": {
     "market/prices.csv": {
-      "bytes": 609877,
-      "sha256": "fa2e3f6e41dbcbb5f9e5291ab47a8b8c843ff152033fafe49461bc387fa2402d"
+      "bytes": 610064,
+      "sha256": "2b160dd50ac4ac64187e2a746c8a24975707df6d7abb643e8fc27ef4645e675d"
     },
     "market/sentiment.csv": {
-      "bytes": 223484,
-      "sha256": "469d7e994ac53b683b4137fc23d9742cee649c72553e13e5d71c82ccf9a6d078"
+      "bytes": 223988,
+      "sha256": "ac55cf874a5018919d7e564b8e7ca405e1141712261e5db45f0bf24106601d31"
     },
     "matured_scores.csv": {
-      "bytes": 4561,
-      "sha256": "5722f8f7a9fe596aff82edd5f887c4599c3917d51e5d94b72119ebbbc6d24a9d"
+      "bytes": 4848,
+      "sha256": "9b1cf05947ef8ec35cf84649ea72ea4199eb3c9ff9f1b946f4431bd86ef660fe"
     },
     "live_fills.csv": {
       "bytes": 4082,
       "sha256": "b0a8c0ce27b17f3f6dc937ba2c000580ec4d227cf544c8dab42ec592dc97096c"
     },
     "live_nav.csv": {
-      "bytes": 3372,
-      "sha256": "bedfb8eefa2b9cd684ede4a8e75a1f9ef42c495ef8b43ca5aef4dfaa70cd7134"
+      "bytes": 3496,
+      "sha256": "5cd5896d4d72da9870f3ff7bc5922ad301265fe68dff1e2add2ccf1e01a0c1e4"
     },
     "equal_nav.csv": {
-      "bytes": 3414,
-      "sha256": "87a5c46dd1c7f4c55a4de363f872c69f1b19391f87181b93454e9d8950fff2fd"
+      "bytes": 3539,
+      "sha256": "041f3d5ce67db61923bd0dad828056991d46434e6ab79d6909f7c5da6f2bdca3"
     }
   },
   "historical_availability_certified": false,
