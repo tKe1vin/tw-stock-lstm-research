@@ -20,6 +20,8 @@ from dashboard.research_charts import comparison_bars, wealth_chart
 from dashboard.research_layout import RESEARCH_TABS
 
 GITHUB = "https://github.com/tKe1vin/tw-stock-lstm-research/blob/main/"
+APP_RELEASE = "成果發表版 2026-12-14"
+PROJECT_PAGES = ["成果發表", "專案總覽", "模型與結果", "研究日誌", "新聞與情緒", "V2研究", "V3研究", "文件與重現"]
 REASONS = {
     "insufficient_positive_folds": "正超額折數不足",
     "nonpositive_validation_excess": "驗證累積超額未為正",
@@ -339,17 +341,25 @@ def documents():
 
 
 def main():
-    st.set_page_config(page_title="台股專題｜模型・日誌・新聞", page_icon="📊", layout="wide")
+    st.set_page_config(page_title="投資研究成果｜新聞・模型・投資組合", page_icon="📊", layout="wide")
     st.markdown(CSS, unsafe_allow_html=True)
+    if "project_page" not in st.session_state:
+        # A stable filming link selects the publication snapshot once. Later
+        # navigation and the existing refresh timer retain the user's choice.
+        requested = st.query_params.get("view", "presentation")
+        st.session_state["project_page"] = {
+            "presentation": "成果發表", "daily": "專案總覽", "news": "新聞與情緒"
+        }.get(requested, "成果發表")
     with st.sidebar:
         st.markdown("### TW RESEARCH")
         st.caption("台股LSTM・新聞情緒・動態配置")
-        page = st.radio("專案導覽", ["專案總覽", "模型與結果", "研究日誌", "新聞與情緒", "V2研究", "V3研究", "文件與重現"], key="project_page")
+        page = st.radio("專案導覽", PROJECT_PAGES, key="project_page")
         if page == "V3研究":
             version = st.selectbox("研究版本", list(STUDIES), key="study_version",
                                   format_func=lambda x: {"v3.3": "V3.3｜20日・Ridge / HGB", "v3.2": "V3.2｜5日・Ridge / LSTM"}[x])
             st.caption("版本期間不同，請於各自期間比較，不將跨版本ROI排序視為改善。")
         st.divider()
+        st.caption(APP_RELEASE)
         st.markdown("**展示模式**　保存結果・唯讀")
         st.caption("每日流程更新新聞、模型與日誌，再由GitHub同步到網站。以頁面資料日期確認最新進度。")
         automatic_refresh(uuid4().hex)
@@ -357,8 +367,14 @@ def main():
             st.rerun()
         st.page_link("https://github.com/tKe1vin/tw-stock-lstm-research", label="GitHub完整專案", icon="↗️")
     from dashboard.source_quality import render_source_quality
-    render_source_quality(root=ROOT)
-    if page == "專案總覽":
+    if page != "成果發表":
+        render_source_quality(root=ROOT)
+    if page == "成果發表":
+        from dashboard.presentation import render_presentation
+        render_presentation(root=ROOT)
+        with st.expander("新聞來源品質與舊期限制"):
+            render_source_quality(root=ROOT)
+    elif page == "專案總覽":
         project_overview()
     elif page == "模型與結果":
         from dashboard.project import render_project

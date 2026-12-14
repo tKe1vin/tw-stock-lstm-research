@@ -1,0 +1,4032 @@
+{
+  "schema": "publication-results-snapshot-v1",
+  "snapshot_version": "2026-12-12",
+  "main_data_cutoff": "2026-12-07",
+  "tracking_data_cutoff": "2026-12-11",
+  "display_only": true,
+  "stock": {
+    "as_of_utc": "2026-12-08T08:07:00Z",
+    "repo": "tKe1vin/tw-stock-lstm-research",
+    "evidence_ref": "f9fab41bb477e5526f6da8a9bbbc3fc7328e7712",
+    "read_method": "git show pinned origin/main commit; worktree HEAD ec55f6f is older. No checkout, fetch, test, model fit or repository edits performed.",
+    "latest_retained_data_session": "2026-12-07",
+    "readiness": "Ready to wrap up and present a bounded exploratory research project with negative/limited news findings; not ready to claim causal news alpha, statistically established superiority, live trading performance, or investment readiness. Further tuning is not required to present the current result.",
+    "paired_444_555": {
+      "source": "reports/daily/2026-12-07/paired/",
+      "evidence_type": "historical exploratory replay; rolling latest150 valuations, not forward equity curve",
+      "period": [
+        "2026-04-30",
+        "2026-12-07"
+      ],
+      "capital": 100000,
+      "execution": "fractional shares,next-session close,fee0.1425%,stock sell tax0.3%,terminal liquidation; no dividends,min fees,slippage or market impact",
+      "metrics": [
+        {
+          "Arm": "static_equal444",
+          "Description": "444 initial equal allocation, fixed shares",
+          "ROI_Pct": 6.5801732545656355,
+          "Sharpe": 0.5304427380722172,
+          "MDD_Pct": -15.25933096550519,
+          "Total_Transaction_Cost": 616.0106751140869,
+          "Total_Turnover": 1.9985770277354775,
+          "Average_Equity_Weight_Pct": 99.33333333333336,
+          "First_Execution_Date": "2026-04-30",
+          "Last_Valuation_Date": "2026-12-07",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "net_research_portfolio_fractional_shares"
+        },
+        {
+          "Arm": "dynamic_no_news",
+          "Description": "444 core + prediction-based dynamic allocation",
+          "ROI_Pct": 7.268381463677653,
+          "Sharpe": 0.7467411096397647,
+          "MDD_Pct": -4.746169403828371,
+          "Total_Transaction_Cost": 8447.423317848068,
+          "Total_Turnover": 27.580533064304532,
+          "Average_Equity_Weight_Pct": 30.533333333333328,
+          "First_Execution_Date": "2026-04-30",
+          "Last_Valuation_Date": "2026-12-07",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "net_research_portfolio_fractional_shares"
+        },
+        {
+          "Arm": "dynamic_news_no_risk",
+          "Description": "444 core + dynamic allocation + news",
+          "ROI_Pct": 3.9131641522800242,
+          "Sharpe": 0.4202575828110116,
+          "MDD_Pct": -6.47734787977906,
+          "Total_Transaction_Cost": 11858.358572550445,
+          "Total_Turnover": 39.33611530840966,
+          "Average_Equity_Weight_Pct": 36.599999999999994,
+          "First_Execution_Date": "2026-04-30",
+          "Last_Valuation_Date": "2026-12-07",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "net_research_portfolio_fractional_shares"
+        },
+        {
+          "Arm": "dynamic_no_news_risk",
+          "Description": "444 core + dynamic allocation + market risk, no news",
+          "ROI_Pct": 0.24172446372030532,
+          "Sharpe": 0.09396639648893099,
+          "MDD_Pct": -5.654006646176024,
+          "Total_Transaction_Cost": 8135.187322042865,
+          "Total_Turnover": 27.479464616681902,
+          "Average_Equity_Weight_Pct": 26.333333333333332,
+          "First_Execution_Date": "2026-04-30",
+          "Last_Valuation_Date": "2026-12-07",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "net_research_portfolio_fractional_shares"
+        },
+        {
+          "Arm": "dynamic_news_risk555",
+          "Description": "444 core + dynamic allocation + news + market risk",
+          "ROI_Pct": -3.3605869308457215,
+          "Sharpe": -0.3603125118693839,
+          "MDD_Pct": -9.205940893858877,
+          "Total_Transaction_Cost": 9948.60648073388,
+          "Total_Turnover": 34.30943574134919,
+          "Average_Equity_Weight_Pct": 29.133333333333333,
+          "First_Execution_Date": "2026-04-30",
+          "Last_Valuation_Date": "2026-12-07",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "net_research_portfolio_fractional_shares"
+        },
+        {
+          "Arm": "equal_rebalanced_reference",
+          "Description": "Daily equal allocation, same fills and costs",
+          "ROI_Pct": 7.41631251394268,
+          "Sharpe": 0.5815222463494698,
+          "MDD_Pct": -14.610449837076677,
+          "Total_Transaction_Cost": 1234.1419133129268,
+          "Total_Turnover": 3.855562078329306,
+          "Average_Equity_Weight_Pct": 99.33333333333333,
+          "First_Execution_Date": "2026-04-30",
+          "Last_Valuation_Date": "2026-12-07",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "net_research_portfolio_fractional_shares"
+        },
+        {
+          "Arm": "risk_matched_equal_reference",
+          "Description": "Daily equal allocation, same gross exposure as news+risk arm",
+          "ROI_Pct": -2.4537381945576975,
+          "Sharpe": -0.3156234359280189,
+          "MDD_Pct": -9.1170308136996,
+          "Total_Transaction_Cost": 6478.2871508582075,
+          "Total_Turnover": 21.488050084416162,
+          "Average_Equity_Weight_Pct": 29.133333333333333,
+          "First_Execution_Date": "2026-04-30",
+          "Last_Valuation_Date": "2026-12-07",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "net_research_portfolio_fractional_shares"
+        },
+        {
+          "Arm": "market_price_reference",
+          "Description": "^TWII theoretical price-index reference; not an investable net benchmark",
+          "ROI_Pct": -0.10365052763026128,
+          "Sharpe": 0.17885750234530695,
+          "MDD_Pct": -27.67674778293244,
+          "Total_Transaction_Cost": 0.0,
+          "Total_Turnover": 0.0,
+          "Average_Equity_Weight_Pct": "",
+          "First_Execution_Date": "2026-04-30",
+          "Last_Valuation_Date": "2026-12-07",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "theoretical_price_index_no_costs_no_dividends"
+        }
+      ],
+      "contrasts": [
+        {
+          "Contrast": "news_without_risk",
+          "Arm_A": "dynamic_news_no_risk",
+          "Arm_B": "dynamic_no_news",
+          "Interpretation": "A minus B; positive means higher arithmetic daily net return",
+          "Result_Status": "exploratory_observed_history",
+          "Block_Length": 10.0,
+          "Requested_Draws": 1000.0,
+          "Seed": 42.0,
+          "Confidence_Level": 0.95,
+          "N_Days": 149.0,
+          "Mean_Daily_Difference_Pp": -0.019784010794710562,
+          "CI_Lower_Pp": -0.04585984719265587,
+          "CI_Upper_Pp": 0.006533244024653605,
+          "Usable_Draws": 1000.0,
+          "Mean_Daily_A_Pct": 0.034092833666118816,
+          "Mean_Daily_B_Pct": 0.05387684446082936
+        },
+        {
+          "Contrast": "news_with_risk",
+          "Arm_A": "dynamic_news_risk555",
+          "Arm_B": "dynamic_no_news_risk",
+          "Interpretation": "A minus B; positive means higher arithmetic daily net return",
+          "Result_Status": "exploratory_observed_history",
+          "Block_Length": 10.0,
+          "Requested_Draws": 1000.0,
+          "Seed": 42.0,
+          "Confidence_Level": 0.95,
+          "N_Days": 149.0,
+          "Mean_Daily_Difference_Pp": -0.02403994873356644,
+          "CI_Lower_Pp": -0.039612534930935535,
+          "CI_Upper_Pp": -0.008197715354845914,
+          "Usable_Draws": 1000.0,
+          "Mean_Daily_A_Pct": -0.018893257824748266,
+          "Mean_Daily_B_Pct": 0.005146690908818173
+        },
+        {
+          "Contrast": "risk_without_news",
+          "Arm_A": "dynamic_no_news_risk",
+          "Arm_B": "dynamic_no_news",
+          "Interpretation": "A minus B; positive means higher arithmetic daily net return",
+          "Result_Status": "exploratory_observed_history",
+          "Block_Length": 10.0,
+          "Requested_Draws": 1000.0,
+          "Seed": 42.0,
+          "Confidence_Level": 0.95,
+          "N_Days": 149.0,
+          "Mean_Daily_Difference_Pp": -0.04873015355201119,
+          "CI_Lower_Pp": -0.08497662225373362,
+          "CI_Upper_Pp": -0.01895596018820204,
+          "Usable_Draws": 1000.0,
+          "Mean_Daily_A_Pct": 0.005146690908818173,
+          "Mean_Daily_B_Pct": 0.05387684446082936
+        },
+        {
+          "Contrast": "risk_with_news",
+          "Arm_A": "dynamic_news_risk555",
+          "Arm_B": "dynamic_news_no_risk",
+          "Interpretation": "A minus B; positive means higher arithmetic daily net return",
+          "Result_Status": "exploratory_observed_history",
+          "Block_Length": 10.0,
+          "Requested_Draws": 1000.0,
+          "Seed": 42.0,
+          "Confidence_Level": 0.95,
+          "N_Days": 149.0,
+          "Mean_Daily_Difference_Pp": -0.05298609149086707,
+          "CI_Lower_Pp": -0.09468264865743575,
+          "CI_Upper_Pp": -0.013307282785934472,
+          "Usable_Draws": 1000.0,
+          "Mean_Daily_A_Pct": -0.018893257824748266,
+          "Mean_Daily_B_Pct": 0.034092833666118816
+        }
+      ],
+      "news_increment_with_risk_roi_pp": -3.602311394566027,
+      "news_increment_without_risk_roi_pp": -3.355217311397629,
+      "benchmark_0050": null,
+      "interpretation": "News overlay reduced net return both with and without same risk rule. Fixed10-session block bootstrap news-with-risk daily difference95% interval is negative (−0.03961,−0.00820 percentage points/day), but this is exploratory observed history with incomplete historical PIT source evidence and multiple contrasts; no causal conclusion. 444 fixed initial shares ROI is not evidence of LSTM timing profits. ^TWII is only an uncosted price-index reference."
+    },
+    "v212_same_standard": {
+      "source": "reports/research_v2_common/2026-11-17/",
+      "period": [
+        "2026-04-10",
+        "2026-11-17"
+      ],
+      "capital": 100000,
+      "evidence_type": "historical exploratory walk-forward out-of-fold replay on already-viewed history",
+      "metrics": [
+        {
+          "Arm": "static_equal444",
+          "Description": "444 initial equal allocation, fixed shares",
+          "ROI_Pct": 14.81302046263897,
+          "Sharpe": 1.17489199249597,
+          "MDD_Pct": -13.61540133613498,
+          "Total_Transaction_Cost": 652.6029448031857,
+          "Total_Turnover": 1.9985770277354773,
+          "Average_Equity_Weight_Pct": 99.33333333333336,
+          "First_Execution_Date": "2026-04-10",
+          "Last_Valuation_Date": "2026-11-17",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "net_research_portfolio_fractional_shares",
+          "Display_Name": "444 固定股數（原共同帳本）",
+          "Average_Cash_Weight_Pct": 0.6666666666666539,
+          "Rebalance_Days": 1.0,
+          "Trade_Days": 2.0,
+          "Sessions": 150.0,
+          "Gap_Vs_444_Pp": 0.0,
+          "Gap_Vs_555_Pp": 9.73623393348062,
+          "Gap_Vs_Matched_Equal_Pp": 5.875680002488416
+        },
+        {
+          "Arm": "dynamic_news_risk555",
+          "Description": "444 core + dynamic allocation + news + market risk",
+          "ROI_Pct": 5.07678652915835,
+          "Sharpe": 1.2032303515395115,
+          "MDD_Pct": -2.2723607350011887,
+          "Total_Transaction_Cost": 6051.595737217747,
+          "Total_Turnover": 20.057796674864093,
+          "Average_Equity_Weight_Pct": 24.666666666666668,
+          "First_Execution_Date": "2026-04-10",
+          "Last_Valuation_Date": "2026-11-17",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "net_research_portfolio_fractional_shares",
+          "Display_Name": "555 每日新聞風控（原共同帳本）",
+          "Average_Cash_Weight_Pct": 75.33333333333331,
+          "Rebalance_Days": 149.0,
+          "Trade_Days": 119.0,
+          "Sessions": 150.0,
+          "Gap_Vs_444_Pp": -9.73623393348062,
+          "Gap_Vs_555_Pp": 0.0,
+          "Gap_Vs_Matched_Equal_Pp": -3.8605539309922046
+        },
+        {
+          "Arm": "v2_price_lstm",
+          "Description": "V2.12 價格 LSTM＋風控",
+          "ROI_Pct": 9.48849672851011,
+          "Sharpe": 1.3463893865441916,
+          "MDD_Pct": -5.418881465274394,
+          "Total_Transaction_Cost": 952.3578694171936,
+          "Total_Turnover": 2.965625080153816,
+          "Average_Equity_Weight_Pct": 63.04038063506919,
+          "First_Execution_Date": "2026-04-10",
+          "Last_Valuation_Date": "2026-11-17",
+          "Observations": 150.0,
+          "Result_Status": "historical_exploration",
+          "Return_Basis": "net_research_portfolio_fractional_shares",
+          "Display_Name": "V2.12 價格 LSTM＋風控",
+          "Average_Cash_Weight_Pct": 36.95961936493081,
+          "Rebalance_Days": 30.0,
+          "Trade_Days": 31.0,
+          "Sessions": 150.0,
+          "Gap_Vs_444_Pp": -5.32452373412886,
+          "Gap_Vs_555_Pp": 4.41171019935176,
+          "Gap_Vs_Matched_Equal_Pp": 0.5511562683595557
+        },
+        {
+          "Arm": "v2_no_news_lstm",
+          "Description": "V2.12 五特徵無新聞 LSTM＋風控",
+          "ROI_Pct": 8.914243998441185,
+          "Sharpe": 1.2515678689766851,
+          "MDD_Pct": -6.427971684125655,
+          "Total_Transaction_Cost": 976.7388735118682,
+          "Total_Turnover": 3.057584131974074,
+          "Average_Equity_Weight_Pct": 63.03584195160674,
+          "First_Execution_Date": "2026-04-10",
+          "Last_Valuation_Date": "2026-11-17",
+          "Observations": 150.0,
+          "Result_Status": "historical_exploration",
+          "Return_Basis": "net_research_portfolio_fractional_shares",
+          "Display_Name": "V2.12 五特徵無新聞 LSTM＋風控",
+          "Average_Cash_Weight_Pct": 36.96415804839326,
+          "Rebalance_Days": 30.0,
+          "Trade_Days": 31.0,
+          "Sessions": 150.0,
+          "Gap_Vs_444_Pp": -5.898776464197786,
+          "Gap_Vs_555_Pp": 3.8374574692828345,
+          "Gap_Vs_Matched_Equal_Pp": -0.023096461709370075
+        },
+        {
+          "Arm": "v2_news_lstm",
+          "Description": "V2.12 六特徵新聞 LSTM＋風控",
+          "ROI_Pct": 9.053338185352967,
+          "Sharpe": 1.2703845792973163,
+          "MDD_Pct": -6.2924504016297345,
+          "Total_Transaction_Cost": 996.4849550337598,
+          "Total_Turnover": 3.121760905038684,
+          "Average_Equity_Weight_Pct": 63.03531135170611,
+          "First_Execution_Date": "2026-04-10",
+          "Last_Valuation_Date": "2026-11-17",
+          "Observations": 150.0,
+          "Result_Status": "historical_exploration",
+          "Return_Basis": "net_research_portfolio_fractional_shares",
+          "Display_Name": "V2.12 六特徵新聞 LSTM＋風控",
+          "Average_Cash_Weight_Pct": 36.96468864829389,
+          "Rebalance_Days": 30.0,
+          "Trade_Days": 31.0,
+          "Sessions": 150.0,
+          "Gap_Vs_444_Pp": -5.759682277286004,
+          "Gap_Vs_555_Pp": 3.9765516561946166,
+          "Gap_Vs_Matched_Equal_Pp": 0.11599772520241203
+        },
+        {
+          "Arm": "v2_news_no_risk",
+          "Description": "V2.12 新聞 LSTM（無風控）",
+          "ROI_Pct": 15.500296175750616,
+          "Sharpe": 1.2457979755526651,
+          "MDD_Pct": -12.180947192857406,
+          "Total_Transaction_Cost": 1330.2330581455471,
+          "Total_Turnover": 4.012252594740051,
+          "Average_Equity_Weight_Pct": 99.33333333333333,
+          "First_Execution_Date": "2026-04-10",
+          "Last_Valuation_Date": "2026-11-17",
+          "Observations": 150.0,
+          "Result_Status": "historical_exploration",
+          "Return_Basis": "net_research_portfolio_fractional_shares",
+          "Display_Name": "V2.12 新聞 LSTM（無風控）",
+          "Average_Cash_Weight_Pct": 0.666666666666674,
+          "Rebalance_Days": 30.0,
+          "Trade_Days": 31.0,
+          "Sessions": 150.0,
+          "Gap_Vs_444_Pp": 0.6872757131116458,
+          "Gap_Vs_555_Pp": 10.423509646592265,
+          "Gap_Vs_Matched_Equal_Pp": 6.5629557156000615
+        },
+        {
+          "Arm": "v2_matched_equal",
+          "Description": "V2.12 同政策總曝險等權",
+          "ROI_Pct": 8.937340460150555,
+          "Sharpe": 1.2564574572171567,
+          "MDD_Pct": -6.456674720205546,
+          "Total_Transaction_Cost": 781.3705645516359,
+          "Total_Turnover": 2.444457501891582,
+          "Average_Equity_Weight_Pct": 63.03515264134957,
+          "First_Execution_Date": "2026-04-10",
+          "Last_Valuation_Date": "2026-11-17",
+          "Observations": 150.0,
+          "Result_Status": "historical_exploration",
+          "Return_Basis": "net_research_portfolio_fractional_shares",
+          "Display_Name": "V2.12 同政策總曝險等權",
+          "Average_Cash_Weight_Pct": 36.96484735865044,
+          "Rebalance_Days": 30.0,
+          "Trade_Days": 31.0,
+          "Sessions": 150.0,
+          "Gap_Vs_444_Pp": -5.875680002488416,
+          "Gap_Vs_555_Pp": 3.8605539309922046,
+          "Gap_Vs_Matched_Equal_Pp": 0.0
+        },
+        {
+          "Arm": "full_equal_5",
+          "Description": "五交易日全額等權",
+          "ROI_Pct": 15.42126537240267,
+          "Sharpe": 1.2400629456295402,
+          "MDD_Pct": -12.484739643257747,
+          "Total_Transaction_Cost": 911.6157849752421,
+          "Total_Turnover": 2.767758714409251,
+          "Average_Equity_Weight_Pct": 99.33333333333333,
+          "First_Execution_Date": "2026-04-10",
+          "Last_Valuation_Date": "2026-11-17",
+          "Observations": 150.0,
+          "Result_Status": "historical_exploration",
+          "Return_Basis": "net_research_portfolio_fractional_shares",
+          "Display_Name": "五交易日全額等權",
+          "Average_Cash_Weight_Pct": 0.6666666666666585,
+          "Rebalance_Days": 30.0,
+          "Trade_Days": 31.0,
+          "Sessions": 150.0,
+          "Gap_Vs_444_Pp": 0.6082449097636999,
+          "Gap_Vs_555_Pp": 10.344478843244321,
+          "Gap_Vs_Matched_Equal_Pp": 6.483924912252116
+        }
+      ],
+      "paired_effects": [
+        {
+          "Contrast": "news_vs_no_news",
+          "Arm_A": "v2_news_lstm",
+          "Arm_B": "v2_no_news_lstm",
+          "N_Days": 149.0,
+          "Mean_Daily_Difference_Pp": 0.0008531442243259079,
+          "CI_Lower_Pp": -0.004224987638810749,
+          "CI_Upper_Pp": 0.0057199135450718185,
+          "Block_Length": 20.0,
+          "Requested_Draws": 2000.0,
+          "Usable_Draws": 2000.0,
+          "Seed": 42.0,
+          "Confidence_Level": 0.95,
+          "Result_Status": "historical_exploration",
+          "Unit": "percentage points of mean arithmetic daily net return"
+        },
+        {
+          "Contrast": "risk_with_news",
+          "Arm_A": "v2_news_lstm",
+          "Arm_B": "v2_news_no_risk",
+          "N_Days": 149.0,
+          "Mean_Daily_Difference_Pp": -0.04512255886487903,
+          "CI_Lower_Pp": -0.13045036749556163,
+          "CI_Upper_Pp": 0.03096263629476546,
+          "Block_Length": 20.0,
+          "Requested_Draws": 2000.0,
+          "Usable_Draws": 2000.0,
+          "Seed": 42.0,
+          "Confidence_Level": 0.95,
+          "Result_Status": "historical_exploration",
+          "Unit": "percentage points of mean arithmetic daily net return"
+        },
+        {
+          "Contrast": "selection_at_same_gross",
+          "Arm_A": "v2_news_lstm",
+          "Arm_B": "v2_matched_equal",
+          "N_Days": 149.0,
+          "Mean_Daily_Difference_Pp": 0.000719728219507248,
+          "CI_Lower_Pp": -0.005526195385188893,
+          "CI_Upper_Pp": 0.006720069425621559,
+          "Block_Length": 20.0,
+          "Requested_Draws": 2000.0,
+          "Usable_Draws": 2000.0,
+          "Seed": 42.0,
+          "Confidence_Level": 0.95,
+          "Result_Status": "historical_exploration",
+          "Unit": "percentage points of mean arithmetic daily net return"
+        }
+      ],
+      "maturity_per_candidate": {
+        "mature_signal_days": 145,
+        "mature_stock_rows": 725,
+        "pending_signal_days": 5,
+        "pending_stock_rows": 25,
+        "not_independent_observations": true
+      },
+      "news_increment_roi_pp": 0.139094186911782,
+      "news_increment_ci": "All3 paired daily-return95% CIs include zero; news vs no-news CI[−0.00422499,+0.00571991] percentage points/day.",
+      "news_source_coverage": {
+        "test_rows": 750,
+        "unknown_source_status_rows": 680,
+        "verified_no_match": 51,
+        "observed_article": 19
+      },
+      "benchmark_0050": null,
+      "interpretation": "News6-feature9.0533% vs same5-feature8.9142% is a small uncertain gain. Price-only9.4885% and exposure-matched equal8.9373% weaken a strong news claim. Lower cost than daily555 is partly trading-frequency difference, not isolated model gain. This fixedNov17 cohort cannot be directly ranked against latestApr30–Dec7 cohort."
+    },
+    "v211_recorded_paper_tracking": {
+      "source": "experiments/results/v2/v211/",
+      "evidence_type": "recorded frozen daily signals and simulated next-close book; not broker fills; initial/legacy publication evidence incomplete",
+      "status": {
+        "clock": "2026-12-08T11:11:38.585533+08:00",
+        "scorable_signal_days": 13,
+        "immature_predictions": 25,
+        "review": {
+          "minimum_matured_signal_days": 60,
+          "matured_signal_days": 13,
+          "ready_for_first_review": false,
+          "recommend_replace_official_555": false,
+          "reason": "60 個重疊的五日標籤只是最低觀察數。程式不能更換正式 555。"
+        },
+        "signal": {
+          "publish": true,
+          "reason": "today_close_is_stored",
+          "completed_session": "2026-12-07",
+          "path": "experiments/results/v2/v211/daily/2026-12-07.csv",
+          "created_at": "2026-12-07T17:55:49.298217+08:00",
+          "reread_rows": 5,
+          "planned_execution": "2026-12-08",
+          "forecast_entry_date": "2026-12-08",
+          "scheduled_rebalance_date": "2026-12-11",
+          "trade_eligible": false,
+          "execution_anchor": "2026-11-06",
+          "execution_policy": "exact_previous_session_signal_only; no carry-forward"
+        },
+        "book": {
+          "status": "updated",
+          "first_fill_completed": true,
+          "signals": 18,
+          "rebalance_is_every": 5,
+          "prediction_is": "daily",
+          "fill_price": "next_session_close",
+          "sessions": 22,
+          "open_nav": 97559.10178458145,
+          "cash_weight": 0.508103532172235,
+          "entry_cost": 102.49946722329611
+        }
+      },
+      "scoring": {
+        "matured_signal_days": 13,
+        "pending_predictions": 25,
+        "matured_today": [
+          "2026-11-27"
+        ],
+        "pending_labels": [
+          {
+            "signal": "2026-11-30",
+            "label_end": "2026-12-08"
+          },
+          {
+            "signal": "2026-12-02",
+            "label_end": "2026-12-10"
+          },
+          {
+            "signal": "2026-12-03",
+            "label_end": "2026-12-11"
+          },
+          {
+            "signal": "2026-12-04",
+            "label_end": "2026-12-14"
+          },
+          {
+            "signal": "2026-12-07",
+            "label_end": "2026-12-15"
+          }
+        ],
+        "next_label_end": "2026-12-08",
+        "metrics": {
+          "Direction_Accuracy": 0.6,
+          "Balanced_Accuracy": 0.5555555555555556,
+          "True_Positive_Rate": 1.0,
+          "True_Negative_Rate": 0.1111111111111111,
+          "Positive_Rate": 0.9538461538461539,
+          "Up_Rate": 0.5538461538461539,
+          "Prediction_Zero_Rate": 0.0,
+          "Actual_Zero_Rate": 0.03076923076923077,
+          "MAE": 4.729949067006494,
+          "RMSE": 5.777766785792381,
+          "Cross_Section_Spearman": 0.06153846153846153,
+          "Matured_Signal_Days": 13,
+          "Label_Overlap_Sessions": 5
+        }
+      },
+      "mature_stock_rows": 65,
+      "unique_mature_signal_days": 13,
+      "mature_dates": [
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27"
+      ],
+      "zero_forecast_MAE_pp_derived": 4.805463904174651,
+      "live_open_book_derived": {
+        "Initial_Capital": 100000.0,
+        "Start": "2026-11-06",
+        "End": "2026-12-07",
+        "Sessions": 22,
+        "ROI_Pct": -2.440898215418552,
+        "Final_Open_NAV": 97559.10178458145,
+        "MDD_Pct": -6.801179826511539,
+        "Sharpe": -1.054943676888624,
+        "Rebalance_Cost_Sum": 102.49946722329611,
+        "Liquidation_Cost_If_Closed": 212.35122575736122,
+        "ROI_If_Closed_Pct": -2.653249441175909,
+        "Trade_Sessions": 4,
+        "Skipped_Sessions": [
+          "2026-11-13"
+        ]
+      },
+      "equal_open_book_derived": {
+        "Initial_Capital": 100000.0,
+        "Start": "2026-11-06",
+        "End": "2026-12-07",
+        "Sessions": 22,
+        "ROI_Pct": -2.2881647080988055,
+        "Final_Open_NAV": 97711.8352919012,
+        "MDD_Pct": -6.700656482672674,
+        "Sharpe": -0.9891290705904708,
+        "Rebalance_Cost_Sum": 85.67159925928203,
+        "Liquidation_Cost_If_Closed": 212.6836719043664,
+        "ROI_If_Closed_Pct": -2.5008483800031733,
+        "Trade_Sessions": 4,
+        "Skipped_Sessions": [
+          "2026-11-13"
+        ]
+      },
+      "derived_metric_definition": "From saved NAV_Open, initial100000 included before first row; arithmetic daily returns, sample stdev,252 annualization,0 riskfree; costs recorded in NAV, no terminal sale unless ROI_If_Closed. Annualized Sharpe over22 sessions is unstable and descriptive.",
+      "benchmark_0050": null,
+      "new_acquisition_contract_mature_days": 0,
+      "new_acquisition_contract_first_signal_label_end": "2026-12-15",
+      "interpretation": "13 mature signal dates/65 correlated overlapping stock labels do not meet60-day minimum review; 25 pending. Direction accuracy60% has95.38% positive predictions and only11.11% negative recall; not a trade win rate. Nov5 publication is developer-recorded without independent pretrade receipt; old source completeness not established. Dec7 forecast entryDec8 is forecast_only and not eligible for the five-day book until Dec11 (requires fresh prior-session signal then)."
+    },
+    "v3_archived": {
+      "evidence_type": "All archived V3 versions are exploratory; validation-selection fixed before displayed holdout, but old history already observed and historical news availability incomplete; no live fills",
+      "v3_five_session": {
+        "source": "reports/research_v3/2026-11-10/",
+        "selection": {
+          "selected": "B0_benchmark",
+          "assessments": [
+            {
+              "candidate": "ridge_news",
+              "paired_control": "ridge_price",
+              "compound_validation_excess": -0.00812828433570778,
+              "paired_control_excess": -0.003614149493531893,
+              "compound_stress_excess": 0.0,
+              "rejection_reasons": [
+                "insufficient_positive_folds",
+                "nonpositive_validation_excess",
+                "news_does_not_beat_same_family_control",
+                "nonpositive_slippage_stress_excess"
+              ]
+            },
+            {
+              "candidate": "lstm_news",
+              "paired_control": "lstm_price",
+              "compound_validation_excess": 0.0,
+              "paired_control_excess": 0.0,
+              "compound_stress_excess": 0.0,
+              "rejection_reasons": [
+                "insufficient_positive_folds",
+                "nonpositive_validation_excess",
+                "news_does_not_beat_same_family_control",
+                "nonpositive_slippage_stress_excess"
+              ]
+            }
+          ],
+          "holdout_used_for_selection": false,
+          "prospective_deployment_allowed": false,
+          "historical_alpha_proven": false
+        },
+        "holdout_metrics": [
+          {
+            "Arm": "B0_benchmark",
+            "ROI_Pct": -0.5767343726534313,
+            "Final_NAV": 994232.6562734657,
+            "Initial_Capital": 1000000.0,
+            "Sharpe": -0.011709964300493252,
+            "MDD_Pct": -13.900532499390096,
+            "Total_Transaction_Cost": 4841.193726534312,
+            "Start": "2026-08-04",
+            "End": "2026-11-03",
+            "Sessions": 61.0,
+            "Mean_Core_Weight": 0.9826880700496408,
+            "Mean_Satellite_Weight": 0.0,
+            "Mean_Cash_Weight": 0.017311929950359163,
+            "Terminal_Residual_Holdings_Value": 0.0,
+            "Terminal_Fractional_Entitlement_Value": 0.0,
+            "Terminal_Unliquidated_Whole_Shares_Value": 0.0,
+            "Unfilled_Order_Count": 0.0,
+            "Partial_Order_Count": 0.0,
+            "Broker_Fees": 2846.9348251343754,
+            "Sell_Taxes": 996.6486264000001,
+            "Slippage_Cost": 997.6102749999367,
+            "Gross_Trading_Notional": 1995221.0130750001,
+            "Terminal_Receivables": 0.0,
+            "Unknown_Payment_Date_Event_Count": 0.0,
+            "Valuation_Protocol": "raw_price_corporate_action_receivable_ledger",
+            "Execution_Protocol": "integer_orders_fixed_at_signal_close_next_session_close_proxy",
+            "Live_Execution_Proven": "False",
+            "Benchmark": "0050.TW",
+            "Allocation_Mode": "benchmark",
+            "Benchmark_ROI_Pct": -0.5767343726534313,
+            "Benchmark_Total_Transaction_Cost": 4841.193726534312,
+            "Net_Excess_ROI_Pp": 0.0,
+            "Net_Relative_Wealth_Pct": 0.0,
+            "Annualized_Tracking_Error": 0.0,
+            "Information_Ratio": 0.0,
+            "Beta_To_0050": 1.0000000000000002,
+            "Slippage_Bps_Each_Side": 5.0,
+            "Tracking_Error_Annualized": 0.0,
+            "Relative_Wealth_Excess_Pct": 0.0
+          },
+          {
+            "Arm": "B1_equal",
+            "ROI_Pct": 1.1166666126601221,
+            "Final_NAV": 1011166.6661266013,
+            "Initial_Capital": 1000000.0,
+            "Sharpe": 0.3415198716808234,
+            "MDD_Pct": -11.03207766888964,
+            "Total_Transaction_Cost": 6569.633896688672,
+            "Start": "2026-08-04",
+            "End": "2026-11-03",
+            "Sessions": 61.0,
+            "Mean_Core_Weight": 0.7857700757026782,
+            "Mean_Satellite_Weight": 0.19536501165241374,
+            "Mean_Cash_Weight": 0.018840094557389903,
+            "Terminal_Residual_Holdings_Value": 0.0,
+            "Terminal_Fractional_Entitlement_Value": 0.0,
+            "Terminal_Unliquidated_Whole_Shares_Value": 0.0,
+            "Unfilled_Order_Count": 0.0,
+            "Partial_Order_Count": 0.0,
+            "Broker_Fees": 3947.12827181375,
+            "Sell_Taxes": 1560.6695248750002,
+            "Slippage_Cost": 1061.8360999999222,
+            "Gross_Trading_Notional": 2123663.39135,
+            "Terminal_Receivables": 0.0,
+            "Unknown_Payment_Date_Event_Count": 0.0,
+            "Valuation_Protocol": "raw_price_corporate_action_receivable_ledger",
+            "Execution_Protocol": "integer_orders_fixed_at_signal_close_next_session_close_proxy",
+            "Live_Execution_Proven": "False",
+            "Benchmark": "0050.TW",
+            "Allocation_Mode": "equal",
+            "Benchmark_ROI_Pct": -0.5767343726534313,
+            "Benchmark_Total_Transaction_Cost": 4841.193726534312,
+            "Net_Excess_ROI_Pp": 1.6934009853135534,
+            "Net_Relative_Wealth_Pct": 1.7032240639335727,
+            "Annualized_Tracking_Error": 0.03559412830097855,
+            "Information_Ratio": 1.8180316712038105,
+            "Beta_To_0050": 0.8675938474012818,
+            "Slippage_Bps_Each_Side": 5.0,
+            "Tracking_Error_Annualized": 0.03559412830097864,
+            "Relative_Wealth_Excess_Pct": 1.7032240639335727
+          },
+          {
+            "Arm": "ridge_price",
+            "ROI_Pct": -0.5767343726534313,
+            "Final_NAV": 994232.6562734657,
+            "Initial_Capital": 1000000.0,
+            "Sharpe": -0.011709964300493252,
+            "MDD_Pct": -13.900532499390096,
+            "Total_Transaction_Cost": 4841.193726534312,
+            "Start": "2026-08-04",
+            "End": "2026-11-03",
+            "Sessions": 61.0,
+            "Mean_Core_Weight": 0.9826880700496408,
+            "Mean_Satellite_Weight": 0.0,
+            "Mean_Cash_Weight": 0.017311929950359163,
+            "Terminal_Residual_Holdings_Value": 0.0,
+            "Terminal_Fractional_Entitlement_Value": 0.0,
+            "Terminal_Unliquidated_Whole_Shares_Value": 0.0,
+            "Unfilled_Order_Count": 0.0,
+            "Partial_Order_Count": 0.0,
+            "Broker_Fees": 2846.9348251343754,
+            "Sell_Taxes": 996.6486264000001,
+            "Slippage_Cost": 997.6102749999367,
+            "Gross_Trading_Notional": 1995221.0130750001,
+            "Terminal_Receivables": 0.0,
+            "Unknown_Payment_Date_Event_Count": 0.0,
+            "Valuation_Protocol": "raw_price_corporate_action_receivable_ledger",
+            "Execution_Protocol": "integer_orders_fixed_at_signal_close_next_session_close_proxy",
+            "Live_Execution_Proven": "False",
+            "Benchmark": "0050.TW",
+            "Allocation_Mode": "model",
+            "Benchmark_ROI_Pct": -0.5767343726534313,
+            "Benchmark_Total_Transaction_Cost": 4841.193726534312,
+            "Net_Excess_ROI_Pp": 0.0,
+            "Net_Relative_Wealth_Pct": 0.0,
+            "Annualized_Tracking_Error": 0.0,
+            "Information_Ratio": 0.0,
+            "Beta_To_0050": 1.0000000000000002,
+            "Slippage_Bps_Each_Side": 5.0,
+            "Tracking_Error_Annualized": 0.0,
+            "Relative_Wealth_Excess_Pct": 0.0
+          },
+          {
+            "Arm": "ridge_news",
+            "ROI_Pct": -0.5767343726534313,
+            "Final_NAV": 994232.6562734657,
+            "Initial_Capital": 1000000.0,
+            "Sharpe": -0.011709964300493252,
+            "MDD_Pct": -13.900532499390096,
+            "Total_Transaction_Cost": 4841.193726534312,
+            "Start": "2026-08-04",
+            "End": "2026-11-03",
+            "Sessions": 61.0,
+            "Mean_Core_Weight": 0.9826880700496408,
+            "Mean_Satellite_Weight": 0.0,
+            "Mean_Cash_Weight": 0.017311929950359163,
+            "Terminal_Residual_Holdings_Value": 0.0,
+            "Terminal_Fractional_Entitlement_Value": 0.0,
+            "Terminal_Unliquidated_Whole_Shares_Value": 0.0,
+            "Unfilled_Order_Count": 0.0,
+            "Partial_Order_Count": 0.0,
+            "Broker_Fees": 2846.9348251343754,
+            "Sell_Taxes": 996.6486264000001,
+            "Slippage_Cost": 997.6102749999367,
+            "Gross_Trading_Notional": 1995221.0130750001,
+            "Terminal_Receivables": 0.0,
+            "Unknown_Payment_Date_Event_Count": 0.0,
+            "Valuation_Protocol": "raw_price_corporate_action_receivable_ledger",
+            "Execution_Protocol": "integer_orders_fixed_at_signal_close_next_session_close_proxy",
+            "Live_Execution_Proven": "False",
+            "Benchmark": "0050.TW",
+            "Allocation_Mode": "model",
+            "Benchmark_ROI_Pct": -0.5767343726534313,
+            "Benchmark_Total_Transaction_Cost": 4841.193726534312,
+            "Net_Excess_ROI_Pp": 0.0,
+            "Net_Relative_Wealth_Pct": 0.0,
+            "Annualized_Tracking_Error": 0.0,
+            "Information_Ratio": 0.0,
+            "Beta_To_0050": 1.0000000000000002,
+            "Slippage_Bps_Each_Side": 5.0,
+            "Tracking_Error_Annualized": 0.0,
+            "Relative_Wealth_Excess_Pct": 0.0
+          }
+        ],
+        "interpretation": "News and price models stayed at0050 after cost gate; both−0.5767%, same0050. This is benchmark fallback, no alpha."
+      },
+      "v33_twenty_session": {
+        "source": "reports/research_v3_3/2026-11-17/",
+        "selection": {
+          "selected": "B0_benchmark",
+          "assessments": [
+            {
+              "candidate": "ridge_news",
+              "paired_control": "ridge_price",
+              "compound_validation_excess": -0.038087450302022985,
+              "paired_control_excess": -0.02148631870297979,
+              "compound_stress_excess": -0.032176874821267964,
+              "rejection_reasons": [
+                "insufficient_positive_folds",
+                "nonpositive_validation_excess",
+                "news_does_not_beat_same_family_control",
+                "nonpositive_slippage_stress_excess"
+              ]
+            },
+            {
+              "candidate": "hgb_news",
+              "paired_control": "hgb_price",
+              "compound_validation_excess": -0.021142973186049407,
+              "paired_control_excess": 0.02293624242455894,
+              "compound_stress_excess": -0.015343140549164191,
+              "rejection_reasons": [
+                "insufficient_positive_folds",
+                "nonpositive_validation_excess",
+                "news_does_not_beat_same_family_control",
+                "nonpositive_slippage_stress_excess"
+              ]
+            }
+          ],
+          "holdout_used_for_selection": false,
+          "prospective_deployment_allowed": false,
+          "historical_alpha_proven": false
+        },
+        "holdout_metrics": [
+          {
+            "Arm": "B0_benchmark",
+            "ROI_Pct": 15.904759519657773,
+            "Final_NAV": 1159047.5951965777,
+            "Initial_Capital": 1000000.0,
+            "Sharpe": 0.9709870678240267,
+            "MDD_Pct": -20.59993099720321,
+            "Total_Transaction_Cost": 5344.004803422349,
+            "Start": "2026-04-15",
+            "End": "2026-11-09",
+            "Sessions": 141.0,
+            "Mean_Core_Weight": 0.9922712950857646,
+            "Mean_Satellite_Weight": 0.0,
+            "Mean_Cash_Weight": 0.0071413384972642885,
+            "Terminal_Residual_Holdings_Value": 0.0,
+            "Terminal_Fractional_Entitlement_Value": 0.0,
+            "Terminal_Unliquidated_Whole_Shares_Value": 0.0,
+            "Unfilled_Order_Count": 0.0,
+            "Partial_Order_Count": 2.0,
+            "Broker_Fees": 3098.4565952225003,
+            "Sell_Taxes": 1161.8024082000002,
+            "Slippage_Cost": 1083.7457999998485,
+            "Gross_Trading_Notional": 2167412.9622,
+            "Terminal_Receivables": 0.0,
+            "Unknown_Payment_Date_Event_Count": 0.0,
+            "Valuation_Protocol": "raw_price_corporate_action_receivable_ledger",
+            "Execution_Protocol": "integer_orders_fixed_at_signal_close_next_session_close_proxy",
+            "Live_Execution_Proven": "False",
+            "Benchmark": "0050.TW",
+            "Allocation_Mode": "benchmark",
+            "Benchmark_ROI_Pct": 15.904759519657773,
+            "Benchmark_Total_Transaction_Cost": 5344.004803422349,
+            "Net_Excess_ROI_Pp": 0.0,
+            "Net_Relative_Wealth_Pct": 0.0,
+            "Annualized_Tracking_Error": 0.0,
+            "Information_Ratio": 0.0,
+            "Beta_To_0050": 0.9999999999999999,
+            "Slippage_Bps_Each_Side": 5.0,
+            "Tracking_Error_Annualized": 0.0,
+            "Relative_Wealth_Excess_Pct": 0.0
+          },
+          {
+            "Arm": "B1_equal",
+            "ROI_Pct": 17.04159594371557,
+            "Final_NAV": 1170415.9594371556,
+            "Initial_Capital": 1000000.0,
+            "Sharpe": 1.1076636991394193,
+            "MDD_Pct": -17.266655229489537,
+            "Total_Transaction_Cost": 6755.4075410342275,
+            "Start": "2026-04-15",
+            "End": "2026-11-09",
+            "Sessions": 141.0,
+            "Mean_Core_Weight": 0.7951912649284308,
+            "Mean_Satellite_Weight": 0.19526791541914526,
+            "Mean_Cash_Weight": 0.008269266236700122,
+            "Terminal_Residual_Holdings_Value": 0.0,
+            "Terminal_Fractional_Entitlement_Value": 0.0,
+            "Terminal_Unliquidated_Whole_Shares_Value": 0.0,
+            "Unfilled_Order_Count": 1.0,
+            "Partial_Order_Count": 3.0,
+            "Broker_Fees": 3751.2289910593754,
+            "Sell_Taxes": 1834.332424975,
+            "Slippage_Cost": 1169.8461249998509,
+            "Gross_Trading_Notional": 2339609.9697750006,
+            "Terminal_Receivables": 0.0,
+            "Unknown_Payment_Date_Event_Count": 0.0,
+            "Valuation_Protocol": "raw_price_corporate_action_receivable_ledger",
+            "Execution_Protocol": "integer_orders_fixed_at_signal_close_next_session_close_proxy",
+            "Live_Execution_Proven": "False",
+            "Benchmark": "0050.TW",
+            "Allocation_Mode": "equal",
+            "Benchmark_ROI_Pct": 15.904759519657773,
+            "Benchmark_Total_Transaction_Cost": 5344.004803422349,
+            "Net_Excess_ROI_Pp": 1.1368364240577975,
+            "Net_Relative_Wealth_Pct": 0.9808367048679933,
+            "Annualized_Tracking_Error": 0.04324221978951853,
+            "Information_Ratio": 0.1703327300744124,
+            "Beta_To_0050": 0.893513661076877,
+            "Slippage_Bps_Each_Side": 5.0,
+            "Tracking_Error_Annualized": 0.04324221978951864,
+            "Relative_Wealth_Excess_Pct": 0.9808367048679933
+          },
+          {
+            "Arm": "ridge_price",
+            "ROI_Pct": 12.88674305595594,
+            "Final_NAV": 1128867.4305595595,
+            "Initial_Capital": 1000000.0,
+            "Sharpe": 0.8415486065097625,
+            "MDD_Pct": -20.600804077207403,
+            "Total_Transaction_Cost": 10713.27126267039,
+            "Start": "2026-04-15",
+            "End": "2026-11-09",
+            "Sessions": 141.0,
+            "Mean_Core_Weight": 0.90948343035777,
+            "Mean_Satellite_Weight": 0.08098451853254084,
+            "Mean_Cash_Weight": 0.007962244876248175,
+            "Terminal_Residual_Holdings_Value": 0.0,
+            "Terminal_Fractional_Entitlement_Value": 0.0,
+            "Terminal_Unliquidated_Whole_Shares_Value": 0.0,
+            "Unfilled_Order_Count": 0.0,
+            "Partial_Order_Count": 5.0,
+            "Broker_Fees": 5714.965958395626,
+            "Sell_Taxes": 2999.990704275,
+            "Slippage_Cost": 1998.314599999766,
+            "Gross_Trading_Notional": 3996567.23915,
+            "Terminal_Receivables": 0.0,
+            "Unknown_Payment_Date_Event_Count": 0.0,
+            "Valuation_Protocol": "raw_price_corporate_action_receivable_ledger",
+            "Execution_Protocol": "integer_orders_fixed_at_signal_close_next_session_close_proxy",
+            "Live_Execution_Proven": "False",
+            "Benchmark": "0050.TW",
+            "Allocation_Mode": "model",
+            "Benchmark_ROI_Pct": 15.904759519657773,
+            "Benchmark_Total_Transaction_Cost": 5344.004803422349,
+            "Net_Excess_ROI_Pp": -3.0180164637018336,
+            "Net_Relative_Wealth_Pct": -2.60387621372008,
+            "Annualized_Tracking_Error": 0.0301215796522628,
+            "Information_Ratio": -1.6666605239579944,
+            "Beta_To_0050": 0.966642059479763,
+            "Slippage_Bps_Each_Side": 5.0,
+            "Tracking_Error_Annualized": 0.03012157965226277,
+            "Relative_Wealth_Excess_Pct": -2.60387621372008
+          },
+          {
+            "Arm": "ridge_news",
+            "ROI_Pct": 13.004870208538533,
+            "Final_NAV": 1130048.7020853853,
+            "Initial_Capital": 1000000.0,
+            "Sharpe": 0.8395585722547627,
+            "MDD_Pct": -20.600571647069277,
+            "Total_Transaction_Cost": 11720.99791461477,
+            "Start": "2026-04-15",
+            "End": "2026-11-09",
+            "Sessions": 141.0,
+            "Mean_Core_Weight": 0.8962887583849949,
+            "Mean_Satellite_Weight": 0.09339158527453177,
+            "Mean_Cash_Weight": 0.008769499997715592,
+            "Terminal_Residual_Holdings_Value": 0.0,
+            "Terminal_Fractional_Entitlement_Value": 0.0,
+            "Terminal_Unliquidated_Whole_Shares_Value": 0.0,
+            "Unfilled_Order_Count": 0.0,
+            "Partial_Order_Count": 5.0,
+            "Broker_Fees": 6063.4624796650005,
+            "Sell_Taxes": 3541.6583849500003,
+            "Slippage_Cost": 2115.87704999977,
+            "Gross_Trading_Notional": 4231690.95895,
+            "Terminal_Receivables": 0.0,
+            "Unknown_Payment_Date_Event_Count": 0.0,
+            "Valuation_Protocol": "raw_price_corporate_action_receivable_ledger",
+            "Execution_Protocol": "integer_orders_fixed_at_signal_close_next_session_close_proxy",
+            "Live_Execution_Proven": "False",
+            "Benchmark": "0050.TW",
+            "Allocation_Mode": "model",
+            "Benchmark_ROI_Pct": 15.904759519657773,
+            "Benchmark_Total_Transaction_Cost": 5344.004803422349,
+            "Net_Excess_ROI_Pp": -2.8998893111192405,
+            "Net_Relative_Wealth_Pct": -2.501958783346947,
+            "Annualized_Tracking_Error": 0.02817026731562467,
+            "Information_Ratio": -1.6636878032720168,
+            "Beta_To_0050": 0.9813668990765826,
+            "Slippage_Bps_Each_Side": 5.0,
+            "Tracking_Error_Annualized": 0.02817026731562468,
+            "Relative_Wealth_Excess_Pct": -2.501958783346947
+          }
+        ],
+        "interpretation": "Apr15–Nov9 initial1m,141valuation sessions; news13.0049%,Sharpe0.8396,MDD−20.6006% vs005015.9048%,0.9710,−20.5999%. News exceeds sameRidge-price by0.1181pp but trails0050by2.8999pp ROI (relativewealth−2.5020%). BothRidge/HGB news candidates failed3foldvalidation; retainedB0. B1equal17.0416% is a diagnostic reference, not chosen after holdout."
+      },
+      "v34_fixed_prediction_cost_allocation": {
+        "source": "reports/research_v3_4/2026-11-17/",
+        "holdout_metrics": [
+          {
+            "Split": "holdout",
+            "Fold": 0.0,
+            "Allocator": "benchmark",
+            "Arm": "B0_benchmark",
+            "ROI_Pct": 15.904759519657773,
+            "Final_NAV": 1159047.5951965777,
+            "Initial_Capital": 1000000.0,
+            "Sharpe": 0.9709870678240267,
+            "MDD_Pct": -20.59993099720321,
+            "Total_Transaction_Cost": 5344.004803422349,
+            "Start": "2026-04-15",
+            "End": "2026-11-09",
+            "Sessions": 141.0,
+            "Mean_Core_Weight": 0.9922712950857646,
+            "Mean_Satellite_Weight": 0.0,
+            "Mean_Cash_Weight": 0.0071413384972642885,
+            "Terminal_Residual_Holdings_Value": 0.0,
+            "Terminal_Fractional_Entitlement_Value": 0.0,
+            "Terminal_Unliquidated_Whole_Shares_Value": 0.0,
+            "Unfilled_Order_Count": 0.0,
+            "Partial_Order_Count": 2.0,
+            "Broker_Fees": 3098.4565952225003,
+            "Sell_Taxes": 1161.8024082000002,
+            "Slippage_Cost": 1083.7457999998485,
+            "Gross_Trading_Notional": 2167412.9622,
+            "Terminal_Receivables": 0.0,
+            "Unknown_Payment_Date_Event_Count": 0.0,
+            "Valuation_Protocol": "raw_price_corporate_action_receivable_ledger",
+            "Execution_Protocol": "integer_orders_fixed_at_signal_close_next_session_close_proxy",
+            "Live_Execution_Proven": "False",
+            "Benchmark": "0050.TW",
+            "Allocation_Mode": "benchmark",
+            "Benchmark_ROI_Pct": 15.904759519657773,
+            "Benchmark_Total_Transaction_Cost": 5344.004803422349,
+            "Net_Excess_ROI_Pp": 0.0,
+            "Net_Relative_Wealth_Pct": 0.0,
+            "Annualized_Tracking_Error": 0.0,
+            "Information_Ratio": 0.0,
+            "Beta_To_0050": 0.9999999999999999,
+            "Slippage_Bps_Each_Side": 5.0,
+            "Tracking_Error_Annualized": 0.0,
+            "Relative_Wealth_Excess_Pct": 0.0,
+            "Stress_Relative_Wealth_Excess_Pct": 0.0,
+            "News_Minus_Price_Pp": ""
+          },
+          {
+            "Split": "holdout",
+            "Fold": 0.0,
+            "Allocator": "legacy",
+            "Arm": "ridge_price",
+            "ROI_Pct": 12.88674305595594,
+            "Final_NAV": 1128867.4305595595,
+            "Initial_Capital": 1000000.0,
+            "Sharpe": 0.8415486065097625,
+            "MDD_Pct": -20.600804077207403,
+            "Total_Transaction_Cost": 10713.27126267039,
+            "Start": "2026-04-15",
+            "End": "2026-11-09",
+            "Sessions": 141.0,
+            "Mean_Core_Weight": 0.90948343035777,
+            "Mean_Satellite_Weight": 0.08098451853254084,
+            "Mean_Cash_Weight": 0.007962244876248175,
+            "Terminal_Residual_Holdings_Value": 0.0,
+            "Terminal_Fractional_Entitlement_Value": 0.0,
+            "Terminal_Unliquidated_Whole_Shares_Value": 0.0,
+            "Unfilled_Order_Count": 0.0,
+            "Partial_Order_Count": 5.0,
+            "Broker_Fees": 5714.965958395626,
+            "Sell_Taxes": 2999.990704275,
+            "Slippage_Cost": 1998.314599999766,
+            "Gross_Trading_Notional": 3996567.23915,
+            "Terminal_Receivables": 0.0,
+            "Unknown_Payment_Date_Event_Count": 0.0,
+            "Valuation_Protocol": "raw_price_corporate_action_receivable_ledger",
+            "Execution_Protocol": "integer_orders_fixed_at_signal_close_next_session_close_proxy",
+            "Live_Execution_Proven": "False",
+            "Benchmark": "0050.TW",
+            "Allocation_Mode": "model",
+            "Benchmark_ROI_Pct": 15.904759519657773,
+            "Benchmark_Total_Transaction_Cost": 5344.004803422349,
+            "Net_Excess_ROI_Pp": -3.0180164637018336,
+            "Net_Relative_Wealth_Pct": -2.60387621372008,
+            "Annualized_Tracking_Error": 0.0301215796522628,
+            "Information_Ratio": -1.6666605239580354,
+            "Beta_To_0050": 0.966642059479763,
+            "Slippage_Bps_Each_Side": 5.0,
+            "Tracking_Error_Annualized": 0.0301215796522628,
+            "Relative_Wealth_Excess_Pct": -2.60387621372008,
+            "Stress_Relative_Wealth_Excess_Pct": -0.8210748416250024,
+            "News_Minus_Price_Pp": 0.1181271525825931
+          },
+          {
+            "Split": "holdout",
+            "Fold": 0.0,
+            "Allocator": "incremental",
+            "Arm": "ridge_price",
+            "ROI_Pct": 12.894486525022053,
+            "Final_NAV": 1128944.8652502205,
+            "Initial_Capital": 1000000.0,
+            "Sharpe": 0.8423161329392574,
+            "MDD_Pct": -20.288541753726598,
+            "Total_Transaction_Cost": 8271.986283209191,
+            "Start": "2026-04-15",
+            "End": "2026-11-09",
+            "Sessions": 141.0,
+            "Mean_Core_Weight": 0.857813958976078,
+            "Mean_Satellite_Weight": 0.13225527126961034,
+            "Mean_Cash_Weight": 0.008388345827029742,
+            "Terminal_Residual_Holdings_Value": 0.0,
+            "Terminal_Fractional_Entitlement_Value": 0.0,
+            "Terminal_Unliquidated_Whole_Shares_Value": 0.0,
+            "Unfilled_Order_Count": 1.0,
+            "Partial_Order_Count": 4.0,
+            "Broker_Fees": 4448.157195684375,
+            "Sell_Taxes": 2281.233762525,
+            "Slippage_Cost": 1542.5953249998163,
+            "Gross_Trading_Notional": 3085129.6963750003,
+            "Terminal_Receivables": 0.0,
+            "Unknown_Payment_Date_Event_Count": 0.0,
+            "Valuation_Protocol": "raw_price_corporate_action_receivable_ledger",
+            "Execution_Protocol": "integer_orders_fixed_at_signal_close_next_session_close_proxy",
+            "Live_Execution_Proven": "False",
+            "Benchmark": "0050.TW",
+            "Allocation_Mode": "model",
+            "Benchmark_ROI_Pct": 15.904759519657773,
+            "Benchmark_Total_Transaction_Cost": 5344.004803422349,
+            "Net_Excess_ROI_Pp": -3.01027299463572,
+            "Net_Relative_Wealth_Pct": -2.5971953240843115,
+            "Annualized_Tracking_Error": 0.03157425075783161,
+            "Information_Ratio": -1.5888522787755393,
+            "Beta_To_0050": 0.965487089846943,
+            "Slippage_Bps_Each_Side": 5.0,
+            "Tracking_Error_Annualized": 0.03157425075783161,
+            "Relative_Wealth_Excess_Pct": -2.5971953240843115,
+            "Stress_Relative_Wealth_Excess_Pct": -1.7188803231338756,
+            "News_Minus_Price_Pp": -0.460438816530484
+          },
+          {
+            "Split": "holdout",
+            "Fold": 0.0,
+            "Allocator": "legacy",
+            "Arm": "ridge_news",
+            "ROI_Pct": 13.004870208538533,
+            "Final_NAV": 1130048.7020853853,
+            "Initial_Capital": 1000000.0,
+            "Sharpe": 0.8395585722547627,
+            "MDD_Pct": -20.600571647069277,
+            "Total_Transaction_Cost": 11720.99791461477,
+            "Start": "2026-04-15",
+            "End": "2026-11-09",
+            "Sessions": 141.0,
+            "Mean_Core_Weight": 0.8962887583849949,
+            "Mean_Satellite_Weight": 0.09339158527453177,
+            "Mean_Cash_Weight": 0.008769499997715592,
+            "Terminal_Residual_Holdings_Value": 0.0,
+            "Terminal_Fractional_Entitlement_Value": 0.0,
+            "Terminal_Unliquidated_Whole_Shares_Value": 0.0,
+            "Unfilled_Order_Count": 0.0,
+            "Partial_Order_Count": 5.0,
+            "Broker_Fees": 6063.4624796650005,
+            "Sell_Taxes": 3541.6583849500003,
+            "Slippage_Cost": 2115.87704999977,
+            "Gross_Trading_Notional": 4231690.95895,
+            "Terminal_Receivables": 0.0,
+            "Unknown_Payment_Date_Event_Count": 0.0,
+            "Valuation_Protocol": "raw_price_corporate_action_receivable_ledger",
+            "Execution_Protocol": "integer_orders_fixed_at_signal_close_next_session_close_proxy",
+            "Live_Execution_Proven": "False",
+            "Benchmark": "0050.TW",
+            "Allocation_Mode": "model",
+            "Benchmark_ROI_Pct": 15.904759519657773,
+            "Benchmark_Total_Transaction_Cost": 5344.004803422349,
+            "Net_Excess_ROI_Pp": -2.8998893111192405,
+            "Net_Relative_Wealth_Pct": -2.501958783346947,
+            "Annualized_Tracking_Error": 0.02817026731562467,
+            "Information_Ratio": -1.663687803272033,
+            "Beta_To_0050": 0.9813668990765826,
+            "Slippage_Bps_Each_Side": 5.0,
+            "Tracking_Error_Annualized": 0.02817026731562467,
+            "Relative_Wealth_Excess_Pct": -2.501958783346947,
+            "Stress_Relative_Wealth_Excess_Pct": -1.0701831477066048,
+            "News_Minus_Price_Pp": 0.1181271525825931
+          },
+          {
+            "Split": "holdout",
+            "Fold": 0.0,
+            "Allocator": "incremental",
+            "Arm": "ridge_news",
+            "ROI_Pct": 12.434047708491569,
+            "Final_NAV": 1124340.4770849156,
+            "Initial_Capital": 1000000.0,
+            "Sharpe": 0.8210235493569408,
+            "MDD_Pct": -20.277381783627092,
+            "Total_Transaction_Cost": 9158.074448514177,
+            "Start": "2026-04-15",
+            "End": "2026-11-09",
+            "Sessions": 141.0,
+            "Mean_Core_Weight": 0.8437639639427854,
+            "Mean_Satellite_Weight": 0.14618639617181167,
+            "Mean_Cash_Weight": 0.00850722470880403,
+            "Terminal_Residual_Holdings_Value": 0.0,
+            "Terminal_Fractional_Entitlement_Value": 0.0,
+            "Terminal_Unliquidated_Whole_Shares_Value": 0.0,
+            "Unfilled_Order_Count": 0.0,
+            "Partial_Order_Count": 4.0,
+            "Broker_Fees": 4827.092410964376,
+            "Sell_Taxes": 2659.64441255,
+            "Slippage_Cost": 1671.3376249998,
+            "Gross_Trading_Notional": 3342616.1555250003,
+            "Terminal_Receivables": 0.0,
+            "Unknown_Payment_Date_Event_Count": 0.0,
+            "Valuation_Protocol": "raw_price_corporate_action_receivable_ledger",
+            "Execution_Protocol": "integer_orders_fixed_at_signal_close_next_session_close_proxy",
+            "Live_Execution_Proven": "False",
+            "Benchmark": "0050.TW",
+            "Allocation_Mode": "model",
+            "Benchmark_ROI_Pct": 15.904759519657773,
+            "Benchmark_Total_Transaction_Cost": 5344.004803422349,
+            "Net_Excess_ROI_Pp": -3.470711811166204,
+            "Net_Relative_Wealth_Pct": -2.994451500999462,
+            "Annualized_Tracking_Error": 0.033412124635102756,
+            "Information_Ratio": -1.7310123971122515,
+            "Beta_To_0050": 0.9614786381499477,
+            "Slippage_Bps_Each_Side": 5.0,
+            "Tracking_Error_Annualized": 0.033412124635102756,
+            "Relative_Wealth_Excess_Pct": -2.994451500999462,
+            "Stress_Relative_Wealth_Excess_Pct": -2.12177021232951,
+            "News_Minus_Price_Pp": -0.460438816530484
+          }
+        ],
+        "interpretation": "SameV3.3predictions, dates,20day schedule and80/20 cap. Incremental news cost9158.07 vs old11720.998, but ROI12.4340% vs old13.0049%,Sharpe0.8210,MDD−20.2774%;005015.9048%. News loses0.4604pp to same incremental pricecontrol12.8945%. Cost savings did not improve return. Still1/3 positiveexcessvalidationfolds;no adoption."
+      },
+      "execution": "initial1m,integer-share signal-close orders,next-close ideal proxy;brokerfee0.1425%,min20,stock tax0.3%,ETFtax0.1%;5bps each side and15bpsstress; corporate action/receivable payment-date ledger. Live_Execution_Proven=False."
+    },
+    "news_dec7_postguard_evidence": {
+      "source": "experiments/results/v2/v211/market/news_scan_coverage.json",
+      "contract": {
+        "source_contract": "cnyes_tw_stock_pagination_v2",
+        "version": 2,
+        "first_signal_session": "2026-12-07",
+        "acquisition_source": "scripts/news_acquisition_v2.py",
+        "acquisition_source_sha256": "d3603dbf594976884b2fda76751c94513b0682663a19ec53b9d327b8adbf62ab",
+        "pagination_contract_source_sha256": "8cacecdb53aac36af276a8e5b5f5085567dfc7e4bdb19242e5e4945dcd26edae",
+        "frozen_inference_binding_changed": false,
+        "scoring_source": "scripts/news_update.py",
+        "model_id": "IDEA-CCNL/Erlangshen-Roberta-110M-Sentiment",
+        "scorer_revision": "7c257c5cde3225d0789acfa8d67eb043289b0295",
+        "scoring_config": {
+          "text_scope": "api_title_summary",
+          "max_characters": 1600,
+          "max_tokens": 256,
+          "formula": "P(positive)-P(negative)",
+          "round_decimals": 4
+        }
+      },
+      "session_receipt": {
+        "source_contract": "cnyes_tw_stock_pagination_v2",
+        "source_contract_version": 2,
+        "acquisition_scan_id": "1059d53bfb6326358dca8ed702464f9ce0932a78fce9ad67e33c9a4d21602283",
+        "pagination_complete": true,
+        "source_start": "2026-12-04",
+        "source_end": "2026-12-07",
+        "completed_at": "2026-12-07T17:55:32.768616+08:00",
+        "available_at": "2026-12-07T17:55:32.768616+08:00",
+        "timestamp_kind": "observed_completion",
+        "provenance_status": "observed_at_recorded_time",
+        "scoring_provenance_status": "resolved_checkpoint_recorded",
+        "news_provenance_path": "experiments/results/v2/v211/market/news_cache_provenance.jsonl",
+        "derived_feature_rows_sha256": "0be930ddd8b8a0cc5f3200df8431200fc854dce70d97c22461ed048f5cae0dc8",
+        "unverified_article_rows": 0
+      },
+      "materialization": {
+        "acquisition_scan_id": "1059d53bfb6326358dca8ed702464f9ce0932a78fce9ad67e33c9a4d21602283",
+        "derived_feature_rows_sha256": "0be930ddd8b8a0cc5f3200df8431200fc854dce70d97c22461ed048f5cae0dc8",
+        "materialized_at": "2026-12-07T17:55:33.249537+08:00",
+        "timestamp_kind": "observed_completion",
+        "recovered": false
+      },
+      "days": [
+        {
+          "date": "2026-12-04",
+          "articles": 109,
+          "pages": 4,
+          "returned_by_page": [
+            30,
+            30,
+            30,
+            19
+          ],
+          "pagination_complete": true,
+          "completed_at": "2026-12-07T17:55:23.133061+08:00"
+        },
+        {
+          "date": "2026-12-05",
+          "articles": 27,
+          "pages": 1,
+          "returned_by_page": [
+            27
+          ],
+          "pagination_complete": true,
+          "completed_at": "2026-12-07T17:55:23.710087+08:00"
+        },
+        {
+          "date": "2026-12-06",
+          "articles": 9,
+          "pages": 1,
+          "returned_by_page": [
+            9
+          ],
+          "pagination_complete": true,
+          "completed_at": "2026-12-07T17:55:24.153294+08:00"
+        },
+        {
+          "date": "2026-12-07",
+          "articles": 71,
+          "pages": 3,
+          "returned_by_page": [
+            30,
+            30,
+            11
+          ],
+          "pagination_complete": true,
+          "completed_at": "2026-12-07T17:55:25.544217+08:00"
+        }
+      ],
+      "skipped_previous_session_articles": 30,
+      "deferred_future_session_articles": 28,
+      "v211_Decision_At": "2026-12-07T17:55:43.567369+08:00",
+      "v211_Created_At": "2026-12-07T17:55:49.298217+08:00",
+      "validation": {
+        "valid": true,
+        "reason": "validated_complete_pagination",
+        "source_contract": "cnyes_tw_stock_pagination_v2",
+        "acquisition_scan_id": "1059d53bfb6326358dca8ed702464f9ce0932a78fce9ad67e33c9a4d21602283",
+        "source_available_at": "2026-12-07T17:55:32.768616+08:00",
+        "available_at": "2026-12-07T17:55:33.249537+08:00",
+        "derived_feature_rows_sha256": "0be930ddd8b8a0cc5f3200df8431200fc854dce70d97c22461ed048f5cae0dc8"
+      },
+      "interpretation": "Actual new-contract source receipt exists: pagination complete across Dec4–7, features materialized Dec7 17:55:33+08 before V211 decision17:55:43+08 and created17:55:49+08. This certifies recorded new-scan process, not provider historical immutability; Dec4 known incomplete source and earlier history remain unrepaired. Dec4 day109 at Dec7 full-day scan is a different cutoff/observation from Dec4 44-article predecision audit; do not conflate."
+    },
+    "meaningful_contributions": [
+      "Controlled identical444-prediction 2x2 news/risk ablation and exposure-matched controls; retained negative findings rather than reselecting on test.",
+      "V2.12 matched-target feature ablation with fold-specific fitted weights/scalers, fullcalendar label purging and next-close cost ledger.",
+      "V3 investable0050 benchmark with integer shares, ETF/stock cost differences, dividends receivable and payment-date cash, validation-only fallback policy.",
+      "V3.4 isolates allocator change under fixed model predictions and demonstrates lower transaction cost need not raise returns.",
+      "Versioned source receipts now record actual complete pagination and materialized feature availability before decision; append-only simulation and maturity tracking expose operations. These are methodology/engineering contributions, not proof of novel predictive alpha."
+    ],
+    "critical_gaps": [
+      "Historical news PIT membership/acquisition/scoring evidence missing; Dec4 known14/44 predecision source omission. Dec7 new receipt does not repair past.",
+      "Only13 matured forward dates/65 overlapping correlated rows; zero matured dates under new complete-pagination source contract at latest savedDec7 data.",
+      "No sameperiod0050 ledger for latest444/555 orV2.12/V2.11; do not substituteTWII orV3period0050.",
+      "Five-stock pool lacks preregistered historical selection evidence; survivorship/selection risk remains.",
+      "V2.11 initial publication evidence incomplete; paperexecution is ideal next-close proxy, no brokerfills.",
+      "PrivateRidge forward receipt/ledger chain and some oldV2.8artifacts unavailable publicly; cannot certifyfulllegacyreproduction.",
+      "FinMind raw data cannot be publicly redistributed; publicclone alone cannot reproduce allV3inputs."
+    ],
+    "presentation_recommendation": "Use3 separate result panels: latest444/555 overlay; fixedNov17V2.12same-standard and short papertracking; archivedV3sameperiod0050. Leadwith questionandconclusion: existingdata do not establish robust economic newsincrement orbenchmarksuperiority. Report dates,capital,cost andevidencetype with everyROI. Freeze/present results; continue newsource forwardobservation separately without moretuning of inspectedholdouts."
+  },
+  "lab": {
+    "parentEvidenceGitCommit": "97c37df7c2b2611f32692f44e32c935b0a463740",
+    "parentRunId": 48017183505,
+    "childRunId": 48018687317,
+    "childStatus": "success",
+    "readMethod": "Read-only exact Git blobs at parent commit; new child evidence to be read through GitHub API at a concrete commit. No checkout, fetch, dispatch, code edits or tests.",
+    "sourceFilesSha256": {
+      "reports/v4/latest.json": "a95a5e8b68e1ffeebfe1c46745aa30b84fb1881430a68158c5030155c13e522a",
+      "reports/v4_1/latest.json": "e71139f6b737d7a9e523586f9d7a8aa7b3fadddc6415c6071c9fc514134a51af",
+      "reports/v4_1_daily/latest.json": "104d7a1007186ac8b4fadcd95037a312cf0eb99b3955c477cd260c4750351197",
+      "reports/v4_1_quality/latest.json": "c9d9ca8255b39030b6ea67647dc0f147765cf3a0958159db8b38384ea434e51b",
+      "data/v4/refresh-status.json": "1181297e4acba4df8ee74cdab19bf8a5ef85e1ed56f5e50ed538e2cf7e542298",
+      "research/news_increment/protocol.json": "9cfbfecb5c59e74f02bd8769eccad9d17edff6c5ed00bf3daa33021b94ee4ee7",
+      "research/news_increment/blind_review_A.csv": "42980ab57d0184674c9e54a804890b34f5874ad205fce99d61a1c18fec90a079",
+      "research/news_increment/blind_review_B.csv": "9e6e0fcbbda48f11fa7bb467ab0a20368a30cfea4ea709fa5be6b4104ca6a5d1"
+    },
+    "daily": {
+      "reviewDate": "2026-12-08",
+      "generatedAt": "2026-12-08T08:19:00.709392Z",
+      "sourceDataAsOf": "2026-12-07",
+      "sourceGeneratedAt": "2026-12-08T08:13:05.347285Z",
+      "sourceAgeCalendarDays": 1,
+      "proposalEvidence": {
+        "claimedTrades": 0,
+        "contentHashesAndReceiptBindingsChecked": true,
+        "latestProposalRecordedAt": "2026-12-08T08:15:37.952642Z",
+        "latestReadbackAt": "2026-12-08T08:18:24.178752Z",
+        "meaning": "Fresh-start research targets and remote-readback observations; not continuing-account orders, fills or certified returns.",
+        "noCertifiedPerformance": true,
+        "pendingReceiptCount": 0,
+        "proposalCount": 34,
+        "publicationCertified": false,
+        "remoteReadbackReceiptCount": 34
+      },
+      "simulationOnly": true,
+      "publicationCertified": false,
+      "certifiedExecutedTrades": 0,
+      "brokerOrdersSubmitted": false
+    },
+    "refresh": {
+      "schemaVersion": 1,
+      "state": "updated",
+      "attemptedAt": "2026-12-08T08:12:52.314201Z",
+      "checkedAt": "2026-12-08T08:13:06.968722Z",
+      "snapshotSha256": "0715b7b15b7f36c260caa3d82be8690c356d13be40055d9e3f22c8f258dcfcee",
+      "dataAsOf": "2026-12-07",
+      "configSha256": "41cc43385cc5f558502071f2c8ad474c85ab2bb1e4d8359683ca1a97cd858278",
+      "marketUpdateCompleted": true,
+      "reason": null,
+      "waitingSince": null,
+      "missingSessions": [],
+      "retainedSnapshotAgeDays": 1,
+      "sourceSessions": {
+        "0050.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "0052.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "2301.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "2303.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "2308.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "2317.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "2330.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "2345.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "2356.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "2357.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "2379.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "2382.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "2395.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "2454.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "3034.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "3231.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "3443.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "3661.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "3711.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "6669.TW": {
+          "lastCompletedSession": "2026-12-08"
+        },
+        "AAPL": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "ADBE": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "AMAT": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "AMD": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "AMZN": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "ANET": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "ASML": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "AVGO": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "CRM": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "GOOGL": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "KLAC": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "LRCX": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "META": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "MSFT": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "MU": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "NOW": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "NVDA": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "ORCL": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "PANW": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "QCOM": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "QQQ": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "SPY": {
+          "lastCompletedSession": "2026-12-07"
+        },
+        "TWD=X": {
+          "lastCompletedSession": "2026-12-07"
+        }
+      },
+      "limitingSources": [
+        "AAPL",
+        "ADBE",
+        "AMAT",
+        "AMD",
+        "AMZN",
+        "ANET",
+        "ASML",
+        "AVGO",
+        "CRM",
+        "GOOGL",
+        "KLAC",
+        "LRCX",
+        "META",
+        "MSFT",
+        "MU",
+        "NOW",
+        "NVDA",
+        "ORCL",
+        "PANW",
+        "QCOM",
+        "QQQ",
+        "SPY",
+        "TWD=X"
+      ],
+      "previousDataAsOf": "2026-12-04",
+      "comparisonDateAdvanced": true,
+      "note": "Source snapshot fetched, validated and published; updated describes source acquisition, not a guarantee that a new comparison session was added. Common comparison date advanced from 2026-12-04 to 2026-12-07. Limiting observed source tails: AAPL, ADBE, AMAT, AMD, AMZN, ANET, ASML, AVGO, CRM, GOOGL, KLAC, LRCX, META, MSFT, MU, NOW, NVDA, ORCL, PANW, QCOM, QQQ, SPY, TWD=X."
+    },
+    "v4Historical": {
+      "period": {
+        "start": "2026-04-10",
+        "end": "2026-12-07"
+      },
+      "capitals": {
+        "100000": {
+          "initialCapital": 100000,
+          "endValue": 110374.68199513454,
+          "returnPct": 10.374681995134537,
+          "sharpe": 0.6087820616669745,
+          "maxDrawdownPct": -25.178007415712877,
+          "costTotalTwd": 3763.306668370519,
+          "estimatedLiquidationCostTwd": 697.5609660525978,
+          "estimatedLiquidatedValueTwd": 109677.12102908194,
+          "benchmarkReturnPct": 14.120591255679926,
+          "benchmarkSharpe": 0.705763354279958,
+          "benchmarkMddPct": -27.51073223175964,
+          "benchmarkCostTotalTwd": 245.6607564188509,
+          "excessReturnPp": -3.745909260545389,
+          "equalReturnPct": 21.196894697779236,
+          "turnover": 4.905407419312541,
+          "observations": 171,
+          "tradeCount": 105,
+          "sampleCounts": {
+            "dailyObservations": 171,
+            "twSessions": 164,
+            "usSessions": 167,
+            "trades": 105
+          }
+        },
+        "1000000": {
+          "initialCapital": 1000000,
+          "endValue": 1128886.3600508543,
+          "returnPct": 12.88863600508543,
+          "sharpe": 0.7091863710430257,
+          "maxDrawdownPct": -24.518269480129163,
+          "costTotalTwd": 16214.580200391176,
+          "estimatedLiquidationCostTwd": 4883.934338170222,
+          "estimatedLiquidatedValueTwd": 1124002.425712684,
+          "benchmarkReturnPct": 14.111673717416128,
+          "benchmarkSharpe": 0.7054534642452209,
+          "benchmarkMddPct": -27.51073223175966,
+          "benchmarkCostTotalTwd": 2534.5569620488072,
+          "excessReturnPp": -1.2230377123306972,
+          "equalReturnPct": 22.975720127959832,
+          "turnover": 5.018855688263246,
+          "observations": 171,
+          "tradeCount": 143,
+          "sampleCounts": {
+            "dailyObservations": 171,
+            "twSessions": 164,
+            "usSessions": 167,
+            "trades": 143
+          }
+        },
+        "10000000": {
+          "initialCapital": 10000000,
+          "endValue": 11312828.666403577,
+          "returnPct": 13.128286664035759,
+          "sharpe": 0.7185449193788205,
+          "maxDrawdownPct": -24.51154026158362,
+          "costTotalTwd": 140336.16570105133,
+          "estimatedLiquidationCostTwd": 48284.24538055381,
+          "estimatedLiquidatedValueTwd": 11264544.421023022,
+          "benchmarkReturnPct": 14.083487736549948,
+          "benchmarkSharpe": 0.7044736979565563,
+          "benchmarkMddPct": -27.51073223175966,
+          "benchmarkCostTotalTwd": 27809.344007126667,
+          "excessReturnPp": -0.9552010725141891,
+          "equalReturnPct": 23.55497878197386,
+          "turnover": 5.029239274534471,
+          "observations": 171,
+          "tradeCount": 159,
+          "sampleCounts": {
+            "dailyObservations": 171,
+            "twSessions": 164,
+            "usSessions": 167,
+            "trades": 159
+          }
+        },
+        "100000000": {
+          "initialCapital": 100000000,
+          "endValue": 113027355.41751724,
+          "returnPct": 13.02735541751725,
+          "sharpe": 0.7144508650314996,
+          "maxDrawdownPct": -24.52420780524345,
+          "costTotalTwd": 1508706.518115989,
+          "estimatedLiquidationCostTwd": 516553.1243003326,
+          "estimatedLiquidatedValueTwd": 112510802.29321691,
+          "benchmarkReturnPct": 13.655480584149892,
+          "benchmarkSharpe": 0.6899576940412385,
+          "benchmarkMddPct": -27.51073223175965,
+          "benchmarkCostTotalTwd": 342421.92750550894,
+          "excessReturnPp": -0.6281251666326426,
+          "equalReturnPct": 23.582117864785857,
+          "turnover": 5.029762973373044,
+          "observations": 171,
+          "tradeCount": 162,
+          "sampleCounts": {
+            "dailyObservations": 171,
+            "twSessions": 164,
+            "usSessions": 167,
+            "trades": 162
+          }
+        }
+      }
+    },
+    "v41": {
+      "selectionFrozenAt": "2026-11-24T16:37:30.657Z",
+      "selectionCriterion": {
+        "start": "2023-01-03",
+        "end": "2025-12-31",
+        "selectBy": "netReturnPct",
+        "tieBreak": [
+          "lowerTurnover",
+          "candidateId"
+        ],
+        "freezeFirstSelection": true,
+        "allowAutomaticReselection": false
+      },
+      "selectedCandidate": "broad-technology",
+      "validation": [
+        {
+          "id": "buffered-momentum",
+          "initialCapital": 100000,
+          "endValue": 234222.77720099577,
+          "returnPct": 134.22277720099575,
+          "sharpe": 1.4905987121633997,
+          "maxDrawdownPct": -23.608746052091924,
+          "costTotalTwd": 13727.985798173306,
+          "estimatedLiquidationCostTwd": 1200.3622933622585,
+          "estimatedLiquidatedValueTwd": 233022.4149076335,
+          "benchmarkReturnPct": 158.06228957950702,
+          "benchmarkSharpe": 1.553873600171849,
+          "benchmarkMddPct": -27.484997049886427,
+          "benchmarkCostTotalTwd": 247.69116654826215,
+          "excessReturnPp": -23.839512378511273,
+          "equalReturnPct": 226.06858375664177,
+          "turnover": 16.3479117838823,
+          "observations": 779,
+          "tradeCount": 367,
+          "sampleCounts": {
+            "dailyObservations": 779,
+            "twSessions": 724,
+            "usSessions": 752,
+            "trades": 367
+          }
+        },
+        {
+          "id": "growth-participation",
+          "initialCapital": 100000,
+          "endValue": 303488.2927167503,
+          "returnPct": 203.4882927167503,
+          "sharpe": 1.74984896831575,
+          "maxDrawdownPct": -27.520134991062385,
+          "costTotalTwd": 9564.336293233446,
+          "estimatedLiquidationCostTwd": 1476.9204013669666,
+          "estimatedLiquidatedValueTwd": 302011.37231538334,
+          "benchmarkReturnPct": 158.06228957950702,
+          "benchmarkSharpe": 1.553873600171849,
+          "benchmarkMddPct": -27.484997049886427,
+          "benchmarkCostTotalTwd": 247.69116654826215,
+          "excessReturnPp": 45.42600313724327,
+          "equalReturnPct": 226.06858375664177,
+          "turnover": 10.350009385818748,
+          "observations": 779,
+          "tradeCount": 244,
+          "sampleCounts": {
+            "dailyObservations": 779,
+            "twSessions": 724,
+            "usSessions": 752,
+            "trades": 244
+          }
+        },
+        {
+          "id": "broad-technology",
+          "initialCapital": 100000,
+          "endValue": 308824.7025661408,
+          "returnPct": 208.82470256614081,
+          "sharpe": 2.042584427000425,
+          "maxDrawdownPct": -23.420772463067763,
+          "costTotalTwd": 2051.7937365719667,
+          "estimatedLiquidationCostTwd": 2066.2073389627853,
+          "estimatedLiquidatedValueTwd": 306758.49522717803,
+          "benchmarkReturnPct": 158.06228957950702,
+          "benchmarkSharpe": 1.553873600171849,
+          "benchmarkMddPct": -27.484997049886427,
+          "benchmarkCostTotalTwd": 247.69116654826215,
+          "excessReturnPp": 50.76241298663379,
+          "equalReturnPct": 226.06858375664177,
+          "turnover": 0.8764494584430772,
+          "observations": 779,
+          "tradeCount": 66,
+          "sampleCounts": {
+            "dailyObservations": 779,
+            "twSessions": 724,
+            "usSessions": 752,
+            "trades": 66
+          }
+        }
+      ],
+      "exploratoryPeriod": {
+        "start": "2026-04-10",
+        "end": "2026-12-07"
+      },
+      "historicalCapitals": {
+        "100000": {
+          "initialCapital": 100000,
+          "endValue": 121015.57266539359,
+          "returnPct": 21.015572665393577,
+          "sharpe": 1.1148573149656773,
+          "maxDrawdownPct": -24.166699978461992,
+          "costTotalTwd": 1453.95972148944,
+          "estimatedLiquidationCostTwd": 1438.5709560820126,
+          "estimatedLiquidatedValueTwd": 119577.00170931157,
+          "benchmarkReturnPct": 14.120591255679926,
+          "benchmarkSharpe": 0.705763354279958,
+          "benchmarkMddPct": -27.51073223175964,
+          "benchmarkCostTotalTwd": 245.6607564188509,
+          "excessReturnPp": 6.894981409713651,
+          "equalReturnPct": 21.196894697779236,
+          "turnover": 0.8824597731527418,
+          "observations": 171,
+          "tradeCount": 45,
+          "sampleCounts": {
+            "dailyObservations": 171,
+            "twSessions": 164,
+            "usSessions": 167,
+            "trades": 45
+          }
+        },
+        "1000000": {
+          "initialCapital": 1000000,
+          "endValue": 1217392.043073726,
+          "returnPct": 21.739204307372596,
+          "sharpe": 1.141991106174648,
+          "maxDrawdownPct": -24.242408302328634,
+          "costTotalTwd": 4282.949753380459,
+          "estimatedLiquidationCostTwd": 5632.59466368168,
+          "estimatedLiquidatedValueTwd": 1211759.4484100442,
+          "benchmarkReturnPct": 14.111673717416128,
+          "benchmarkSharpe": 0.7054534642452209,
+          "benchmarkMddPct": -27.51073223175966,
+          "benchmarkCostTotalTwd": 2534.5569620488072,
+          "excessReturnPp": 7.627530589956468,
+          "equalReturnPct": 22.975720127959832,
+          "turnover": 0.8647134451751213,
+          "observations": 171,
+          "tradeCount": 49,
+          "sampleCounts": {
+            "dailyObservations": 171,
+            "twSessions": 164,
+            "usSessions": 167,
+            "trades": 49
+          }
+        },
+        "10000000": {
+          "initialCapital": 10000000,
+          "endValue": 12181909.850158941,
+          "returnPct": 21.81909850158941,
+          "sharpe": 1.1455759246485597,
+          "maxDrawdownPct": -24.232389424462752,
+          "costTotalTwd": 35944.114303446564,
+          "estimatedLiquidationCostTwd": 51115.543986033095,
+          "estimatedLiquidatedValueTwd": 12130794.306172907,
+          "benchmarkReturnPct": 14.083487736549948,
+          "benchmarkSharpe": 0.7044736979565563,
+          "benchmarkMddPct": -27.51073223175966,
+          "benchmarkCostTotalTwd": 27809.344007126667,
+          "excessReturnPp": 7.7356107650394605,
+          "equalReturnPct": 23.55497878197386,
+          "turnover": 0.864224699503474,
+          "observations": 171,
+          "tradeCount": 50,
+          "sampleCounts": {
+            "dailyObservations": 171,
+            "twSessions": 164,
+            "usSessions": 167,
+            "trades": 50
+          }
+        },
+        "100000000": {
+          "initialCapital": 100000000,
+          "endValue": 121817164.40372361,
+          "returnPct": 21.81716440372361,
+          "sharpe": 1.145437082299296,
+          "maxDrawdownPct": -24.231688610054547,
+          "costTotalTwd": 366047.1868227939,
+          "estimatedLiquidationCostTwd": 527032.371818318,
+          "estimatedLiquidatedValueTwd": 121290132.0319053,
+          "benchmarkReturnPct": 13.655480584149892,
+          "benchmarkSharpe": 0.6899576940412385,
+          "benchmarkMddPct": -27.51073223175965,
+          "benchmarkCostTotalTwd": 342421.92750550894,
+          "excessReturnPp": 8.161683819573717,
+          "equalReturnPct": 23.582117864785857,
+          "turnover": 0.8641827310313548,
+          "observations": 171,
+          "tradeCount": 51,
+          "sampleCounts": {
+            "dailyObservations": 171,
+            "twSessions": 164,
+            "usSessions": 167,
+            "trades": 51
+          }
+        }
+      },
+      "mainEqualPoolComparison": {
+        "endValue": 121196.89469777924,
+        "returnPct": 21.196894697779236,
+        "maxDrawdownPct": -26.229244517962393,
+        "cagrPct": null,
+        "sharpe": 1.0682757800820935,
+        "sharpeMetadata": {
+          "riskFreeRateAnnual": 0,
+          "annualizationFactor": 252,
+          "observations": 171,
+          "shortSample": true,
+          "estimateOnly": true,
+          "returnFrequency": "daily-on-shared-UTC-valuation-calendar",
+          "returnDefinition": "arithmetic NAV_t / NAV_(t-1) - 1; first observation uses initial capital",
+          "volatilityEstimator": "sample-standard-deviation-n-minus-one"
+        },
+        "cagrSuppressed": true,
+        "positiveDaysPct": 54.385964912280706,
+        "annualizedMetricsSuppressed": true
+      },
+      "forward": {
+        "latestValuationChanges": {
+          "news": {
+            "benchmarkPnlTwd": -5115.778221078523,
+            "benchmarkReturnPct": -4.916050759411561,
+            "excessDailyReturnPp": 2.0205947653339833,
+            "meaning": "Latest retained shared-UTC valuation interval; not a newly observed review-day return or actual account P&L.",
+            "previousValuationDate": "2026-12-04",
+            "strategyPnlTwd": -2879.452397512112,
+            "strategyReturnPct": -2.895455994077578,
+            "valuationDate": "2026-12-07",
+            "valuationDateEqualsTaipeiReviewDate": false
+          },
+          "price": {
+            "benchmarkPnlTwd": -5115.778221078523,
+            "benchmarkReturnPct": -4.916050759411561,
+            "excessDailyReturnPp": 2.0205947653339833,
+            "meaning": "Latest retained shared-UTC valuation interval; not a newly observed review-day return or actual account P&L.",
+            "previousValuationDate": "2026-12-04",
+            "strategyPnlTwd": -2879.452397512112,
+            "strategyReturnPct": -2.895455994077578,
+            "valuationDate": "2026-12-07",
+            "valuationDateEqualsTaipeiReviewDate": false
+          }
+        },
+        "latestValuationTrades": {
+          "news": {
+            "brokerOrdersSubmitted": false,
+            "costTwd": 0,
+            "meaning": "Retained research fills on this UTC valuation date, unrelated to fresh-start proposal execution.",
+            "simulatedFillCount": 0,
+            "simulatedFills": [],
+            "valuationDate": "2026-12-07"
+          },
+          "price": {
+            "brokerOrdersSubmitted": false,
+            "costTwd": 0,
+            "meaning": "Retained research fills on this UTC valuation date, unrelated to fresh-start proposal execution.",
+            "simulatedFillCount": 0,
+            "simulatedFills": [],
+            "valuationDate": "2026-12-07"
+          }
+        },
+        "meaning": "Fixed-rule causal simulation recomputed from retained sources; not a continuing published-order paper account.",
+        "metrics": {
+          "benchmark0050": {
+            "costTwd": 245.26301601606383,
+            "endValueTwd": 98946.98417584326,
+            "mddPct": -7.593870403573655,
+            "observations": 8,
+            "roiPct": -1.0530158241567444,
+            "sharpe": -0.5062944109701966
+          },
+          "incrementalNewsRoiPp": 0.0,
+          "news": {
+            "costTwd": 1211.1770388390262,
+            "endValueTwd": 96567.83339794798,
+            "mddPct": -5.909255616649611,
+            "observations": 8,
+            "roiPct": -3.4321666020520225,
+            "sharpe": -3.4153233023317977
+          },
+          "price": {
+            "costTwd": 1211.1770388390262,
+            "endValueTwd": 96567.83339794798,
+            "mddPct": -5.909255616649611,
+            "observations": 8,
+            "roiPct": -3.4321666020520225,
+            "sharpe": -3.4153233023317977
+          }
+        },
+        "readiness": {
+          "counts": {
+            "TW": 8,
+            "US": 7
+          },
+          "minimumSessions": 2,
+          "ready": true,
+          "reason": "ready"
+        },
+        "startDate": "2026-11-26",
+        "status": "observed"
+      },
+      "newsActionFunnel": {
+        "marketDecisions": 4,
+        "withObservedNews": 4,
+        "withNonzeroNews": 2,
+        "withRankChanges": 0,
+        "withSelectedNameChanges": 0,
+        "withWeightChanges": 0,
+        "withOrderChanges": 0,
+        "withFillChanges": 0
+      },
+      "tradesIdentical": true,
+      "seriesIdentical": true
+    },
+    "newsQuality": {
+      "generatedAt": "2026-12-08T08:16:15.092Z",
+      "evidenceCutoffAt": "2026-12-08T08:13:29.460Z",
+      "sourceDataAsOf": "2026-12-07",
+      "summary": {
+        "rawRecords": 6717,
+        "scoreLedgerRecords": 6717,
+        "entityMatchedRecords": 2298,
+        "directionalRuleRecords": 54,
+        "matchedDirectionalRuleRecords": 19,
+        "eligibleMatchedRecords": 963,
+        "deduplicatedCandidateGroups": 953,
+        "directionalGroups": 9,
+        "neutralGroups": 944,
+        "deduplicatedRecords": 10,
+        "possibleReprintClusters": 3
+      }
+    },
+    "humanReview": {
+      "status": "unlabeled",
+      "sampleSize": 120,
+      "accuracyMeasured": false
+    },
+    "blindReview": {
+      "research/news_increment/blind_review_A.csv": {
+        "rows": 120,
+        "nonemptyHumanFields": {
+          "human_entity_match": 0,
+          "human_direction": 0,
+          "human_event_type": 0,
+          "human_stale_status": 0,
+          "known_prior_sample_id": 0,
+          "evidence_note": 0,
+          "reviewer": 0,
+          "reviewed_at": 0
+        }
+      },
+      "research/news_increment/blind_review_B.csv": {
+        "rows": 120,
+        "nonemptyHumanFields": {
+          "human_entity_match": 0,
+          "human_direction": 0,
+          "human_event_type": 0,
+          "human_stale_status": 0,
+          "known_prior_sample_id": 0,
+          "evidence_note": 0,
+          "reviewer": 0,
+          "reviewed_at": 0
+        }
+      }
+    },
+    "protocolInference": {
+      "primaryComparison": "news-minus-price",
+      "primaryMetric": "net-terminal-ROI-percentage-point-difference",
+      "plannedValuationDays": 252,
+      "minimumDaysForDescriptiveInterval": 40,
+      "intervalMetric": "paired-mean-arithmetic-daily-net-return-percentage-points",
+      "blockLength": 20,
+      "draws": 2000,
+      "seed": 42,
+      "confidenceLevel": 0.95,
+      "practicalEquivalenceDailyPp": 0.002,
+      "thresholdBasis": "fixed-engineering-materiality-assumption-not-optimized-on-returns",
+      "automaticAdoption": false,
+      "multipleCandidateSearch": false
+    },
+    "limitations": [
+      "Historical 2026 data already seen; current curated universe retains selection/survivorship bias; validation choice is frozen, not independent forward proof.",
+      "No broker orders or continuing published-order paper-account; 34 proposals/readbacks do not certify trades or ROI.",
+      "The paired price/news comparison is causal replay; compare each model with its own same-period benchmark and control, not ROIs across different windows.",
+      "Reported NAV has incurred costs, no forced terminal liquidation; extra estimates disclosed separately.",
+      "Short-sample Sharpe is an estimate, not stable annual risk-adjusted performance.",
+      "Title-only scores lack completed human ground truth; counts are not accuracy or independent events.",
+      "Modeled impact/ADV capacity, fractional adjusted units, fee floors and cash constraints do not establish broker execution capacity.",
+      "0050 differs in country/currency/technology exposure; raw outperformance is not attributable to news."
+    ],
+    "childEvidenceGitCommit": "275b47698e599763afcbdb73208e28895265fc0f",
+    "childRun": {
+      "id": 48018687317,
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2026-12-08T08:20:44Z",
+      "updated_at": "2026-12-08T08:22:58Z",
+      "head_sha": "97c37df7c2b2611f32692f44e32c935b0a463740",
+      "html_url": "https://github.com/tKe1vin/tw-us-portfolio-lab/actions/runs/48018687317"
+    },
+    "childSourceFilesSha256": {
+      "reports/news_increment/latest.json": "1e5e6dc714e907f8f4c0bdcb4359e9e73bb5ff561f204aa073acba5d3d5d7b9c",
+      "reports/news_increment/latest.md": "e379c16e47895f030f8c097856188dbd261a9ffb0fd02a9bf760cd2b28628382"
+    },
+    "childReport": {
+      "reviewDate": "2026-12-08",
+      "generatedAt": "2026-12-08T08:22:05.356Z",
+      "sourceDataAsOf": "2026-12-07",
+      "sourceGeneratedAt": "2026-12-08T08:13:05.347285Z",
+      "manualLabelsCompleted": false,
+      "note": "Human truth remains blank until real review; missing news and neutral rules are separate. No automatic adoption or broker orders."
+    },
+    "v42": {
+      "status": "observed_causal_replay_not_published_orders",
+      "activation": {
+        "observedAt": "2026-12-01T18:36:37.272Z",
+        "forwardStartDate": "2026-12-02",
+        "remoteCommit": "f714da60d70211392a59fa2a6d8f14bd17f1c171",
+        "remoteReadbackVerified": true,
+        "publicationCertified": false,
+        "brokerOrdersSubmitted": false
+      },
+      "period": {
+        "start": "2026-12-02",
+        "end": "2026-12-07"
+      },
+      "readiness": {
+        "ready": true,
+        "counts": {
+          "TW": 4,
+          "US": 4
+        },
+        "minimumSessions": 2,
+        "reason": "ready"
+      },
+      "inference": {
+        "pairedReturnDays": 3,
+        "meanDailyDifferencePp": -7.192108326300091e-05,
+        "intervalUnit": "paired-mean-arithmetic-daily-net-return-percentage-points",
+        "confidenceInterval": null,
+        "blockLength": 20,
+        "draws": 2000,
+        "seed": 42,
+        "status": "insufficient_observations",
+        "plannedValuationDays": 252,
+        "finalEvaluationReady": false,
+        "materialityDailyPp": 0.002,
+        "interpretation": "insufficient_evidence",
+        "automaticAdoption": false
+      },
+      "capitals": {
+        "100000": {
+          "price": {
+            "initialCapital": 100000,
+            "endValue": 92942.10502534494,
+            "returnPct": -7.057894974655065,
+            "sharpe": -19.70130371286114,
+            "maxDrawdownPct": -7.057894974655065,
+            "costTotalTwd": 1212.1943714031356,
+            "estimatedLiquidationCostTwd": 1301.8136225158833,
+            "estimatedLiquidatedValueTwd": 91640.29140282905,
+            "benchmarkReturnPct": -7.8382478003749085,
+            "benchmarkSharpe": -13.604563079278755,
+            "benchmarkMddPct": -7.8382478003749085,
+            "benchmarkCostTotalTwd": 246.09202859432685,
+            "excessReturnPp": 0.7803528257198433,
+            "equalReturnPct": -7.433279469632625,
+            "turnover": 0.9766649286514221,
+            "observations": 4,
+            "tradeCount": 36,
+            "sampleCounts": {
+              "dailyObservations": 4,
+              "twSessions": 4,
+              "usSessions": 4,
+              "trades": 36
+            }
+          },
+          "news": {
+            "initialCapital": 100000,
+            "endValue": 92941.89794161572,
+            "returnPct": -7.058102058384275,
+            "sharpe": -19.700983404443562,
+            "maxDrawdownPct": -7.058102058384275,
+            "costTotalTwd": 1212.1948605855332,
+            "estimatedLiquidationCostTwd": 1301.8133787054458,
+            "estimatedLiquidatedValueTwd": 91640.08456291028,
+            "benchmarkReturnPct": -7.8382478003749085,
+            "benchmarkSharpe": -13.604563079278755,
+            "benchmarkMddPct": -7.8382478003749085,
+            "benchmarkCostTotalTwd": 246.09202859432685,
+            "excessReturnPp": 0.7801457419906335,
+            "equalReturnPct": -7.433279469632625,
+            "turnover": 0.9766748975637489,
+            "observations": 4,
+            "tradeCount": 36,
+            "sampleCounts": {
+              "dailyObservations": 4,
+              "twSessions": 4,
+              "usSessions": 4,
+              "trades": 36
+            }
+          },
+          "newsIncrementRoiPp": -0.00020708372920985596,
+          "terminalNewsMinusPriceTwd": -0.20708372921217233,
+          "funnel": {
+            "marketDecisions": 2,
+            "withObservedNews": 2,
+            "withNonzeroNews": 1,
+            "weightsChanged": 1,
+            "ordersChanged": 1,
+            "fillsChanged": 1
+          },
+          "decisions": [
+            {
+              "market": "TW",
+              "signalTime": "2026-12-02T05:30:00.000Z",
+              "observedCompanies": 5,
+              "nonzeroCompanies": 0,
+              "uniqueMatchedNewsIds": 25,
+              "weightL1": 0,
+              "weightsChanged": false,
+              "ordersChanged": false,
+              "fillsChanged": false
+            },
+            {
+              "market": "US",
+              "signalTime": "2026-12-02T21:00:00.000Z",
+              "observedCompanies": 20,
+              "nonzeroCompanies": 4,
+              "uniqueMatchedNewsIds": 767,
+              "weightL1": 0.0002918444891011982,
+              "weightsChanged": true,
+              "ordersChanged": true,
+              "fillsChanged": true
+            }
+          ],
+          "economicFillComparison": {
+            "excludedMetadata": [
+              "orderId",
+              "id",
+              "arm",
+              "model",
+              "mode"
+            ],
+            "priceFillCount": 36,
+            "newsFillCount": 36,
+            "differentEconomicFillKeys": 12,
+            "changedFillMarkets": [
+              "US"
+            ]
+          },
+          "newsExecutionSummary": {
+            "totalOrders": 36,
+            "filledOrders": 36,
+            "completedWithResidualOrders": 0,
+            "partiallyFilledOrders": 0,
+            "expiredOrders": 0,
+            "cancelledOrders": 0,
+            "fillCount": 36,
+            "participationLimit": 0.01,
+            "maxParticipationObserved": 2.063556288185157e-06,
+            "impactCostTwd": 0.799106155324344,
+            "spreadCostTwd": 66.27673581020913,
+            "feeCostTwd": 965.1190186200006,
+            "taxCostTwd": 0,
+            "fxCostTwd": 180,
+            "residualCashTwd": 4269.838395965193,
+            "unfilledNotionalTwd": 0,
+            "historicalUnfilledNotionalTwd": 0,
+            "activeUnfilledNotionalTwd": 0,
+            "unfilledNotionalDescription": "unfilledNotionalTwd and activeUnfilledNotionalTwd mark only the current pending/open/partial queue at end prices; historicalUnfilledNotionalTwd separately includes every historical expired, cancelled and dust remainder in historicalResidualOrders.",
+            "estimatedLiquidationCostTwd": 1301.8133787054458,
+            "estimatedLiquidationSessions": 1,
+            "liquidationEstimateComplete": true,
+            "terminalLiquidationExecuted": false,
+            "terminalValuation": "marked-holdings-plus-separate-capacity-aware-cost-estimate"
+          },
+          "newsConstraintBreaches": [
+            {
+              "date": "2026-12-03",
+              "market": "US",
+              "sector": "semiconductor",
+              "constraint": "sector-drift",
+              "weight": 0.4002094884186321,
+              "limit": 0.4
+            }
+          ]
+        },
+        "1000000": {
+          "price": {
+            "initialCapital": 1000000,
+            "endValue": 937018.6042403689,
+            "returnPct": -6.298139575963102,
+            "sharpe": -15.242228341655967,
+            "maxDrawdownPct": -6.298139575963102,
+            "costTotalTwd": 3785.0909913314804,
+            "estimatedLiquidationCostTwd": 4611.549523403194,
+            "estimatedLiquidatedValueTwd": 932407.0547169658,
+            "benchmarkReturnPct": -7.846310719593719,
+            "benchmarkSharpe": -13.632170200177155,
+            "benchmarkMddPct": -7.846310719593719,
+            "benchmarkCostTotalTwd": 2548.1915977985745,
+            "excessReturnPp": 1.5481711436306167,
+            "equalReturnPct": -6.595565709564832,
+            "turnover": 0.9926480798187568,
+            "observations": 4,
+            "tradeCount": 40,
+            "sampleCounts": {
+              "dailyObservations": 4,
+              "twSessions": 4,
+              "usSessions": 4,
+              "trades": 40
+            }
+          },
+          "news": {
+            "initialCapital": 1000000,
+            "endValue": 937017.3286325403,
+            "returnPct": -6.298267136745972,
+            "sharpe": -15.242149157319123,
+            "maxDrawdownPct": -6.298267136745972,
+            "costTotalTwd": 3785.0937847800865,
+            "estimatedLiquidationCostTwd": 4611.547541969346,
+            "estimatedLiquidatedValueTwd": 932405.781090571,
+            "benchmarkReturnPct": -7.846310719593719,
+            "benchmarkSharpe": -13.632170200177155,
+            "benchmarkMddPct": -7.846310719593719,
+            "benchmarkCostTotalTwd": 2548.1915977985745,
+            "excessReturnPp": 1.5480435828477468,
+            "equalReturnPct": -6.595565709564832,
+            "turnover": 0.9926507531332431,
+            "observations": 4,
+            "tradeCount": 40,
+            "sampleCounts": {
+              "dailyObservations": 4,
+              "twSessions": 4,
+              "usSessions": 4,
+              "trades": 40
+            }
+          },
+          "newsIncrementRoiPp": -0.00012756078286990657,
+          "terminalNewsMinusPriceTwd": -1.2756078286329284,
+          "funnel": {
+            "marketDecisions": 2,
+            "withObservedNews": 2,
+            "withNonzeroNews": 1,
+            "weightsChanged": 1,
+            "ordersChanged": 1,
+            "fillsChanged": 1
+          },
+          "decisions": [
+            {
+              "market": "TW",
+              "signalTime": "2026-12-02T05:30:00.000Z",
+              "observedCompanies": 5,
+              "nonzeroCompanies": 0,
+              "uniqueMatchedNewsIds": 25,
+              "weightL1": 0,
+              "weightsChanged": false,
+              "ordersChanged": false,
+              "fillsChanged": false
+            },
+            {
+              "market": "US",
+              "signalTime": "2026-12-02T21:00:00.000Z",
+              "observedCompanies": 20,
+              "nonzeroCompanies": 4,
+              "uniqueMatchedNewsIds": 767,
+              "weightL1": 0.0002918444891011722,
+              "weightsChanged": true,
+              "ordersChanged": true,
+              "fillsChanged": true
+            }
+          ],
+          "economicFillComparison": {
+            "excludedMetadata": [
+              "orderId",
+              "id",
+              "arm",
+              "model",
+              "mode"
+            ],
+            "priceFillCount": 40,
+            "newsFillCount": 40,
+            "differentEconomicFillKeys": 15,
+            "changedFillMarkets": [
+              "US"
+            ]
+          },
+          "newsExecutionSummary": {
+            "totalOrders": 38,
+            "filledOrders": 37,
+            "completedWithResidualOrders": 0,
+            "partiallyFilledOrders": 1,
+            "expiredOrders": 0,
+            "cancelledOrders": 0,
+            "fillCount": 40,
+            "participationLimit": 0.01,
+            "maxParticipationObserved": 2.063556288185157e-05,
+            "impactCostTwd": 25.522502028371306,
+            "spreadCostTwd": 678.407560680392,
+            "feeCostTwd": 1281.1637220713224,
+            "taxCostTwd": 0,
+            "fxCostTwd": 1800,
+            "residualCashTwd": 29627.542821127474,
+            "unfilledNotionalTwd": 2948.653296331769,
+            "historicalUnfilledNotionalTwd": 2948.653296331769,
+            "activeUnfilledNotionalTwd": 2948.653296331769,
+            "unfilledNotionalDescription": "unfilledNotionalTwd and activeUnfilledNotionalTwd mark only the current pending/open/partial queue at end prices; historicalUnfilledNotionalTwd separately includes every historical expired, cancelled and dust remainder in historicalResidualOrders.",
+            "estimatedLiquidationCostTwd": 4611.547541969346,
+            "estimatedLiquidationSessions": 1,
+            "liquidationEstimateComplete": true,
+            "terminalLiquidationExecuted": false,
+            "terminalValuation": "marked-holdings-plus-separate-capacity-aware-cost-estimate"
+          },
+          "newsConstraintBreaches": [
+            {
+              "date": "2026-12-03",
+              "market": "TW",
+              "sector": "semiconductor",
+              "constraint": "sector-drift",
+              "weight": 0.4001041435575898,
+              "limit": 0.4
+            },
+            {
+              "date": "2026-12-03",
+              "market": "US",
+              "sector": "semiconductor",
+              "constraint": "sector-drift",
+              "weight": 0.40002852643243697,
+              "limit": 0.4
+            },
+            {
+              "date": "2026-12-04",
+              "market": "TW",
+              "sector": "semiconductor",
+              "constraint": "sector-drift",
+              "weight": 0.4051483674367263,
+              "limit": 0.4
+            },
+            {
+              "date": "2026-12-04",
+              "market": "US",
+              "sector": "semiconductor",
+              "constraint": "sector-drift",
+              "weight": 0.400024868903469,
+              "limit": 0.4
+            },
+            {
+              "date": "2026-12-07",
+              "market": "TW",
+              "sector": "semiconductor",
+              "constraint": "sector-drift",
+              "weight": 0.40897496361807306,
+              "limit": 0.4
+            }
+          ]
+        },
+        "10000000": {
+          "price": {
+            "initialCapital": 10000000,
+            "endValue": 9375999.637754938,
+            "returnPct": -6.240003622450619,
+            "sharpe": -14.973027619012017,
+            "maxDrawdownPct": -6.240003622450619,
+            "costTotalTwd": 31874.338367389006,
+            "estimatedLiquidationCostTwd": 40672.899205509835,
+            "estimatedLiquidatedValueTwd": 9335326.738549428,
+            "benchmarkReturnPct": -7.871793989447518,
+            "benchmarkSharpe": -13.719526499123567,
+            "benchmarkMddPct": -7.871793989447518,
+            "benchmarkCostTotalTwd": 28240.17056314234,
+            "excessReturnPp": 1.6317903669968992,
+            "equalReturnPct": -6.54497862476423,
+            "turnover": 0.9922235149340675,
+            "observations": 4,
+            "tradeCount": 40,
+            "sampleCounts": {
+              "dailyObservations": 4,
+              "twSessions": 4,
+              "usSessions": 4,
+              "trades": 40
+            }
+          },
+          "news": {
+            "initialCapital": 10000000,
+            "endValue": 9375986.843059167,
+            "returnPct": -6.240131569408325,
+            "sharpe": -14.972958429666217,
+            "maxDrawdownPct": -6.240131569408325,
+            "costTotalTwd": 31874.406253582445,
+            "estimatedLiquidationCostTwd": 40672.91253328342,
+            "estimatedLiquidatedValueTwd": 9335313.930525884,
+            "benchmarkReturnPct": -7.871793989447518,
+            "benchmarkSharpe": -13.719526499123567,
+            "benchmarkMddPct": -7.871793989447518,
+            "benchmarkCostTotalTwd": 28240.17056314234,
+            "excessReturnPp": 1.6316624200391932,
+            "equalReturnPct": -6.54497862476423,
+            "turnover": 0.9922261896305384,
+            "observations": 4,
+            "tradeCount": 40,
+            "sampleCounts": {
+              "dailyObservations": 4,
+              "twSessions": 4,
+              "usSessions": 4,
+              "trades": 40
+            }
+          },
+          "newsIncrementRoiPp": -0.0001279469577060155,
+          "terminalNewsMinusPriceTwd": -12.79469577036798,
+          "funnel": {
+            "marketDecisions": 2,
+            "withObservedNews": 2,
+            "withNonzeroNews": 1,
+            "weightsChanged": 1,
+            "ordersChanged": 1,
+            "fillsChanged": 1
+          },
+          "decisions": [
+            {
+              "market": "TW",
+              "signalTime": "2026-12-02T05:30:00.000Z",
+              "observedCompanies": 5,
+              "nonzeroCompanies": 0,
+              "uniqueMatchedNewsIds": 25,
+              "weightL1": 0,
+              "weightsChanged": false,
+              "ordersChanged": false,
+              "fillsChanged": false
+            },
+            {
+              "market": "US",
+              "signalTime": "2026-12-02T21:00:00.000Z",
+              "observedCompanies": 20,
+              "nonzeroCompanies": 4,
+              "uniqueMatchedNewsIds": 767,
+              "weightL1": 0.00029184448910120515,
+              "weightsChanged": true,
+              "ordersChanged": true,
+              "fillsChanged": true
+            }
+          ],
+          "economicFillComparison": {
+            "excludedMetadata": [
+              "orderId",
+              "id",
+              "arm",
+              "model",
+              "mode"
+            ],
+            "priceFillCount": 40,
+            "newsFillCount": 40,
+            "differentEconomicFillKeys": 15,
+            "changedFillMarkets": [
+              "US"
+            ]
+          },
+          "newsExecutionSummary": {
+            "totalOrders": 38,
+            "filledOrders": 37,
+            "completedWithResidualOrders": 0,
+            "partiallyFilledOrders": 1,
+            "expiredOrders": 0,
+            "cancelledOrders": 0,
+            "fillCount": 40,
+            "participationLimit": 0.01,
+            "maxParticipationObserved": 0.00020635562881851568,
+            "impactCostTwd": 807.1418095001635,
+            "spreadCostTwd": 6784.017928377213,
+            "feeCostTwd": 6283.246515705076,
+            "taxCostTwd": 0,
+            "fxCostTwd": 18000,
+            "residualCashTwd": 302223.294446417,
+            "unfilledNotionalTwd": 29620.84246469687,
+            "historicalUnfilledNotionalTwd": 29620.84246469687,
+            "activeUnfilledNotionalTwd": 29620.84246469687,
+            "unfilledNotionalDescription": "unfilledNotionalTwd and activeUnfilledNotionalTwd mark only the current pending/open/partial queue at end prices; historicalUnfilledNotionalTwd separately includes every historical expired, cancelled and dust remainder in historicalResidualOrders.",
+            "estimatedLiquidationCostTwd": 40672.91253328342,
+            "estimatedLiquidationSessions": 1,
+            "liquidationEstimateComplete": true,
+            "terminalLiquidationExecuted": false,
+            "terminalValuation": "marked-holdings-plus-separate-capacity-aware-cost-estimate"
+          },
+          "newsConstraintBreaches": [
+            {
+              "date": "2026-12-03",
+              "market": "TW",
+              "sector": "semiconductor",
+              "constraint": "sector-drift",
+              "weight": 0.40010834375796983,
+              "limit": 0.4
+            },
+            {
+              "date": "2026-12-03",
+              "market": "US",
+              "sector": "semiconductor",
+              "constraint": "sector-drift",
+              "weight": 0.4000090961666219,
+              "limit": 0.4
+            },
+            {
+              "date": "2026-12-04",
+              "market": "TW",
+              "sector": "semiconductor",
+              "constraint": "sector-drift",
+              "weight": 0.4051535608256344,
+              "limit": 0.4
+            },
+            {
+              "date": "2026-12-04",
+              "market": "US",
+              "sector": "semiconductor",
+              "constraint": "sector-drift",
+              "weight": 0.40000437289698265,
+              "limit": 0.4
+            },
+            {
+              "date": "2026-12-07",
+              "market": "TW",
+              "sector": "semiconductor",
+              "constraint": "sector-drift",
+              "weight": 0.4089822933359838,
+              "limit": 0.4
+            }
+          ]
+        },
+        "100000000": {
+          "price": {
+            "initialCapital": 100000000,
+            "endValue": 93749376.75249523,
+            "returnPct": -6.250623247504771,
+            "sharpe": -15.030701966558816,
+            "maxDrawdownPct": -6.250623247504771,
+            "costTotalTwd": 329684.34771453484,
+            "estimatedLiquidationCostTwd": 416086.8204708281,
+            "estimatedLiquidatedValueTwd": 93333289.9320244,
+            "benchmarkReturnPct": -7.952240270852928,
+            "benchmarkSharpe": -13.996230466884516,
+            "benchmarkMddPct": -7.952240270852928,
+            "benchmarkCostTotalTwd": 369475.03877046984,
+            "excessReturnPp": 1.701617023348157,
+            "equalReturnPct": -6.55615794358686,
+            "turnover": 0.9922597511753627,
+            "observations": 4,
+            "tradeCount": 40,
+            "sampleCounts": {
+              "dailyObservations": 4,
+              "twSessions": 4,
+              "usSessions": 4,
+              "trades": 40
+            }
+          },
+          "news": {
+            "initialCapital": 100000000,
+            "endValue": 93749247.58377305,
+            "returnPct": -6.250752416226957,
+            "sharpe": -15.030637324242768,
+            "maxDrawdownPct": -6.250752416226957,
+            "costTotalTwd": 329686.2905383828,
+            "estimatedLiquidationCostTwd": 416088.00179245253,
+            "estimatedLiquidatedValueTwd": 93333159.5819806,
+            "benchmarkReturnPct": -7.952240270852928,
+            "benchmarkSharpe": -13.996230466884516,
+            "benchmarkMddPct": -7.952240270852928,
+            "benchmarkCostTotalTwd": 369475.03877046984,
+            "excessReturnPp": 1.701487854625971,
+            "equalReturnPct": -6.55615794358686,
+            "turnover": 0.9922624351428688,
+            "observations": 4,
+            "tradeCount": 40,
+            "sampleCounts": {
+              "dailyObservations": 4,
+              "twSessions": 4,
+              "usSessions": 4,
+              "trades": 40
+            }
+          },
+          "newsIncrementRoiPp": -0.00012916872218582398,
+          "terminalNewsMinusPriceTwd": -129.16872218251228,
+          "funnel": {
+            "marketDecisions": 2,
+            "withObservedNews": 2,
+            "withNonzeroNews": 1,
+            "weightsChanged": 1,
+            "ordersChanged": 1,
+            "fillsChanged": 1
+          },
+          "decisions": [
+            {
+              "market": "TW",
+              "signalTime": "2026-12-02T05:30:00.000Z",
+              "observedCompanies": 5,
+              "nonzeroCompanies": 0,
+              "uniqueMatchedNewsIds": 25,
+              "weightL1": 0,
+              "weightsChanged": false,
+              "ordersChanged": false,
+              "fillsChanged": false
+            },
+            {
+              "market": "US",
+              "signalTime": "2026-12-02T21:00:00.000Z",
+              "observedCompanies": 20,
+              "nonzeroCompanies": 4,
+              "uniqueMatchedNewsIds": 767,
+              "weightL1": 0.00029184448910119995,
+              "weightsChanged": true,
+              "ordersChanged": true,
+              "fillsChanged": true
+            }
+          ],
+          "economicFillComparison": {
+            "excludedMetadata": [
+              "orderId",
+              "id",
+              "arm",
+              "model",
+              "mode"
+            ],
+            "priceFillCount": 40,
+            "newsFillCount": 40,
+            "differentEconomicFillKeys": 15,
+            "changedFillMarkets": [
+              "US"
+            ]
+          },
+          "newsExecutionSummary": {
+            "totalOrders": 38,
+            "filledOrders": 37,
+            "completedWithResidualOrders": 0,
+            "partiallyFilledOrders": 1,
+            "expiredOrders": 0,
+            "cancelledOrders": 0,
+            "fillCount": 40,
+            "participationLimit": 0.01,
+            "maxParticipationObserved": 0.0020635562881851574,
+            "impactCostTwd": 25521.426211425023,
+            "spreadCostTwd": 67835.42507582056,
+            "feeCostTwd": 56329.43925113741,
+            "taxCostTwd": 0,
+            "fxCostTwd": 180000,
+            "residualCashTwd": 3016018.7717266334,
+            "unfilledNotionalTwd": 300615.09872807167,
+            "historicalUnfilledNotionalTwd": 300615.09872807167,
+            "activeUnfilledNotionalTwd": 300615.09872807167,
+            "unfilledNotionalDescription": "unfilledNotionalTwd and activeUnfilledNotionalTwd mark only the current pending/open/partial queue at end prices; historicalUnfilledNotionalTwd separately includes every historical expired, cancelled and dust remainder in historicalResidualOrders.",
+            "estimatedLiquidationCostTwd": 416088.00179245253,
+            "estimatedLiquidationSessions": 1,
+            "liquidationEstimateComplete": true,
+            "terminalLiquidationExecuted": false,
+            "terminalValuation": "marked-holdings-plus-separate-capacity-aware-cost-estimate"
+          },
+          "newsConstraintBreaches": [
+            {
+              "date": "2026-12-03",
+              "market": "TW",
+              "sector": "semiconductor",
+              "constraint": "sector-drift",
+              "weight": 0.40012160408489966,
+              "limit": 0.4
+            },
+            {
+              "date": "2026-12-03",
+              "market": "US",
+              "sector": "semiconductor",
+              "constraint": "sector-drift",
+              "weight": 0.400008120476107,
+              "limit": 0.4
+            },
+            {
+              "date": "2026-12-04",
+              "market": "TW",
+              "sector": "semiconductor",
+              "constraint": "sector-drift",
+              "weight": 0.40517005917179083,
+              "limit": 0.4
+            },
+            {
+              "date": "2026-12-04",
+              "market": "US",
+              "sector": "semiconductor",
+              "constraint": "sector-drift",
+              "weight": 0.4000024913392447,
+              "limit": 0.4
+            },
+            {
+              "date": "2026-12-07",
+              "market": "TW",
+              "sector": "semiconductor",
+              "constraint": "sector-drift",
+              "weight": 0.40900577220375123,
+              "limit": 0.4
+            }
+          ]
+        }
+      },
+      "simulationOnly": true,
+      "publicationCertified": false,
+      "brokerOrdersSubmitted": false
+    },
+    "conclusions": [
+      "Updated common valuation date Dec7; this replaces the earlier same-day Dec4 report. Taiwan tails Dec8; US/FX tails Dec7, so current same-period results end Dec7.",
+      "V4.1 historical exploratory ROI21.015573% exceeds0050 14.120591% by6.894981pp; simple all-pool equal21.196895% remains higher by.181322pp. This does not establish news alpha.",
+      "V4.1 forward causal replay Nov26–Dec7 ROI−3.432167% underperforms0050−1.053016% by2.379151pp; usable/nonzero news has yet to change actions or returns.",
+      "V4.2 forward causal replay Dec2–Dec7 news ROI−7.058102% outperforms same-window0050−7.838248% by.780146pp, but price-control−7.057895% is better: incremental news−.000207084pp=−NT$.207083729 at100k. Benchmark outperformance is not news benefit.",
+      "V4.2 has4valuations,3paired return observations and2market decisions, with1US decision changing economic fills; evidence remains insufficient.",
+      "All four V4.2 capital scenarios have tiny negative news incremental ROI; larger-capital fee/capacity variations do not add independent news samples.",
+      "Manual blind truth fields remain empty in both120-row forms; no classification accuracy can be reported.",
+      "Presentation can report the reproducible exploratory comparison and preliminary neutral/negative news increments, with short samples, cost/capacity and evidence-account limits. Stable alpha/profitable-live-execution/validated-news-accuracy claims remain unsupported."
+    ]
+  },
+  "tracking": {
+    "asOfUtc": "2026-12-12T05:38:03Z",
+    "asOfTaipei": "2026-12-12T13:38:03+08:00",
+    "purpose": "Publication snapshot readback; no full operational health audit or new dispatch",
+    "stockRef": "fca1da7ca552739e0dbb912549d73b8ea54afa8f",
+    "labRef": "97b9195511dff5ecd78c6985941dbf6961268803",
+    "sourceHashes": [
+      {
+        "repo": "tKe1vin/tw-stock-lstm-research",
+        "path": "reports/latest/four_systems.json",
+        "ref": "fca1da7ca552739e0dbb912549d73b8ea54afa8f",
+        "gitBlobSha": "f84cb064585682a396a0eb774d62a03394f33e36",
+        "sha256": "a6585b8864ba4d2cb4a992ba489839bfd3ae3677b07144589f7df1956a3bd376",
+        "bytes": 7989,
+        "localRaw": "raw/stock/reports/latest/four_systems.json",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-stock-lstm-research/blob/fca1da7ca552739e0dbb912549d73b8ea54afa8f/reports/latest/four_systems.json"
+      },
+      {
+        "repo": "tKe1vin/tw-stock-lstm-research",
+        "path": "reports/latest/paired_research.json",
+        "ref": "fca1da7ca552739e0dbb912549d73b8ea54afa8f",
+        "gitBlobSha": "e39d88803a8800e64ea7c0be7b0ecf6d5544e081",
+        "sha256": "961bdd570b309a15c08a55a18e6261fe47d0b0ebabff31575cff694ea78fcded",
+        "bytes": 456,
+        "localRaw": "raw/stock/reports/latest/paired_research.json",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-stock-lstm-research/blob/fca1da7ca552739e0dbb912549d73b8ea54afa8f/reports/latest/paired_research.json"
+      },
+      {
+        "repo": "tKe1vin/tw-stock-lstm-research",
+        "path": "reports/daily/2026-12-11/paired/metrics.csv",
+        "ref": "fca1da7ca552739e0dbb912549d73b8ea54afa8f",
+        "gitBlobSha": "56348d60e284ab9a28cac5364377eb0feecf79be",
+        "sha256": "f4d464900f2d93ae02eafea9efe5c325c8a2f65a9258adcec80d6f76be5f8e34",
+        "bytes": 2273,
+        "localRaw": "raw/stock/reports/daily/2026-12-11/paired/metrics.csv",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-stock-lstm-research/blob/fca1da7ca552739e0dbb912549d73b8ea54afa8f/reports/daily/2026-12-11/paired/metrics.csv"
+      },
+      {
+        "repo": "tKe1vin/tw-stock-lstm-research",
+        "path": "reports/daily/2026-12-11/paired/analysis/contrasts.csv",
+        "ref": "fca1da7ca552739e0dbb912549d73b8ea54afa8f",
+        "gitBlobSha": "506f4ec3e234d71bb5e6923dc249dc3fce88d9ed",
+        "sha256": "ffe5519852a7bc7f183000a6767d176a8b7c8d2e55967fbf3ef6025adfae2b60",
+        "bytes": 1317,
+        "localRaw": "raw/stock/reports/daily/2026-12-11/paired/analysis/contrasts.csv",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-stock-lstm-research/blob/fca1da7ca552739e0dbb912549d73b8ea54afa8f/reports/daily/2026-12-11/paired/analysis/contrasts.csv"
+      },
+      {
+        "repo": "tKe1vin/tw-stock-lstm-research",
+        "path": "reports/daily/2026-12-11/paired/protocol.json",
+        "ref": "fca1da7ca552739e0dbb912549d73b8ea54afa8f",
+        "gitBlobSha": "84ab20e1d6e9b81550fbb379199b4bbb6598e027",
+        "sha256": "689e876400be9308cdb89d274e0c412e5a0ffd5f3818760a6b5f29a9329eb5bb",
+        "bytes": 16151,
+        "localRaw": "raw/stock/reports/daily/2026-12-11/paired/protocol.json",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-stock-lstm-research/blob/fca1da7ca552739e0dbb912549d73b8ea54afa8f/reports/daily/2026-12-11/paired/protocol.json"
+      },
+      {
+        "repo": "tKe1vin/tw-stock-lstm-research",
+        "path": "experiments/results/v2/v211/status.json",
+        "ref": "fca1da7ca552739e0dbb912549d73b8ea54afa8f",
+        "gitBlobSha": "0cb71f7182c976d52d244f67095c3f3e0c6bbe92",
+        "sha256": "661110d9d702da69d9163508a5ee731966c4f63891ffc4686ba06c5a5fb619ed",
+        "bytes": 7281,
+        "localRaw": "raw/stock/experiments/results/v2/v211/status.json",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-stock-lstm-research/blob/fca1da7ca552739e0dbb912549d73b8ea54afa8f/experiments/results/v2/v211/status.json"
+      },
+      {
+        "repo": "tKe1vin/tw-stock-lstm-research",
+        "path": "experiments/results/v2/v211/live_book.csv",
+        "ref": "fca1da7ca552739e0dbb912549d73b8ea54afa8f",
+        "gitBlobSha": "ec901aa3402633b3f1e9b7ab7358525dca2a237d",
+        "sha256": "340eb846dbbc54d7d11d189a9e61de248bb466f911b37b947b7f0f2c26065ba0",
+        "bytes": 231,
+        "localRaw": "raw/stock/experiments/results/v2/v211/live_book.csv",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-stock-lstm-research/blob/fca1da7ca552739e0dbb912549d73b8ea54afa8f/experiments/results/v2/v211/live_book.csv"
+      },
+      {
+        "repo": "tKe1vin/tw-stock-lstm-research",
+        "path": "experiments/results/v2/v211/live_nav.csv",
+        "ref": "fca1da7ca552739e0dbb912549d73b8ea54afa8f",
+        "gitBlobSha": "74112b46806d1ca8309167ce03d35c380f9d6787",
+        "sha256": "bedfb8eefa2b9cd684ede4a8e75a1f9ef42c495ef8b43ca5aef4dfaa70cd7134",
+        "bytes": 3372,
+        "localRaw": "raw/stock/experiments/results/v2/v211/live_nav.csv",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-stock-lstm-research/blob/fca1da7ca552739e0dbb912549d73b8ea54afa8f/experiments/results/v2/v211/live_nav.csv"
+      },
+      {
+        "repo": "tKe1vin/tw-stock-lstm-research",
+        "path": "experiments/results/v2/v211/equal_nav.csv",
+        "ref": "fca1da7ca552739e0dbb912549d73b8ea54afa8f",
+        "gitBlobSha": "bd8341e5f4a8bd3e7983e5c1cc4d4f5312bf381d",
+        "sha256": "87a5c46dd1c7f4c55a4de363f872c69f1b19391f87181b93454e9d8950fff2fd",
+        "bytes": 3414,
+        "localRaw": "raw/stock/experiments/results/v2/v211/equal_nav.csv",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-stock-lstm-research/blob/fca1da7ca552739e0dbb912549d73b8ea54afa8f/experiments/results/v2/v211/equal_nav.csv"
+      },
+      {
+        "repo": "tKe1vin/tw-stock-lstm-research",
+        "path": "experiments/results/v2/v211/live_fills.csv",
+        "ref": "fca1da7ca552739e0dbb912549d73b8ea54afa8f",
+        "gitBlobSha": "51f01f80ad2f5933448d489ba6fd14872cbfe5b4",
+        "sha256": "b0a8c0ce27b17f3f6dc937ba2c000580ec4d227cf544c8dab42ec592dc97096c",
+        "bytes": 4082,
+        "localRaw": "raw/stock/experiments/results/v2/v211/live_fills.csv",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-stock-lstm-research/blob/fca1da7ca552739e0dbb912549d73b8ea54afa8f/experiments/results/v2/v211/live_fills.csv"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "reports/v4/latest.json",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "2789f8cd968d0653fd7d36aa9723517465c45707",
+        "sha256": "8990adeeff2b18e4d3fdfea68a45e323521d1759a83792314573079eb3565667",
+        "bytes": 4235264,
+        "localRaw": "raw/lab/reports/v4/latest.json",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/reports/v4/latest.json"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "reports/v4_1/latest.json",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "6f7aad6d7abe6c8e5ef70ed6965502161523bce0",
+        "sha256": "4a05b621b459bdc1a37a763149d719cd1a08878dd4670d17041950d52781fa00",
+        "bytes": 3833749,
+        "localRaw": "raw/lab/reports/v4_1/latest.json",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/reports/v4_1/latest.json"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "reports/v4_1_daily/latest.json",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "b41196bea31d5d1bedd3f72ac481c157a437a50b",
+        "sha256": "9a6fbb0bd988fcaeffd7e49c8fbae2c935e19c3f3d56aed1b18bdfa37521d06a",
+        "bytes": 28898,
+        "localRaw": "raw/lab/reports/v4_1_daily/latest.json",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/reports/v4_1_daily/latest.json"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "reports/news_increment/latest.json",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "7b599716509663db229e8b22fc381fe18deb2e71",
+        "sha256": "8d815ae8ac9472fc8d1d6e7548b1da7f994144ca77b87807d398413b313ef074",
+        "bytes": 2345425,
+        "localRaw": "raw/lab/reports/news_increment/latest.json",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/reports/news_increment/latest.json"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "data/news_increment/activation.json",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "24f457a74e0ac65bfa9dcc458604733de21a002e",
+        "sha256": "d5a3e6f43e3100c29513770f3c1436c00d24a394379f2eef74006f48b1d9b18e",
+        "bytes": 1868,
+        "localRaw": "raw/lab/data/news_increment/activation.json",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/data/news_increment/activation.json"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "research/news_increment/blind_review_A.csv",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "ce5e36563a98b9e0ff8ee446c0c9f1e73037cc84",
+        "sha256": "42980ab57d0184674c9e54a804890b34f5874ad205fce99d61a1c18fec90a079",
+        "bytes": 51490,
+        "localRaw": "raw/lab/research/news_increment/blind_review_A.csv",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/research/news_increment/blind_review_A.csv"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "research/news_increment/blind_review_B.csv",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "28d9aab911738c66a010c8fbff13a0fe49fdf86c",
+        "sha256": "9e6e0fcbbda48f11fa7bb467ab0a20368a30cfea4ea709fa5be6b4104ca6a5d1",
+        "bytes": 51490,
+        "localRaw": "raw/lab/research/news_increment/blind_review_B.csv",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/research/news_increment/blind_review_B.csv"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "research/news_increment/protocol.json",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "8618ef7e697216a4f5854d22bfc87aca58bdd17c",
+        "sha256": "9cfbfecb5c59e74f02bd8769eccad9d17edff6c5ed00bf3daa33021b94ee4ee7",
+        "bytes": 2688,
+        "localRaw": "raw/lab/research/news_increment/protocol.json",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/research/news_increment/protocol.json"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "lib/news-increment-study.mjs",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "08579c49a474b76145a3703b05c477d357d1b4b4",
+        "sha256": "241c9fc9718f696058478c543a96b618d2c5d17dc958435478f974f15675381a",
+        "bytes": 14885,
+        "localRaw": "raw/lab/lib/news-increment-study.mjs",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/lib/news-increment-study.mjs"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "lib/v42-engine.mjs",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "1d48fecf32078fc6427e1ef951e777e62dee5d93",
+        "sha256": "a414c3e007c8fecb16089496225a360541c0cbb361d63fcc872de3f6652b360c",
+        "bytes": 70550,
+        "localRaw": "raw/lab/lib/v42-engine.mjs",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/lib/v42-engine.mjs"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "scripts/research-news-increment.mjs",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "0ea1a9e83531fb1a18685f49c640ee43fe6f116b",
+        "sha256": "91f7ad43c7ac6fbd0fcf83dbb6bbf5824116f86875d71ee55c8596c1502b6175",
+        "bytes": 1179,
+        "localRaw": "raw/lab/scripts/research-news-increment.mjs",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/scripts/research-news-increment.mjs"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "scripts/research-news-increment-core.mjs",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "68316c2465414381b266fe557eedd7a038360985",
+        "sha256": "f141f24864c0b9381b9e6705a2a5aaa8a2844adc20767b7aedd61bbcbab8bc43",
+        "bytes": 19121,
+        "localRaw": "raw/lab/scripts/research-news-increment-core.mjs",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/scripts/research-news-increment-core.mjs"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "config/v4.json",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "9870973f16aaffe14cfc190ed244ea06ac2fab03",
+        "sha256": "41cc43385cc5f558502071f2c8ad474c85ab2bb1e4d8359683ca1a97cd858278",
+        "bytes": 9005,
+        "localRaw": "raw/lab/config/v4.json",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/config/v4.json"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "config/v4_1.json",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "c07ee92a56759ff61857d32ac74c43b01d6ba2e3",
+        "sha256": "832a21c4de16b37d98859479976b32536bebd8975fa06da44f018b01255a3ae6",
+        "bytes": 2603,
+        "localRaw": "raw/lab/config/v4_1.json",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/config/v4_1.json"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "lib/engine.mjs",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "fc1655d7a872f5b4532e788cced3f336bbd4b7fc",
+        "sha256": "1d5aa82e56f61da1b95c2271955706ac308b152e00459de67e82bbee43cacd26",
+        "bytes": 26943,
+        "localRaw": "raw/lab/lib/engine.mjs",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/lib/engine.mjs"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "lib/v4-engine.mjs",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "47f0d26dfadf07b9339375ca44cb72445415eeb8",
+        "sha256": "29a5436d76cb1ebd49449f6c323ce5412ccfb15cbec5fa2775fea0fc109353e2",
+        "bytes": 60752,
+        "localRaw": "raw/lab/lib/v4-engine.mjs",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/lib/v4-engine.mjs"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "lib/v41-news.mjs",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "23768427722b9c5611159eba9ab7f100a51b7276",
+        "sha256": "45d3e1ab1691510406289dbaf6aa4eb0e4b88ec3704228fe25a18da55efe43cd",
+        "bytes": 14114,
+        "localRaw": "raw/lab/lib/v41-news.mjs",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/lib/v41-news.mjs"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "lib/v41-history.mjs",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "bfba9099213e456c9b3dbf2a7b285c64c0455915",
+        "sha256": "1485deea5735e6e4b2642c49ffccb0973b93a26a3cf7f6568326756b80df950d",
+        "bytes": 11122,
+        "localRaw": "raw/lab/lib/v41-history.mjs",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/lib/v41-history.mjs"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "lib/v41-protocol.mjs",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "09a031000ece714fc2641112abb879dcc19d2b03",
+        "sha256": "9a94096dbe02715617e8a21432bdef1b3820e88a7708115836cda28a9dbbe7b3",
+        "bytes": 6194,
+        "localRaw": "raw/lab/lib/v41-protocol.mjs",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/lib/v41-protocol.mjs"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "research/v4_1/history_reconciliation.json",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "ab3f8b89031104bd4d88612b09e365a25aed0351",
+        "sha256": "45df328e45b2a697b54796111884d040a0798f05641280272b43a5f5c8a7204a",
+        "bytes": 5667,
+        "localRaw": "raw/lab/research/v4_1/history_reconciliation.json",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/research/v4_1/history_reconciliation.json"
+      },
+      {
+        "repo": "tKe1vin/tw-us-portfolio-lab",
+        "path": "data/v4_1/selection.json",
+        "ref": "97b9195511dff5ecd78c6985941dbf6961268803",
+        "gitBlobSha": "1e255c663551a079cc8f182b336c8ee1da6c1313",
+        "sha256": "f9b855b9cefb92f6eda69ea77234c978ded956ddbc8d9bf5af560783ee7a2470",
+        "bytes": 12808,
+        "localRaw": "raw/lab/data/v4_1/selection.json",
+        "pinnedUrl": "https://github.com/tKe1vin/tw-us-portfolio-lab/blob/97b9195511dff5ecd78c6985941dbf6961268803/data/v4_1/selection.json"
+      }
+    ],
+    "actualRunsObserved": {
+      "stock": [
+        {
+          "id": 48921239525,
+          "name": "Daily 444, 555 and frozen V2 research",
+          "head_sha": "79c37a35204b07205f0562d8e54a60bd44804012",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-12T02:46:55Z",
+          "updated_at": "2026-12-12T02:50:29Z",
+          "html_url": "https://github.com/tKe1vin/tw-stock-lstm-research/actions/runs/48921239525"
+        },
+        {
+          "id": 48825116029,
+          "name": "Daily 444, 555 and frozen V2 research",
+          "head_sha": "2fe969a637fdba3516af219306d871f8c6635ca1",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-11T16:27:15Z",
+          "updated_at": "2026-12-11T16:30:29Z",
+          "html_url": "https://github.com/tKe1vin/tw-stock-lstm-research/actions/runs/48825116029"
+        },
+        {
+          "id": 48742752836,
+          "name": "Daily 444, 555 and frozen V2 research",
+          "head_sha": "969aaa046bb9985f9a6828ea2a9aec171a674cf7",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-11T08:12:22Z",
+          "updated_at": "2026-12-11T08:18:55Z",
+          "html_url": "https://github.com/tKe1vin/tw-stock-lstm-research/actions/runs/48742752836"
+        }
+      ],
+      "lab": [
+        {
+          "id": 48922881747,
+          "name": "Independent V4.2 news increment research",
+          "head_sha": "7fd076f9cffeaa1ca3e91c3e524831155f9ddc93",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-12T03:03:43Z",
+          "updated_at": "2026-12-12T03:05:43Z",
+          "html_url": "https://github.com/tKe1vin/tw-us-portfolio-lab/actions/runs/48922881747"
+        },
+        {
+          "id": 48922019276,
+          "name": "V4 technology and capital-capacity research",
+          "head_sha": "7cefa9edc606126a79735b50c7483b9b53075145",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-12T02:54:54Z",
+          "updated_at": "2026-12-12T03:03:41Z",
+          "html_url": "https://github.com/tKe1vin/tw-us-portfolio-lab/actions/runs/48922019276"
+        },
+        {
+          "id": 48919781669,
+          "name": "Daily Taiwan-US portfolio research",
+          "head_sha": "803c0794aa45ddc15aef0ad7844e69c95cade15d",
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-12T02:32:20Z",
+          "updated_at": "2026-12-12T02:34:45Z",
+          "html_url": "https://github.com/tKe1vin/tw-us-portfolio-lab/actions/runs/48919781669"
+        }
+      ]
+    },
+    "latestDataSession": "2026-12-11",
+    "frozenReportSnapshot": "Keep main Chapters1–9 Dec7 experiment freeze; this current snapshot belongs in dated Chapter10 and must not be merged with old-window metrics.",
+    "paired444555": {
+      "dataAsOf": "2026-12-11",
+      "periodStart": "2026-05-07",
+      "periodEnd": "2026-12-11",
+      "initialCapitalTwd": 100000,
+      "valuationObservations": 150,
+      "pairedDailyReturns": 149,
+      "rollingWindowNotComparableToFrozenDec7": [
+        "150-window shifted from Apr30–Dec7 to May7–Dec11",
+        "predictions are refreshed saved historical backtest, not continuing published NAV"
+      ],
+      "arms": [
+        {
+          "Arm": "static_equal444",
+          "Description": "444 initial equal allocation, fixed shares",
+          "ROI_Pct": -4.915998516121389,
+          "Sharpe": -0.18423477713912484,
+          "MDD_Pct": -15.919709240705204,
+          "Total_Transaction_Cost": 564.914012295826,
+          "Total_Turnover": 1.9985770277354775,
+          "Average_Equity_Weight_Pct": 99.33333333333336,
+          "First_Execution_Date": "2026-05-07",
+          "Last_Valuation_Date": "2026-12-11",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "net_research_portfolio_fractional_shares"
+        },
+        {
+          "Arm": "dynamic_no_news",
+          "Description": "444 core + prediction-based dynamic allocation",
+          "ROI_Pct": 0.561831063194318,
+          "Sharpe": 0.14380799642987652,
+          "MDD_Pct": -7.286699352466652,
+          "Total_Transaction_Cost": 9211.158014515784,
+          "Total_Turnover": 30.484250474379294,
+          "Average_Equity_Weight_Pct": 37.60000000000001,
+          "First_Execution_Date": "2026-05-07",
+          "Last_Valuation_Date": "2026-12-11",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "net_research_portfolio_fractional_shares"
+        },
+        {
+          "Arm": "dynamic_news_no_risk",
+          "Description": "444 core + dynamic allocation + news",
+          "ROI_Pct": -3.0183797626490705,
+          "Sharpe": -0.12424948425958138,
+          "MDD_Pct": -8.13080400339976,
+          "Total_Transaction_Cost": 13545.102664329668,
+          "Total_Turnover": 45.864234885324514,
+          "Average_Equity_Weight_Pct": 44.73333333333333,
+          "First_Execution_Date": "2026-05-07",
+          "Last_Valuation_Date": "2026-12-11",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "net_research_portfolio_fractional_shares"
+        },
+        {
+          "Arm": "dynamic_no_news_risk",
+          "Description": "444 core + dynamic allocation + market risk, no news",
+          "ROI_Pct": -5.62114946888731,
+          "Sharpe": -0.6642582365313322,
+          "MDD_Pct": -7.637366221244402,
+          "Total_Transaction_Cost": 8372.079989772337,
+          "Total_Turnover": 28.95300050908199,
+          "Average_Equity_Weight_Pct": 31.53333333333333,
+          "First_Execution_Date": "2026-05-07",
+          "Last_Valuation_Date": "2026-12-11",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "net_research_portfolio_fractional_shares"
+        },
+        {
+          "Arm": "dynamic_news_risk555",
+          "Description": "444 core + dynamic allocation + news + market risk",
+          "ROI_Pct": -8.7886302388676,
+          "Sharpe": -1.0367183819737114,
+          "MDD_Pct": -10.048302038323998,
+          "Total_Transaction_Cost": 10828.929859852993,
+          "Total_Turnover": 38.31040985111384,
+          "Average_Equity_Weight_Pct": 34.73333333333333,
+          "First_Execution_Date": "2026-05-07",
+          "Last_Valuation_Date": "2026-12-11",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "net_research_portfolio_fractional_shares"
+        },
+        {
+          "Arm": "equal_rebalanced_reference",
+          "Description": "Daily equal allocation, same fills and costs",
+          "ROI_Pct": -4.28130642415333,
+          "Sharpe": -0.1412175090449675,
+          "MDD_Pct": -15.512565771345487,
+          "Total_Transaction_Cost": 1133.3275651830095,
+          "Total_Turnover": 3.8319599978265186,
+          "Average_Equity_Weight_Pct": 99.33333333333333,
+          "First_Execution_Date": "2026-05-07",
+          "Last_Valuation_Date": "2026-12-11",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "net_research_portfolio_fractional_shares"
+        },
+        {
+          "Arm": "risk_matched_equal_reference",
+          "Description": "Daily equal allocation, same gross exposure as news+risk arm",
+          "ROI_Pct": -5.3590972807809,
+          "Sharpe": -0.7256518067401855,
+          "MDD_Pct": -9.127278656215898,
+          "Total_Transaction_Cost": 6160.73702830036,
+          "Total_Turnover": 20.740588862999136,
+          "Average_Equity_Weight_Pct": 34.73333333333333,
+          "First_Execution_Date": "2026-05-07",
+          "Last_Valuation_Date": "2026-12-11",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "net_research_portfolio_fractional_shares"
+        },
+        {
+          "Arm": "market_price_reference",
+          "Description": "^TWII theoretical price-index reference; not an investable net benchmark",
+          "ROI_Pct": -12.208273311865959,
+          "Sharpe": -0.40533875342754055,
+          "MDD_Pct": -27.67674778293244,
+          "Total_Transaction_Cost": 0.0,
+          "Total_Turnover": 0.0,
+          "Average_Equity_Weight_Pct": null,
+          "First_Execution_Date": "2026-05-07",
+          "Last_Valuation_Date": "2026-12-11",
+          "Observations": 150.0,
+          "Result_Status": "exploratory",
+          "Return_Basis": "theoretical_price_index_no_costs_no_dividends"
+        }
+      ],
+      "contrasts": [
+        {
+          "Contrast": "news_without_risk",
+          "Arm_A": "dynamic_news_no_risk",
+          "Arm_B": "dynamic_no_news",
+          "Interpretation": "A minus B; positive means higher arithmetic daily net return",
+          "Result_Status": "exploratory_observed_history",
+          "Block_Length": 10.0,
+          "Requested_Draws": 1000.0,
+          "Seed": 42.0,
+          "Confidence_Level": 0.95,
+          "N_Days": 149.0,
+          "Mean_Daily_Difference_Pp": -0.022257844782025277,
+          "CI_Lower_Pp": -0.05794046662828167,
+          "CI_Upper_Pp": 0.009541090428311966,
+          "Usable_Draws": "1000",
+          "Mean_Daily_A_Pct": "-0.010988616435934434",
+          "Mean_Daily_B_Pct": "0.011269228346090841"
+        },
+        {
+          "Contrast": "news_with_risk",
+          "Arm_A": "dynamic_news_risk555",
+          "Arm_B": "dynamic_no_news_risk",
+          "Interpretation": "A minus B; positive means higher arithmetic daily net return",
+          "Result_Status": "exploratory_observed_history",
+          "Block_Length": 10.0,
+          "Requested_Draws": 1000.0,
+          "Seed": 42.0,
+          "Confidence_Level": 0.95,
+          "N_Days": 149.0,
+          "Mean_Daily_Difference_Pp": -0.022542375646820177,
+          "CI_Lower_Pp": -0.04078658610702305,
+          "CI_Upper_Pp": -0.004212720986172041,
+          "Usable_Draws": "1000",
+          "Mean_Daily_A_Pct": "-0.05786489496952989",
+          "Mean_Daily_B_Pct": "-0.03532251932270971"
+        },
+        {
+          "Contrast": "risk_without_news",
+          "Arm_A": "dynamic_no_news_risk",
+          "Arm_B": "dynamic_no_news",
+          "Interpretation": "A minus B; positive means higher arithmetic daily net return",
+          "Result_Status": "exploratory_observed_history",
+          "Block_Length": 10.0,
+          "Requested_Draws": 1000.0,
+          "Seed": 42.0,
+          "Confidence_Level": 0.95,
+          "N_Days": 149.0,
+          "Mean_Daily_Difference_Pp": -0.04659174766880056,
+          "CI_Lower_Pp": -0.09844186425189627,
+          "CI_Upper_Pp": -0.0008770751891526636,
+          "Usable_Draws": "1000",
+          "Mean_Daily_A_Pct": "-0.03532251932270971",
+          "Mean_Daily_B_Pct": "0.011269228346090841"
+        },
+        {
+          "Contrast": "risk_with_news",
+          "Arm_A": "dynamic_news_risk555",
+          "Arm_B": "dynamic_news_no_risk",
+          "Interpretation": "A minus B; positive means higher arithmetic daily net return",
+          "Result_Status": "exploratory_observed_history",
+          "Block_Length": 10.0,
+          "Requested_Draws": 1000.0,
+          "Seed": 42.0,
+          "Confidence_Level": 0.95,
+          "N_Days": 149.0,
+          "Mean_Daily_Difference_Pp": -0.04687627853359546,
+          "CI_Lower_Pp": -0.1119717123652228,
+          "CI_Upper_Pp": 0.014785271047805915,
+          "Usable_Draws": "1000",
+          "Mean_Daily_A_Pct": "-0.05786489496952989",
+          "Mean_Daily_B_Pct": "-0.010988616435934434"
+        }
+      ],
+      "newsWithRiskRoiIncrementPp": -3.1674807699802905,
+      "historicalNewsPIT": "retrospective_unverified",
+      "benchmark0050": null,
+      "benchmarkNote": "^TWII is theoretical price reference, not0050 investable net return"
+    },
+    "v211": {
+      "sourceStatusClock": "2026-12-12T10:50:06.200798+08:00",
+      "maintenanceOnly": true,
+      "signal": {
+        "publish": true,
+        "reason": "today_close_is_stored",
+        "completed_session": "2026-12-11",
+        "path": "experiments/results/v2/v211/daily/2026-12-11.csv",
+        "created_at": "2026-12-11T16:16:56.984120+08:00",
+        "reread_rows": 5,
+        "planned_execution": "2026-12-14",
+        "forecast_entry_date": "2026-12-14",
+        "scheduled_rebalance_date": "2026-12-18",
+        "trade_eligible": false,
+        "execution_anchor": "2026-11-06",
+        "execution_policy": "exact_previous_session_signal_only; no carry-forward"
+      },
+      "book": {
+        "start": "2026-11-06",
+        "end": "2026-12-11",
+        "initialCapitalTwd": 100000,
+        "observations": 26,
+        "navTwd": 95526.34536610672,
+        "roiPct": -4.473654633893287,
+        "sharpe": -1.821911332723607,
+        "mddPct": -7.072340985289105,
+        "costTwd": 106.18331042880763,
+        "estimatedLiquidationCostTwd": 211.35203912251112,
+        "cashWeight": 0.5
+      },
+      "equal": {
+        "start": "2026-11-06",
+        "end": "2026-12-11",
+        "initialCapitalTwd": 100000,
+        "observations": 26,
+        "navTwd": 95675.8964946259,
+        "roiPct": -4.324103505374111,
+        "sharpe": -1.767997114403998,
+        "mddPct": -6.89042125656062,
+        "costTwd": 89.3612097000684,
+        "estimatedLiquidationCostTwd": 211.68292099435982,
+        "cashWeight": 0.49999999999999994
+      },
+      "scoring": {
+        "matured_signal_days": 16,
+        "pending_predictions": 30,
+        "matured_today": [
+          "2026-12-03"
+        ],
+        "pending_labels": [
+          {
+            "signal": "2026-12-04",
+            "label_end": "2026-12-14"
+          },
+          {
+            "signal": "2026-12-07",
+            "label_end": "2026-12-15"
+          },
+          {
+            "signal": "2026-12-08",
+            "label_end": "2026-12-16"
+          },
+          {
+            "signal": "2026-12-09",
+            "label_end": "2026-12-17"
+          },
+          {
+            "signal": "2026-12-10",
+            "label_end": "2026-12-18"
+          },
+          {
+            "signal": "2026-12-11",
+            "label_end": "2026-12-21"
+          }
+        ],
+        "next_label_end": "2026-12-14",
+        "metrics": {
+          "Direction_Accuracy": 0.5125,
+          "Balanced_Accuracy": 0.5375,
+          "True_Positive_Rate": 1,
+          "True_Negative_Rate": 0.075,
+          "Positive_Rate": 0.9625,
+          "Up_Rate": 0.475,
+          "Prediction_Zero_Rate": 0,
+          "Actual_Zero_Rate": 0.025,
+          "MAE": 5.011953809441031,
+          "RMSE": 6.06396265790311,
+          "Cross_Section_Spearman": -0.08124999999999999,
+          "Matured_Signal_Days": 16,
+          "Label_Overlap_Sessions": 5
+        }
+      },
+      "review": {
+        "minimum_matured_signal_days": 60,
+        "matured_signal_days": 16,
+        "ready_for_first_review": false,
+        "recommend_replace_official_555": false,
+        "reason": "60 個重疊的五日標籤只是最低觀察數。程式不能更換正式 555。"
+      },
+      "matureStockRows": 80,
+      "newNewsContractMatureSignalDays": 0,
+      "newNewsContractFirstSignal": "2026-12-07",
+      "newNewsContractFirstLabelEnd": "2026-12-15",
+      "nextLabelEnd": "2026-12-14",
+      "benchmark0050": null,
+      "note": "Recorded frozen next-close paperbook, no broker fills; initial Nov5 pretrade publication evidence gap retained; old signals immutable. Dec11 rebalance uses prior Dec10 signal, new Dec11 forecast-entryDec14 is not rebalance-eligible until freshDec17 signal forDec18."
+    },
+    "v4Historical": {
+      "period": {
+        "start": "2026-04-10",
+        "end": "2026-12-11"
+      },
+      "initialCapitalTwd": 100000,
+      "metrics": {
+        "strategy": {
+          "roiPct": 8.862700955435976,
+          "sharpe": 0.5380322020894678,
+          "mddPct": -25.178008039026658,
+          "endValueTwd": 108862.70095543598,
+          "costTwd": 3763.306698484828,
+          "observations": 175
+        },
+        "equal": {
+          "roiPct": 19.031616562926935,
+          "sharpe": 0.966781776830728,
+          "mddPct": -26.22924463835863,
+          "endValueTwd": 119031.61656292694,
+          "costTwd": 2051.9544677224226,
+          "observations": 175
+        },
+        "benchmark": {
+          "roiPct": 7.272108811243871,
+          "sharpe": 0.4546750375180401,
+          "mddPct": -27.51073223175964,
+          "endValueTwd": 107272.10881124387,
+          "costTwd": 245.6607564188509,
+          "observations": 175
+        },
+        "blendBenchmark": {
+          "roiPct": 7.139051075745684,
+          "sharpe": 0.5772794613838823,
+          "mddPct": -17.174907480493196,
+          "endValueTwd": 107139.05107574568,
+          "costTwd": 339.4090741761223,
+          "observations": 175
+        },
+        "techBenchmark": {
+          "roiPct": 7.10856044598811,
+          "sharpe": 0.51008418149209,
+          "mddPct": -22.259424545832807,
+          "endValueTwd": 107108.56044598811,
+          "costTwd": 340.5393901788742,
+          "observations": 175
+        }
+      },
+      "evidence": "retrospective_exploration_not_published_history"
+    },
+    "v41Historical": {
+      "period": {
+        "start": "2026-04-10",
+        "end": "2026-12-11"
+      },
+      "initialCapitalTwd": 100000,
+      "candidate": "broad-technology",
+      "metrics": {
+        "strategy": {
+          "roiPct": 18.68426748608254,
+          "sharpe": 0.9989835051402873,
+          "mddPct": -24.16669997005134,
+          "endValueTwd": 118684.26748608254,
+          "costTwd": 1453.959721187828,
+          "observations": 175
+        },
+        "equal": {
+          "roiPct": 19.031616562926935,
+          "sharpe": 0.966781776830728,
+          "mddPct": -26.22924463835863,
+          "endValueTwd": 119031.61656292694,
+          "costTwd": 2051.9544677224226,
+          "observations": 175
+        },
+        "benchmark": {
+          "roiPct": 7.272108811243871,
+          "sharpe": 0.4546750375180401,
+          "mddPct": -27.51073223175964,
+          "endValueTwd": 107272.10881124387,
+          "costTwd": 245.6607564188509,
+          "observations": 175
+        },
+        "blendBenchmark": {
+          "roiPct": 7.139051075745684,
+          "sharpe": 0.5772794613838823,
+          "mddPct": -17.174907480493196,
+          "endValueTwd": 107139.05107574568,
+          "costTwd": 339.4090741761223,
+          "observations": 175
+        },
+        "techBenchmark": {
+          "roiPct": 7.10856044598811,
+          "sharpe": 0.51008418149209,
+          "mddPct": -22.259424545832807,
+          "endValueTwd": 107108.56044598811,
+          "costTwd": 340.5393901788742,
+          "observations": 175
+        }
+      },
+      "validationPeriod": "2023–2025 fixed candidate selection; 2026 already seen exploration",
+      "simpleEqualHigherByPp": 0.3473490768443952
+    },
+    "v41Forward": {
+      "reviewDate": "2026-12-12",
+      "generatedAt": "2026-12-12T03:02:05.722523Z",
+      "dataAsOf": "2026-12-11",
+      "period": {
+        "start": "2026-11-26",
+        "end": "2026-12-11"
+      },
+      "readiness": {
+        "counts": {
+          "TW": 12,
+          "US": 11
+        },
+        "minimumSessions": 2,
+        "ready": true,
+        "reason": "ready"
+      },
+      "metrics": {
+        "benchmark0050": {
+          "costTwd": 245.26301601606383,
+          "endValueTwd": 93023.44985098588,
+          "mddPct": -13.125831635650142,
+          "observations": 12,
+          "roiPct": -6.976550149014116,
+          "sharpe": -3.163021394850996
+        },
+        "incrementalNewsRoiPp": 0,
+        "news": {
+          "costTwd": 1211.1770389276926,
+          "endValueTwd": 94588.99728472196,
+          "mddPct": -7.837331998334907,
+          "observations": 12,
+          "roiPct": -5.411002715278035,
+          "sharpe": -4.0202934269693955
+        },
+        "price": {
+          "costTwd": 1211.1770389276926,
+          "endValueTwd": 94588.99728472196,
+          "mddPct": -7.837331998334907,
+          "observations": 12,
+          "roiPct": -5.411002715278035,
+          "sharpe": -4.0202934269693955
+        }
+      },
+      "funnel": {
+        "marketDecisions": 4,
+        "withObservedNews": 4,
+        "withNonzeroNews": 2,
+        "withRankChanges": 0,
+        "withSelectedNameChanges": 0,
+        "withWeightChanges": 0,
+        "withOrderChanges": 0,
+        "withFillChanges": 0
+      },
+      "seriesIdentical": true,
+      "tradesIdentical": true,
+      "proposalEvidence": {
+        "claimedTrades": 0,
+        "contentHashesAndReceiptBindingsChecked": true,
+        "latestProposalRecordedAt": "2026-12-12T02:58:47.583240Z",
+        "latestReadbackAt": "2026-12-12T03:01:29.422114Z",
+        "meaning": "Fresh-start research targets and remote-readback observations; not continuing-account orders, fills or certified returns.",
+        "noCertifiedPerformance": true,
+        "pendingReceiptCount": 0,
+        "proposalCount": 45,
+        "publicationCertified": false,
+        "remoteReadbackReceiptCount": 45
+      },
+      "evidence": "observed_causal_replay_not_published_orders"
+    },
+    "v42": {
+      "reviewDate": "2026-12-12",
+      "generatedAt": "2026-12-12T03:05:02.679Z",
+      "period": {
+        "start": "2026-12-02",
+        "end": "2026-12-11"
+      },
+      "readiness": {
+        "ready": true,
+        "counts": {
+          "TW": 8,
+          "US": 8
+        },
+        "minimumSessions": 2,
+        "reason": "ready"
+      },
+      "activation": {
+        "schemaVersion": 1,
+        "version": "V4.2-news-weight-tilt-1",
+        "remoteCommit": "f714da60d70211392a59fa2a6d8f14bd17f1c171",
+        "remoteReadbackVerified": true,
+        "observedAt": "2026-12-01T18:36:37.272Z",
+        "forwardStartDate": "2026-12-02",
+        "sourceSha256": {
+          "research/news_increment/protocol.json": "9cfbfecb5c59e74f02bd8769eccad9d17edff6c5ed00bf3daa33021b94ee4ee7",
+          "lib/news-increment-study.mjs": "241c9fc9718f696058478c543a96b618d2c5d17dc958435478f974f15675381a",
+          "lib/v42-engine.mjs": "a414c3e007c8fecb16089496225a360541c0cbb361d63fcc872de3f6652b360c",
+          "scripts/research-news-increment.mjs": "91f7ad43c7ac6fbd0fcf83dbb6bbf5824116f86875d71ee55c8596c1502b6175",
+          "scripts/research-news-increment-core.mjs": "f141f24864c0b9381b9e6705a2a5aaa8a2844adc20767b7aedd61bbcbab8bc43",
+          "config/v4.json": "41cc43385cc5f558502071f2c8ad474c85ab2bb1e4d8359683ca1a97cd858278",
+          "config/v4_1.json": "832a21c4de16b37d98859479976b32536bebd8975fa06da44f018b01255a3ae6",
+          "lib/engine.mjs": "1d5aa82e56f61da1b95c2271955706ac308b152e00459de67e82bbee43cacd26",
+          "lib/v4-engine.mjs": "29a5436d76cb1ebd49449f6c323ce5412ccfb15cbec5fa2775fea0fc109353e2",
+          "lib/v41-news.mjs": "45d3e1ab1691510406289dbaf6aa4eb0e4b88ec3704228fe25a18da55efe43cd",
+          "lib/v41-history.mjs": "1485deea5735e6e4b2642c49ffccb0973b93a26a3cf7f6568326756b80df950d",
+          "lib/v41-protocol.mjs": "9a94096dbe02715617e8a21432bdef1b3820e88a7708115836cda28a9dbbe7b3",
+          "research/v4_1/history_reconciliation.json": "45df328e45b2a697b54796111884d040a0798f05641280272b43a5f5c8a7204a",
+          "data/v4_1/selection.json": "f9b855b9cefb92f6eda69ea77234c978ded956ddbc8d9bf5af560783ee7a2470"
+        },
+        "publicationCertified": false,
+        "brokerOrdersSubmitted": false,
+        "note": "Actual local observation of identical remote source bytes; not independent timestamp certification or an order receipt."
+      },
+      "frozenSourcesMatchActualRemote": true,
+      "scenarios": {
+        "100000": {
+          "price": {
+            "roiPct": -8.994378316010964,
+            "sharpe": -11.52696965739863,
+            "mddPct": -8.994378316010964,
+            "costTwd": 1212.1943713198434,
+            "navTwd": 91005.62168398904,
+            "observations": 8,
+            "trades": 36,
+            "estimatedLiquidationCostTwd": 1295.9807781602017
+          },
+          "news": {
+            "roiPct": -8.99447586716644,
+            "sharpe": -11.526898046952883,
+            "mddPct": -8.99447586716644,
+            "costTwd": 1212.1948605022408,
+            "navTwd": 91005.52413283355,
+            "observations": 8,
+            "trades": 36,
+            "estimatedLiquidationCostTwd": 1295.9809191860727
+          },
+          "benchmark0050": {
+            "roiPct": -13.36895996233266,
+            "sharpe": -11.823543365402065,
+            "mddPct": -13.36895996233266,
+            "costTwd": 246.09202859432685,
+            "navTwd": 86631.04003766734
+          },
+          "newsIncrementRoiPp": -9.755115547527282e-05
+        },
+        "1000000": {
+          "price": {
+            "roiPct": -8.161460504558981,
+            "sharpe": -10.131542520364395,
+            "mddPct": -8.161460504558981,
+            "costTwd": 3785.090991429205,
+            "navTwd": 918385.3949544101,
+            "observations": 8,
+            "trades": 40,
+            "estimatedLiquidationCostTwd": 4525.140693334854
+          },
+          "news": {
+            "roiPct": -8.16155616759765,
+            "sharpe": -10.131578767253128,
+            "mddPct": -8.16155616759765,
+            "costTwd": 3785.0937848778112,
+            "navTwd": 918384.4383240235,
+            "observations": 8,
+            "trades": 40,
+            "estimatedLiquidationCostTwd": 4525.139839070118
+          },
+          "benchmark0050": {
+            "roiPct": -13.376539018296718,
+            "sharpe": -11.834905536002472,
+            "mddPct": -13.376539018296718,
+            "costTwd": 2548.1915977985745,
+            "navTwd": 866234.6098170328
+          },
+          "newsIncrementRoiPp": -9.566303866925807e-05
+        },
+        "10000000": {
+          "price": {
+            "roiPct": -8.103042926712412,
+            "sharpe": -10.03860211321043,
+            "mddPct": -8.103042926712412,
+            "costTwd": 31874.338370435504,
+            "navTwd": 9189695.70732876,
+            "observations": 8,
+            "trades": 40,
+            "estimatedLiquidationCostTwd": 39776.22179315332
+          },
+          "news": {
+            "roiPct": -8.103138976876156,
+            "sharpe": -10.038639701524016,
+            "mddPct": -8.103138976876156,
+            "costTwd": 31874.406256628943,
+            "navTwd": 9189686.102312384,
+            "observations": 8,
+            "trades": 40,
+            "estimatedLiquidationCostTwd": 39776.24657445017
+          },
+          "benchmark0050": {
+            "roiPct": -13.400493013509529,
+            "sharpe": -11.870741327076574,
+            "mddPct": -13.400493013509529,
+            "costTwd": 28240.17056314234,
+            "navTwd": 8659950.698649047
+          },
+          "newsIncrementRoiPp": -9.605016374436559e-05
+        },
+        "100000000": {
+          "price": {
+            "roiPct": -8.113234168974405,
+            "sharpe": -10.057472180686672,
+            "mddPct": -8.113234168974405,
+            "costTwd": 329684.3478103731,
+            "navTwd": 91886765.8310256,
+            "observations": 8,
+            "trades": 40,
+            "estimatedLiquidationCostTwd": 406982.8441313001
+          },
+          "news": {
+            "roiPct": -8.113331443909043,
+            "sharpe": -10.057511819827141,
+            "mddPct": -8.113331443909043,
+            "costTwd": 329686.29063422105,
+            "navTwd": 91886668.55609095,
+            "observations": 8,
+            "trades": 40,
+            "estimatedLiquidationCostTwd": 406984.1457381898
+          },
+          "benchmark0050": {
+            "roiPct": -13.476111639012856,
+            "sharpe": -11.983095378257946,
+            "mddPct": -13.476111639012856,
+            "costTwd": 369475.03877046984,
+            "navTwd": 86523888.36098714
+          },
+          "newsIncrementRoiPp": -9.727493463884684e-05
+        }
+      },
+      "inference": {
+        "pairedReturnDays": 7,
+        "meanDailyDifferencePp": -1.4673574731473491e-05,
+        "intervalUnit": "paired-mean-arithmetic-daily-net-return-percentage-points",
+        "confidenceInterval": null,
+        "blockLength": 20,
+        "draws": 2000,
+        "seed": 42,
+        "status": "insufficient_observations",
+        "plannedValuationDays": 252,
+        "finalEvaluationReady": false,
+        "materialityDailyPp": 0.002,
+        "interpretation": "insufficient_evidence",
+        "automaticAdoption": false
+      },
+      "funnel100k": {
+        "marketDecisions": 2,
+        "withObservedNews": 2,
+        "withNonzeroNews": 1,
+        "withRankChanges": 0,
+        "withSelectedNameChanges": 0,
+        "withWeightChanges": 1,
+        "withOrderChanges": 1,
+        "withFillChanges": 1
+      },
+      "maxAbsoluteRelativeTilt": 0.003490145355409579,
+      "priceRankAndCandidateSetUnchanged": true,
+      "stockExposureUnchanged": true,
+      "humanReview": [
+        {
+          "form": "A",
+          "rows": 120,
+          "keys": [
+            "sampleId",
+            "symbol",
+            "market",
+            "title",
+            "url",
+            "publishedAt",
+            "firstSeenAt",
+            "scoredAt",
+            "effectiveAvailableAt",
+            "human_entity_match",
+            "human_direction",
+            "human_event_type",
+            "human_stale_status",
+            "known_prior_sample_id",
+            "evidence_note",
+            "reviewer",
+            "reviewed_at"
+          ],
+          "truthFields": [
+            "human_entity_match",
+            "human_direction",
+            "human_event_type",
+            "human_stale_status"
+          ],
+          "filledByField": {
+            "human_entity_match": 0,
+            "human_direction": 0,
+            "human_event_type": 0,
+            "human_stale_status": 0
+          }
+        },
+        {
+          "form": "B",
+          "rows": 120,
+          "keys": [
+            "sampleId",
+            "symbol",
+            "market",
+            "title",
+            "url",
+            "publishedAt",
+            "firstSeenAt",
+            "scoredAt",
+            "effectiveAvailableAt",
+            "human_entity_match",
+            "human_direction",
+            "human_event_type",
+            "human_stale_status",
+            "known_prior_sample_id",
+            "evidence_note",
+            "reviewer",
+            "reviewed_at"
+          ],
+          "truthFields": [
+            "human_entity_match",
+            "human_direction",
+            "human_event_type",
+            "human_stale_status"
+          ],
+          "filledByField": {
+            "human_entity_match": 0,
+            "human_direction": 0,
+            "human_event_type": 0,
+            "human_stale_status": 0
+          }
+        }
+      ],
+      "manualLabelsCompleted": false,
+      "evidence": "observed_causal_replay_not_published_orders",
+      "classificationAccuracy": null
+    },
+    "limitations": [
+      "All periods under1year; descriptiveannualizedSharpe unstable particularly8valuationpointsV42.",
+      "No stable0050outperformance proven; historicaluniverse/survivorshipandseenhistorybias retained.",
+      "V41 broadwholepool19.03% simpleequal exceeds18.68% selectedV41; cannotcallcomplexmodeldominant.",
+      "Newspositiveincrementnotestablished;V41noactionchanges,V42economiceffect tinynegative and7pairs insufficient.",
+      "V21180stockrows only16overlappingsignaldays,60minimumunmet; rawreturn amplitudes not calibrated/tradeguarantees.",
+      "Stock primary/V211sameperiodinvestable0050missing;V3/V4benchmarks cannot fill thisgap.",
+      "No brokerorders orprofits; fresh-startproposalreadback notcontinuingexecutedaccount.",
+      "No code/workflow/activation/modelmutation andno newworkflowdispatch inthispublicationsnapshot."
+    ]
+  },
+  "provenance": {
+    "purpose": "Fixed publication snapshot matching the final report; not live quotes or newly issued signals.",
+    "sources": {
+      "stock": {
+        "file_name": "stock-results.json",
+        "sha256": "d11494e515eaa1afbe67bf4ac9bb138d18ba0132ef6415062c4d7a0d6f80f38e",
+        "repository": "tKe1vin/tw-stock-lstm-research",
+        "source_commit": "f9fab41bb477e5526f6da8a9bbbc3fc7328e7712"
+      },
+      "lab": {
+        "file_name": "lab-after-refresh-results.json",
+        "sha256": "9c6b0556b2e257adfece546e2d41493749e5d4a9fae397a0ccedbbaad94a6998",
+        "repository": "tKe1vin/tw-us-portfolio-lab",
+        "source_commit": "275b47698e599763afcbdb73208e28895265fc0f"
+      },
+      "tracking": {
+        "file_name": "current-evidence.json",
+        "sha256": "75e56f60add5d4cd8685ceff442528c17a14385a37f266fe9763ed7c0abfa6ad",
+        "repository": "both_repositories",
+        "source_commit": {
+          "stock": "fca1da7ca552739e0dbb912549d73b8ea54afa8f",
+          "lab": "97b9195511dff5ecd78c6985941dbf6961268803"
+        }
+      }
+    },
+    "transformations": [
+      {
+        "path": "stock.repo",
+        "change": "Local checkout path replaced by public repository identity."
+      },
+      {
+        "path": "stock.news_dec7_postguard_evidence.session_receipt.news_provenance_path",
+        "change": "Runner absolute path replaced by repository-relative source path."
+      }
+    ],
+    "numbers_changed": false,
+    "curves_fabricated": false,
+    "publication_receipt_is_not_broker_fill": true
+  }
+}

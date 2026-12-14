@@ -1,0 +1,11 @@
+{
+  "snapshot_version": "2026-12-12",
+  "format_revision": "2026-12-14",
+  "main_cutoff": "2026-12-07",
+  "latest_tracking_data": "2026-12-11",
+  "files": {
+    "final_report_20261212_rev20261214.docx": "21aca2b8d38ce33fe616ce2e067331c776faff1026dd20dd817ed2bba6c9c8fc",
+    "slides_20261212_rev20261214.pptx": "d43fdd8611cebf610df9eb0529aaa36c019a1b5891d6c21f46c6cfcfd1ce0f3e",
+    "poster_A1_20261212_rev20261214.pptx": "17307fecad7b34ca253e5f5b95a319b4c8278b965978837914f00b10efc8aafd"
+  }
+}
