@@ -21,6 +21,7 @@ from dashboard.research_layout import RESEARCH_TABS
 
 GITHUB = "https://github.com/tKe1vin/tw-stock-lstm-research/blob/main/"
 APP_RELEASE = "成果發表版 2026-12-14"
+PRESENTATION_BUILD = "展示版次 1.1"
 PROJECT_PAGES = ["成果發表", "專案總覽", "模型與結果", "研究日誌", "新聞與情緒", "V2研究", "V3研究", "文件與重現"]
 REASONS = {
     "insufficient_positive_folds": "正超額折數不足",
@@ -360,6 +361,7 @@ def main():
             st.caption("版本期間不同，請於各自期間比較，不將跨版本ROI排序視為改善。")
         st.divider()
         st.caption(APP_RELEASE)
+        st.caption(PRESENTATION_BUILD)
         st.markdown("**展示模式**　保存結果・唯讀")
         st.caption("每日流程更新新聞、模型與日誌，再由GitHub同步到網站。以頁面資料日期確認最新進度。")
         automatic_refresh(uuid4().hex)
