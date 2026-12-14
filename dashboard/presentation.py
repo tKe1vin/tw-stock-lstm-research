@@ -44,7 +44,7 @@ def _plot(rows, title, key, *, metric=None):
     y = alt.Y("組別:N", sort=frame["組別"].tolist(), title=None)
     chart = (
         alt.Chart(frame)
-        .mark_bar(cornerRadiusEnd=4, size=34)
+        .mark_bar(cornerRadiusEnd=4, size=24)
         .encode(
             x=x,
             y=y,
@@ -61,7 +61,8 @@ def _plot(rows, title, key, *, metric=None):
     negative_labels = labels.transform_filter(alt.datum[selected] < 0).mark_text(
         align="right", dx=-7, fontSize=14, fontWeight=600, color=NAVY,
     )
-    st.altair_chart((chart + zero + positive_labels + negative_labels).configure_view(stroke=None),
+    combined = (chart + zero + positive_labels + negative_labels).properties(height=max(205, 48 * len(frame)))
+    st.altair_chart(combined.configure_view(stroke=None),
                    use_container_width=True)
     with st.expander("查看精確數值與下載"):
         st.dataframe(frame, hide_index=True, width="stretch")
