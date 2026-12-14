@@ -101,9 +101,31 @@ def _stop_workers(workers):
 def _process_stopped(pid):
     try:
         contents = Path(f"/proc/{pid}/stat").read_text()
-    except FileNotFoundError:
+    except (FileNotFoundError, ProcessLookupError):
+        # procfs can open the entry, then return ESRCH from read() after the
+        # process exits. Both cases mean this observed process is gone.
         return True
     return contents.rsplit(")", 1)[1].split()[0] == "Z"
+
+
+@pytest.mark.parametrize("disappeared", [FileNotFoundError, ProcessLookupError])
+def test_process_observer_accepts_exit_before_or_during_proc_read(monkeypatch, disappeared):
+    def exited_during_read(_path, *args, **kwargs):
+        raise disappeared("process exited while procfs was being observed")
+
+    with monkeypatch.context() as patch:
+        patch.setattr(Path, "read_text", exited_during_read)
+        assert _process_stopped(123456789)
+
+
+def test_process_observer_does_not_hide_permission_errors(monkeypatch):
+    def permission_denied(_path, *args, **kwargs):
+        raise PermissionError("procfs access denied")
+
+    with monkeypatch.context() as patch:
+        patch.setattr(Path, "read_text", permission_denied)
+        with pytest.raises(PermissionError):
+            _process_stopped(123456789)
 
 
 @pytest.mark.skipif(os.name == "nt", reason="Production lock/process-group stress uses POSIX fork")
