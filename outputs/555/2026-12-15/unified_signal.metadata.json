@@ -1,0 +1,22 @@
+{
+  "schema_version": "unified-signal-v2",
+  "generated_at": "2026-12-15T15:04:22.656620+08:00",
+  "predicted_return_pct_unit": "percent_points",
+  "percent_points_meaning": "0.677330 means +0.677330 percent, not 67.7330 percent.",
+  "target_weight_unit": "fraction_of_capital",
+  "cash_weight_unit": "fraction_of_capital",
+  "not_applicable_token": "不適用",
+  "comparison_allowed": false,
+  "model_id": "555",
+  "core_model": "444",
+  "research_sample": false,
+  "execution_assumption": "signal-day allocation; next-session close; common costs",
+  "prediction_target": "444 next-day model label; not a forecast of post-fill holding profit",
+  "sentiment_sha256": "6ecacb9671527fe8fa122569a062f9e8aa5c3dddff291c9fd3c7729ce046f156",
+  "core_source_sha256": {
+    "evaluation_protocol.json": "36c2b90d94d4e28801fde20233108928a359cc43d6fb3f4a840312ca8b617768",
+    "test_predictions.csv": "d3025a6250df2433bf98d424b0d65ff666e1194739467b90b72445cbd7b50522",
+    "model_metrics.csv": "fcff4bd52f4ba046977035f6a271e2086f840ee0e0306e19ed397016ca5a9e6d"
+  },
+  "original_six_feature_555": "available through --legacy-555; a separate secondary study"
+}
