@@ -20,9 +20,9 @@ from dashboard.research_charts import comparison_bars, wealth_chart
 from dashboard.research_layout import RESEARCH_TABS
 
 GITHUB = "https://github.com/tKe1vin/tw-stock-lstm-research/blob/main/"
-APP_RELEASE = "成果發表版 2026-12-14"
-PRESENTATION_BUILD = "展示版次 1.1"
-PROJECT_PAGES = ["成果發表", "專案總覽", "模型與結果", "研究日誌", "新聞與情緒", "V2研究", "V3研究", "文件與重現"]
+APP_RELEASE = "動態決策展示 2026-12-15"
+PRESENTATION_BUILD = "展示版次 1.2"
+PROJECT_PAGES = ["每日決策", "成果發表", "專案總覽", "模型與結果", "研究日誌", "新聞與情緒", "V2研究", "V3研究", "文件與重現"]
 REASONS = {
     "insufficient_positive_folds": "正超額折數不足",
     "nonpositive_validation_excess": "驗證累積超額未為正",
@@ -295,6 +295,8 @@ def project_overview():
 
 
 DOCUMENTS = {
+    "系統操作": {"每日決策與成果主線": "docs/decision_workbench_20261215.md",
+                 "三分鐘系統操作講稿": "docs/decision_recording_20261215.md"},
     "企畫與主題": {"修訂企畫書": "docs/proposal_revised.md", "專案說明": "README.md"},
     "研究協議": {"444／555配對協議": "docs/research_protocol_v2.md", "P0十項改善": "docs/p0_remediation.md",
                  "V2.11帳本協議": "research/v211/research_protocol.md", "V3研究設計": "research/v3/design.md",
@@ -342,17 +344,17 @@ def documents():
 
 
 def main():
-    st.set_page_config(page_title="投資研究成果｜新聞・模型・投資組合", page_icon="📊", layout="wide")
+    st.set_page_config(page_title="投資組合動態決策系統｜每日配置與檢討", page_icon="📊", layout="wide")
     st.markdown(CSS, unsafe_allow_html=True)
     if "project_page" not in st.session_state:
-        # A stable filming link selects the publication snapshot once. Later
+        # Stable filming links select an evidence view once. Later
         # navigation and the existing refresh timer retain the user's choice.
-        requested = st.query_params.get("view", "presentation")
+        requested = st.query_params.get("view", "decision")
         st.session_state["project_page"] = {
-            "presentation": "成果發表", "daily": "專案總覽", "news": "新聞與情緒"
-        }.get(requested, "成果發表")
+            "decision": "每日決策", "presentation": "成果發表", "daily": "專案總覽", "news": "新聞與情緒"
+        }.get(requested, "每日決策")
     with st.sidebar:
-        st.markdown("### TW RESEARCH")
+        st.markdown("### TW DECISION")
         st.caption("台股LSTM・新聞情緒・動態配置")
         page = st.radio("專案導覽", PROJECT_PAGES, key="project_page")
         if page == "V3研究":
@@ -369,9 +371,14 @@ def main():
             st.rerun()
         st.page_link("https://github.com/tKe1vin/tw-stock-lstm-research", label="GitHub完整專案", icon="↗️")
     from dashboard.source_quality import render_source_quality
-    if page != "成果發表":
+    if page not in ("成果發表", "每日決策"):
         render_source_quality(root=ROOT)
-    if page == "成果發表":
+    if page == "每日決策":
+        from dashboard.decision import render_decision
+        render_decision(root=ROOT)
+        with st.expander("舊期新聞來源品質與限制"):
+            render_source_quality(root=ROOT)
+    elif page == "成果發表":
         from dashboard.presentation import render_presentation
         render_presentation(root=ROOT)
         with st.expander("新聞來源品質與舊期限制"):

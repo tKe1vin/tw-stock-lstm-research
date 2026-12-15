@@ -15,7 +15,7 @@ from dashboard import data
 
 ROOT = Path(__file__).resolve().parents[1]
 APP = ROOT / "dashboard/app.py"
-PAGES = ["成果發表", "專案總覽", "模型與結果", "研究日誌", "新聞與情緒", "V2研究", "V3研究", "文件與重現"]
+PAGES = ["每日決策", "成果發表", "專案總覽", "模型與結果", "研究日誌", "新聞與情緒", "V2研究", "V3研究", "文件與重現"]
 
 
 def project_app():
@@ -31,11 +31,11 @@ def retained_evidence():
             for path in paths}
 
 
-def test_publication_is_default_and_all_eight_sections_render():
+def test_decision_is_default_and_all_nine_sections_render():
     at = project_app()
     assert not at.exception
     navigation = at.radio(key="project_page")
-    assert navigation.value == "成果發表"
+    assert navigation.value == "每日決策"
     assert list(navigation.options) == PAGES
     # The whole-project landing page must not present the rejected V3 model as
     # though it were the only system or a live strategy.
