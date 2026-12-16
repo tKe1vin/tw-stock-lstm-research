@@ -7214,3 +7214,8 @@ Date,ticker,Daily_Sentiment,News_Count,Latest_News_Timestamp,Source_Status,Scori
 2026-12-15,2603.TW,0.9012,1,2026-12-14T22:11:17+08:00,observed_article,IDEA-CCNL/Erlangshen-Roberta-110M-Sentiment
 2026-12-15,2002.TW,0.0,0,,verified_no_matching_article,neutral_no_news
 2026-12-15,2891.TW,0.0,0,,verified_no_matching_article,neutral_no_news
+2026-12-16,2330.TW,0.145925,8,2026-12-16T11:53:07+08:00,observed_article,IDEA-CCNL/Erlangshen-Roberta-110M-Sentiment
+2026-12-16,2317.TW,0.9981,1,2026-12-15T15:06:50+08:00,observed_article,IDEA-CCNL/Erlangshen-Roberta-110M-Sentiment
+2026-12-16,2603.TW,0.0,0,,verified_no_matching_article,neutral_no_news
+2026-12-16,2002.TW,0.0,0,,verified_no_matching_article,neutral_no_news
+2026-12-16,2891.TW,0.9621,1,2026-12-15T23:54:11+08:00,observed_article,IDEA-CCNL/Erlangshen-Roberta-110M-Sentiment
