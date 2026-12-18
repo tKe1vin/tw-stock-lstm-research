@@ -394,6 +394,21 @@
       "missing_source_fields": [],
       "publication_evidence": "repository_signal_record",
       "legacy_csv_unchanged": true
+    },
+    "2026-12-18.csv": {
+      "file_sha256": "68fd3e93f366a21c04f23ea997e56fd37602b0db0d5410a7b19c35d0dde77050",
+      "recorded_created_at": "2026-12-18T23:58:46.725265+08:00",
+      "execution": {
+        "forecast_entry_date": "2026-12-21",
+        "scheduled_rebalance_date": "2026-12-28",
+        "trade_eligible": false,
+        "execution_anchor": "2026-11-06",
+        "execution_policy": "exact_previous_session_signal_only; no carry-forward"
+      },
+      "source_audit_status": "source_fields_present",
+      "missing_source_fields": [],
+      "publication_evidence": "repository_signal_record",
+      "legacy_csv_unchanged": true
     }
   },
   "note": "Retrospective audit only; present fields do not prove historical availability."
