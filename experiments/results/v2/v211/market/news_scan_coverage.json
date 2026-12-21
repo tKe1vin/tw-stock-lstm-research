@@ -534,6 +534,22 @@
       "news_provenance_path": "/home/runner/work/tw-stock-lstm-research/tw-stock-lstm-research/experiments/results/v2/v211/market/news_cache_provenance.jsonl",
       "derived_feature_rows_sha256": "88b9d91a4ae9d8645fc860e78a61d3fd5524176e0f620b67cb20f21bc5858a8b",
       "unverified_article_rows": 0
+    },
+    "2026-12-21": {
+      "source_contract": "cnyes_tw_stock_pagination_v2",
+      "source_contract_version": 2,
+      "acquisition_scan_id": "4aa4a20c11c6335200cf24502665b8184a242f95d8e96e37469deb35fad398e0",
+      "pagination_complete": true,
+      "source_start": "2026-12-18",
+      "source_end": "2026-12-21",
+      "completed_at": "2026-12-21T15:22:07.826010+08:00",
+      "available_at": "2026-12-21T15:22:07.826010+08:00",
+      "timestamp_kind": "observed_completion",
+      "provenance_status": "observed_at_recorded_time",
+      "scoring_provenance_status": "resolved_checkpoint_recorded",
+      "news_provenance_path": "/home/runner/work/tw-stock-lstm-research/tw-stock-lstm-research/experiments/results/v2/v211/market/news_cache_provenance.jsonl",
+      "derived_feature_rows_sha256": "b75e429d01c792f8e9f4dba85e4694e03ad3316120ba0aabddeb806282af05b8",
+      "unverified_article_rows": 0
     }
   },
   "acquisition_v2_scans": {
@@ -4797,6 +4813,364 @@
       },
       "skipped_previous_session_articles": 44,
       "deferred_future_session_articles": 49
+    },
+    "4aa4a20c11c6335200cf24502665b8184a242f95d8e96e37469deb35fad398e0": {
+      "contract": {
+        "source_contract": "cnyes_tw_stock_pagination_v2",
+        "version": 2,
+        "first_signal_session": "2026-12-07",
+        "acquisition_source": "scripts/news_acquisition_v2.py",
+        "acquisition_source_sha256": "d3603dbf594976884b2fda76751c94513b0682663a19ec53b9d327b8adbf62ab",
+        "pagination_contract_source_sha256": "8cacecdb53aac36af276a8e5b5f5085567dfc7e4bdb19242e5e4945dcd26edae",
+        "frozen_inference_binding_changed": false,
+        "scoring_source": "scripts/news_update.py",
+        "model_id": "IDEA-CCNL/Erlangshen-Roberta-110M-Sentiment",
+        "scorer_revision": "7c257c5cde3225d0789acfa8d67eb043289b0295",
+        "scoring_config": {
+          "text_scope": "api_title_summary",
+          "max_characters": 1600,
+          "max_tokens": 256,
+          "formula": "P(positive)-P(negative)",
+          "round_decimals": 4
+        }
+      },
+      "calendar_days": {
+        "2026-12-18": {
+          "source_contract": "cnyes_tw_stock_pagination_v2",
+          "calendar_day": "2026-12-18",
+          "endpoint": "https://api.cnyes.com/media/api/v1/newslist/category/tw_stock",
+          "fixed_query": {
+            "limit": 50,
+            "startAt": 1797523200,
+            "endAt": 1797609599
+          },
+          "articles": 73,
+          "pages": [
+            {
+              "current_page": 1,
+              "last_page": 3,
+              "per_page": 30,
+              "total": 73,
+              "returned_count": 30,
+              "fetched_at": "2026-12-21T15:21:50.892085+08:00",
+              "next_page_url": "/media/api/v1/newslist/category/tw_stock?page=2",
+              "query": {
+                "limit": 50,
+                "startAt": 1797523200,
+                "endAt": 1797609599,
+                "page": 1
+              },
+              "page_payload_sha256": "19b88b10f6ed0ddc7ec91aa4b81daa58e7962406725fb888d2db91e618836198",
+              "article_ids": [
+                "6698781",
+                "6698236",
+                "6698716",
+                "6698626",
+                "6698625",
+                "6698587",
+                "6698555",
+                "6698553",
+                "6698548",
+                "6698461",
+                "6698473",
+                "6698459",
+                "6698453",
+                "6698452",
+                "6698451",
+                "6698437",
+                "6698377",
+                "6698335",
+                "6698338",
+                "6698337",
+                "6698332",
+                "6698328",
+                "6698327",
+                "6698330",
+                "6698329",
+                "6698316",
+                "6698317",
+                "6698313",
+                "6698315",
+                "6698261"
+              ],
+              "article_ids_sha256": "724fb97ea64fc6045fbd5804f961604b5e83fa9b58a2562934b5577bd1019c7d"
+            },
+            {
+              "current_page": 2,
+              "last_page": 3,
+              "per_page": 30,
+              "total": 73,
+              "returned_count": 30,
+              "fetched_at": "2026-12-21T15:21:51.760592+08:00",
+              "next_page_url": "/media/api/v1/newslist/category/tw_stock?page=3",
+              "query": {
+                "limit": 50,
+                "startAt": 1797523200,
+                "endAt": 1797609599,
+                "page": 2
+              },
+              "page_payload_sha256": "6a9dc6daff874edfbf50e2cd9908888ab333039c51f45433f2622f22f937689d",
+              "article_ids": [
+                "6698260",
+                "6698258",
+                "6698256",
+                "6698257",
+                "6698241",
+                "6698158",
+                "6698237",
+                "6698231",
+                "6698159",
+                "6698121",
+                "6698138",
+                "6698122",
+                "6698057",
+                "6698044",
+                "6697990",
+                "6698036",
+                "6698025",
+                "6698016",
+                "6698009",
+                "6697992",
+                "6697978",
+                "6697979",
+                "6697973",
+                "6697935",
+                "6697916",
+                "6697889",
+                "6697877",
+                "6697864",
+                "6697850",
+                "6697813"
+              ],
+              "article_ids_sha256": "ce3e40648b2b1f843d727b49f6404b1feb9e01309ec4ed094aa1c31a8520bd78"
+            },
+            {
+              "current_page": 3,
+              "last_page": 3,
+              "per_page": 30,
+              "total": 73,
+              "returned_count": 13,
+              "fetched_at": "2026-12-21T15:21:52.446639+08:00",
+              "next_page_url": null,
+              "query": {
+                "limit": 50,
+                "startAt": 1797523200,
+                "endAt": 1797609599,
+                "page": 3
+              },
+              "page_payload_sha256": "5eea3a0569a5156324b371f1037dfb765b374adf9187a9ff468c02f1f1542547",
+              "article_ids": [
+                "6697737",
+                "6697736",
+                "6697718",
+                "6697721",
+                "6697701",
+                "6697696",
+                "6697688",
+                "6696703",
+                "6697647",
+                "6697624",
+                "6697623",
+                "6697553",
+                "6684814"
+              ],
+              "article_ids_sha256": "c43d75cdc5442020185df8374e56d9bb932a1a7e8169f7616fb2f08a36f6f123"
+            }
+          ],
+          "completed_at": "2026-12-21T15:21:52.446639+08:00",
+          "timestamp_kind": "observed_completion",
+          "pagination_complete": true
+        },
+        "2026-12-19": {
+          "source_contract": "cnyes_tw_stock_pagination_v2",
+          "calendar_day": "2026-12-19",
+          "endpoint": "https://api.cnyes.com/media/api/v1/newslist/category/tw_stock",
+          "fixed_query": {
+            "limit": 50,
+            "startAt": 1797609600,
+            "endAt": 1797695999
+          },
+          "articles": 19,
+          "pages": [
+            {
+              "current_page": 1,
+              "last_page": 1,
+              "per_page": 30,
+              "total": 19,
+              "returned_count": 19,
+              "fetched_at": "2026-12-21T15:21:53.100607+08:00",
+              "next_page_url": null,
+              "query": {
+                "limit": 50,
+                "startAt": 1797609600,
+                "endAt": 1797695999,
+                "page": 1
+              },
+              "page_payload_sha256": "cce906a7757c3f2a3a2b03fc04b0b7dba7ca29b0122a06836fad23f25ab8c0f2",
+              "article_ids": [
+                "6699326",
+                "6699239",
+                "6699209",
+                "6699145",
+                "6698549",
+                "6699016",
+                "6699141",
+                "6699068",
+                "6698785",
+                "6698523",
+                "6698754",
+                "6698984",
+                "6698690",
+                "6699018",
+                "6699017",
+                "6698777",
+                "6699000",
+                "6698917",
+                "6698898"
+              ],
+              "article_ids_sha256": "c0f1ee3e16e699c98fc7228616c50c850dfe6e17315935ea84f071e0ffa04bd5"
+            }
+          ],
+          "completed_at": "2026-12-21T15:21:53.100607+08:00",
+          "timestamp_kind": "observed_completion",
+          "pagination_complete": true
+        },
+        "2026-12-20": {
+          "source_contract": "cnyes_tw_stock_pagination_v2",
+          "calendar_day": "2026-12-20",
+          "endpoint": "https://api.cnyes.com/media/api/v1/newslist/category/tw_stock",
+          "fixed_query": {
+            "limit": 50,
+            "startAt": 1797696000,
+            "endAt": 1797782399
+          },
+          "articles": 7,
+          "pages": [
+            {
+              "current_page": 1,
+              "last_page": 1,
+              "per_page": 30,
+              "total": 7,
+              "returned_count": 7,
+              "fetched_at": "2026-12-21T15:21:53.461749+08:00",
+              "next_page_url": null,
+              "query": {
+                "limit": 50,
+                "startAt": 1797696000,
+                "endAt": 1797782399,
+                "page": 1
+              },
+              "page_payload_sha256": "f3f7fe0b59d57c5447e798ad62b68eeb23339e57197b5575d1041f4bc7311eb6",
+              "article_ids": [
+                "6699835",
+                "6699794",
+                "6699714",
+                "6699554",
+                "6698803",
+                "6698238",
+                "6698723"
+              ],
+              "article_ids_sha256": "9addb264c49907bc8d6727400227f4f6fd298cd918a44dbd9166959578d7a793"
+            }
+          ],
+          "completed_at": "2026-12-21T15:21:53.461749+08:00",
+          "timestamp_kind": "observed_completion",
+          "pagination_complete": true
+        },
+        "2026-12-21": {
+          "source_contract": "cnyes_tw_stock_pagination_v2",
+          "calendar_day": "2026-12-21",
+          "endpoint": "https://api.cnyes.com/media/api/v1/newslist/category/tw_stock",
+          "fixed_query": {
+            "limit": 50,
+            "startAt": 1797782400,
+            "endAt": 1797868799
+          },
+          "articles": 37,
+          "pages": [
+            {
+              "current_page": 1,
+              "last_page": 2,
+              "per_page": 30,
+              "total": 37,
+              "returned_count": 30,
+              "fetched_at": "2026-12-21T15:21:54.101490+08:00",
+              "next_page_url": "/media/api/v1/newslist/category/tw_stock?page=2",
+              "query": {
+                "limit": 50,
+                "startAt": 1797782400,
+                "endAt": 1797868799,
+                "page": 1
+              },
+              "page_payload_sha256": "d26889ca30aca49d544cd9e7c12870a13d484724715e9b0270d404b7afa1da4a",
+              "article_ids": [
+                "6700388",
+                "6700379",
+                "6700349",
+                "6698784",
+                "6700370",
+                "6700344",
+                "6700345",
+                "6700301",
+                "6700284",
+                "6700283",
+                "6700252",
+                "6700262",
+                "6700247",
+                "6700242",
+                "6700241",
+                "6696434",
+                "6700205",
+                "6700185",
+                "6700202",
+                "6700187",
+                "6700161",
+                "6700154",
+                "6700130",
+                "6700138",
+                "6700132",
+                "6700092",
+                "6700083",
+                "6700078",
+                "6700002",
+                "6699990"
+              ],
+              "article_ids_sha256": "d755d2ae20d5bee878ca19f9f528bb9826b25aa2bdfc9eea39edcb6651471b46"
+            },
+            {
+              "current_page": 2,
+              "last_page": 2,
+              "per_page": 30,
+              "total": 37,
+              "returned_count": 7,
+              "fetched_at": "2026-12-21T15:21:54.689535+08:00",
+              "next_page_url": null,
+              "query": {
+                "limit": 50,
+                "startAt": 1797782400,
+                "endAt": 1797868799,
+                "page": 2
+              },
+              "page_payload_sha256": "bdb14bea8edf39405ee533d3a9cb82eae64c3f939ac40fad87776d979599fead",
+              "article_ids": [
+                "6697974",
+                "6699977",
+                "6699974",
+                "6699946",
+                "6699871",
+                "6699826",
+                "6699868"
+              ],
+              "article_ids_sha256": "f0aa52e63439b998d1ecfd6d5de9507cfc7bcae2604eed343384008ed86544ca"
+            }
+          ],
+          "completed_at": "2026-12-21T15:21:54.689535+08:00",
+          "timestamp_kind": "observed_completion",
+          "pagination_complete": true
+        }
+      },
+      "skipped_previous_session_articles": 24,
+      "deferred_future_session_articles": 8
     }
   },
   "acquisition_v2_feature_materializations": {
@@ -4867,6 +5241,13 @@
       "acquisition_scan_id": "e4a919dd1bb3d821d7d69cc6b466a8a784e67459296437525c4e3f4a9647251b",
       "derived_feature_rows_sha256": "88b9d91a4ae9d8645fc860e78a61d3fd5524176e0f620b67cb20f21bc5858a8b",
       "materialized_at": "2026-12-18T23:58:25.417992+08:00",
+      "timestamp_kind": "observed_completion",
+      "recovered": false
+    },
+    "2026-12-21": {
+      "acquisition_scan_id": "4aa4a20c11c6335200cf24502665b8184a242f95d8e96e37469deb35fad398e0",
+      "derived_feature_rows_sha256": "b75e429d01c792f8e9f4dba85e4694e03ad3316120ba0aabddeb806282af05b8",
+      "materialized_at": "2026-12-21T15:22:08.302296+08:00",
       "timestamp_kind": "observed_completion",
       "recovered": false
     }

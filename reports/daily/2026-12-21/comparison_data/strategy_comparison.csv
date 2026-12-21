@@ -1,0 +1,4 @@
+﻿Strategy_ID,ROI_Pct,Sharpe,MDD_Pct,Test_Days,As_Of_Date,Direction_Accuracy_Pct,Trade_Win_Rate_Pct,Protocol,Return_Basis
+444,2.78402761485943,0.3040960961992525,-16.484763358646514,150,2026-12-21,,,paired-444-core-allocation-v1,net_research_portfolio_fractional_shares
+555,-6.915394328046354,-0.7391103127968022,-12.712287901746844,150,2026-12-21,,,paired-444-core-allocation-v1,net_research_portfolio_fractional_shares
+^TWII benchmark,-4.011594170998356,0.0052337566261492,-27.67674778293245,150,2026-12-21,,,paired-444-core-allocation-v1,theoretical_price_index_no_costs_no_dividends

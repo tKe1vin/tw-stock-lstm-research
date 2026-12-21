@@ -1,0 +1,6 @@
+﻿Created_At,Run_ID,Run_Mode,Signal_Date,Target_Date,Ticker,Previous_Close,Predicted_Close,Predicted_Return_Pct,Target_Weight,Cash_Weight,Note
+2026-12-21T15:24:19.739326+08:00,20261221T152419739326,daily,2026-12-21,2026-12-22,2330.TW,2195.0,2270.216796875,3.426733342824595,0.2,0.0,"fixed-share reference, not actual drifted holdings or trade instruction"
+2026-12-21T15:24:19.739326+08:00,20261221T152419739326,daily,2026-12-21,2026-12-22,2317.TW,228.0,224.67457580566406,-1.458519383480672,0.2,0.0,"fixed-share reference, not actual drifted holdings or trade instruction"
+2026-12-21T15:24:19.739326+08:00,20261221T152419739326,daily,2026-12-21,2026-12-22,2603.TW,262.0,262.9493408203125,0.3623438245467625,0.2,0.0,"fixed-share reference, not actual drifted holdings or trade instruction"
+2026-12-21T15:24:19.739326+08:00,20261221T152419739326,daily,2026-12-21,2026-12-22,2002.TW,17.549999237060547,17.412878036499023,-0.7813174160826386,0.2,0.0,"fixed-share reference, not actual drifted holdings or trade instruction"
+2026-12-21T15:24:19.739326+08:00,20261221T152419739326,daily,2026-12-21,2026-12-22,2891.TW,55.29999923706055,71.43561553955078,29.17833006347781,0.2,0.0,"fixed-share reference, not actual drifted holdings or trade instruction"
