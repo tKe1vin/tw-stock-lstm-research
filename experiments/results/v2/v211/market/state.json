@@ -279,6 +279,15 @@
       "news_provenance_status": "observed_at_recorded_time",
       "news_provenance_path": "/home/runner/work/tw-stock-lstm-research/tw-stock-lstm-research/experiments/results/v2/v211/market/news_cache_provenance.jsonl",
       "news_available_at": "2026-12-23T15:20:33.985776+08:00"
+    },
+    "2026-12-24": {
+      "ready_at": "2026-12-24T15:30:40.336948+08:00",
+      "price_sha256": "cba62c3681d151673fda08fb85df1e28f65f512ecdb538c9855b334c9784fc7d",
+      "sentiment_sha256": "fc02105bac3fbe1d0a686dcff05ed098f76a85250eec563e43cad48b54c2e241",
+      "fetched_at_kind": "observed_completion",
+      "news_provenance_status": "observed_at_recorded_time",
+      "news_provenance_path": "/home/runner/work/tw-stock-lstm-research/tw-stock-lstm-research/experiments/results/v2/v211/market/news_cache_provenance.jsonl",
+      "news_available_at": "2026-12-24T15:30:40.252240+08:00"
     }
   }
 }

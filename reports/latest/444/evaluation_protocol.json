@@ -1,7 +1,7 @@
 {
   "protocol_version": "lstm-evaluation-v1",
   "strategy_id": "444_univariate_fixed",
-  "as_of_date": "2026-12-23",
+  "as_of_date": "2026-12-24",
   "price_auto_adjust": false,
   "initial_capital": 100000.0,
   "broker_fee_rate": 0.001425,
@@ -14,7 +14,6 @@
   "risk_free_rate": 0.0,
   "direction_zero_tolerance_pct": 1e-08,
   "test_target_dates": [
-    "2026-05-19",
     "2026-05-20",
     "2026-05-21",
     "2026-05-22",
@@ -163,12 +162,12 @@
     "2026-12-18",
     "2026-12-21",
     "2026-12-22",
-    "2026-12-23"
+    "2026-12-23",
+    "2026-12-24"
   ],
-  "test_target_dates_sha256": "63bc8bd51868e6d5ce8b483cd459c765e0ee13bc87e23dc75b2aca18546d046c",
-  "price_panel_sha256": "1c3b68e6fc08b0b4b7c5920c4d82c95b7d26d0d92772ebff7d4e7570e46edc6a",
+  "test_target_dates_sha256": "42b5c3dcd06a0b772d05e7951861e421307c0e12ac9e5d1ed5e8fb145033eb7e",
+  "price_panel_sha256": "b5d262af62a4f8db311fcc096e071220761f95c98b1a78283226ae823346cb74",
   "validation_target_dates": [
-    "2026-02-09",
     "2026-02-10",
     "2026-02-11",
     "2026-02-23",
@@ -227,7 +226,8 @@
     "2026-05-13",
     "2026-05-14",
     "2026-05-15",
-    "2026-05-18"
+    "2026-05-18",
+    "2026-05-19"
   ],
   "test_predictions_not_trading_profit": true,
   "training_start_444": "2014-01-16",
