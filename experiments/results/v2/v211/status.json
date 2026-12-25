@@ -39,7 +39,7 @@
     "rebalance_today": false,
     "reason": "today_not_in_prices",
     "first_execution": "2026-11-06",
-    "today": "2026-12-25"
+    "today": "2026-12-26"
   },
   "labels_matured_today": [
     "2026-12-16"
@@ -204,7 +204,7 @@
     "context_source": "v211_market",
     "tracker_downloads_data": false
   },
-  "clock": "2026-12-25T15:44:32.884545+08:00",
+  "clock": "2026-12-26T00:50:50.233315+08:00",
   "maintenance_only": true,
-  "maintenance_updated_at": "2026-12-25T15:44:32.884545+08:00"
+  "maintenance_updated_at": "2026-12-26T00:50:50.233315+08:00"
 }
