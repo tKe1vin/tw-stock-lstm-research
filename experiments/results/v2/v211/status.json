@@ -3,7 +3,7 @@
   "error": null,
   "data_updated_through_latest_completed_session": true,
   "data": {
-    "prices_through": "2026-12-28",
+    "prices_through": "2026-12-29",
     "price_names_on_last_day": [
       "2002.TW",
       "2317.TW",
@@ -12,9 +12,15 @@
       "2891.TW",
       "^TWII"
     ],
-    "context_source": "recorded_market_prices",
-    "tracker_downloads_data": false,
-    "feature_validation_performed": false
+    "official_sentiment_through": "2026-11-05",
+    "official_sentiment_missing_since_october": 0,
+    "last_day_features_complete": true,
+    "incomplete_tickers": [],
+    "frozen_window": 756,
+    "frozen_window_source": "v29c window_choices fold 16 validation Spearman 0.3067",
+    "weights_present_before_run": true,
+    "context_source": "v211_market",
+    "tracker_downloads_data": false
   },
   "model_version": "rolling_selected_fold16_window756_carried",
   "model_sha256": "53a1467fdba66e7f22a45e5f2fbc1cb78fc99825b15d516b3e7153d7bfc28144",
@@ -22,41 +28,40 @@
   "signal": {
     "publish": true,
     "reason": "today_close_is_stored",
-    "completed_session": "2026-12-28",
-    "path": "experiments/results/v2/v211/daily/2026-12-28.csv",
-    "created_at": "2026-12-28T16:16:37.395155+08:00",
+    "completed_session": "2026-12-29",
+    "path": "experiments/results/v2/v211/daily/2026-12-29.csv",
+    "created_at": "2026-12-29T16:25:50.777569+08:00",
     "reread_rows": 5,
-    "planned_execution": "2026-12-29",
-    "forecast_entry_date": "2026-12-29",
+    "planned_execution": "2026-12-30",
+    "forecast_entry_date": "2026-12-30",
     "scheduled_rebalance_date": "2027-01-05",
     "trade_eligible": false,
     "execution_anchor": "2026-11-06",
     "execution_policy": "exact_previous_session_signal_only; no carry-forward"
   },
-  "signal_published": false,
+  "signal_published": true,
   "rebalance_today": false,
   "rebalance": {
     "rebalance_today": false,
-    "reason": "today_not_in_prices",
+    "reason": "every_5_sessions_from_first_fill",
     "first_execution": "2026-11-06",
-    "today": "2026-12-29"
+    "today": "2026-12-29",
+    "required_signal_date": null,
+    "required_signal_present": false,
+    "signal_carry_forward_allowed": false
   },
   "labels_matured_today": [
-    "2026-12-17"
+    "2026-12-18"
   ],
-  "scorable_signal_days": 26,
+  "scorable_signal_days": 27,
   "immature_predictions": 30,
   "scoring": {
-    "matured_signal_days": 26,
+    "matured_signal_days": 27,
     "pending_predictions": 30,
     "matured_today": [
-      "2026-12-17"
+      "2026-12-18"
     ],
     "pending_labels": [
-      {
-        "signal": "2026-12-18",
-        "label_end": "2026-12-29"
-      },
       {
         "signal": "2026-12-21",
         "label_end": "2026-12-30"
@@ -76,51 +81,55 @@
       {
         "signal": "2026-12-28",
         "label_end": "2027-01-06"
+      },
+      {
+        "signal": "2026-12-29",
+        "label_end": "2027-01-07"
       }
     ],
-    "next_label_end": "2026-12-29",
+    "next_label_end": "2026-12-30",
     "metrics": {
-      "Direction_Accuracy": 0.5076923076923077,
-      "Balanced_Accuracy": 0.5234375,
+      "Direction_Accuracy": 0.5037037037037037,
+      "Balanced_Accuracy": 0.5223880597014925,
       "True_Positive_Rate": 1.0,
-      "True_Negative_Rate": 0.046875,
-      "Positive_Rate": 0.9769230769230769,
-      "Up_Rate": 0.4846153846153846,
+      "True_Negative_Rate": 0.04477611940298507,
+      "Positive_Rate": 0.9777777777777777,
+      "Up_Rate": 0.48148148148148145,
       "Prediction_Zero_Rate": 0.0,
-      "Actual_Zero_Rate": 0.023076923076923078,
-      "MAE": 4.655514150321867,
-      "RMSE": 5.677038833145707,
-      "Cross_Section_Spearman": -0.1692307692307692,
-      "Matured_Signal_Days": 26,
+      "Actual_Zero_Rate": 0.022222222222222223,
+      "MAE": 4.551529241480023,
+      "RMSE": 5.587245542989619,
+      "Cross_Section_Spearman": -0.17407407407407405,
+      "Matured_Signal_Days": 27,
       "Label_Overlap_Sessions": 5
     }
   },
   "book": {
     "status": "updated",
     "first_fill_completed": true,
-    "signals": 32,
+    "signals": 33,
     "rebalance_is_every": 5,
     "prediction_is": "daily",
     "fill_price": "next_session_close",
-    "sessions": 36,
-    "open_nav": 96830.25756686469,
-    "cash_weight": 0.5000000000000002,
+    "sessions": 37,
+    "open_nav": 97790.9590826007,
+    "cash_weight": 0.49508798397751425,
     "entry_cost": 122.2480200972252
   },
   "first_fill_completed": true,
-  "next_label_date": "2026-12-29",
+  "next_label_date": "2026-12-30",
   "review": {
     "minimum_matured_signal_days": 60,
-    "matured_signal_days": 26,
+    "matured_signal_days": 27,
     "ready_for_first_review": false,
     "recommend_replace_official_555": false,
     "reason": "60 個重疊的五日標籤只是最低觀察數。程式不能更換正式 555。"
   },
   "fetch": {
     "ready_to_predict": true,
-    "completed_session": "2026-12-28",
-    "clock": "2026-12-28T16:16:27.806944+08:00",
-    "run_started_at": "2026-12-28T16:16:27.806944+08:00",
+    "completed_session": "2026-12-29",
+    "clock": "2026-12-29T16:25:42.695343+08:00",
+    "run_started_at": "2026-12-29T16:25:42.695343+08:00",
     "prices_ready": true,
     "sentiment_ready": true,
     "price_source": "yfinance unadjusted Close",
@@ -135,17 +144,17 @@
     "news_provenance_schema_version": 1,
     "appended_price_dates": [],
     "appended_sentiment_dates": [],
-    "prices_through": "2026-12-28",
-    "price_sha256": "9aa20c575938d8e69f2d83ba769741de11c8346da91ca352662f852c4097891b",
-    "sentiment_through": "2026-12-28",
-    "sentiment_sha256": "3cbf0d3aad88c6d94fa8a468e09051337646331ba6d032575f9a250f0a587563",
+    "prices_through": "2026-12-29",
+    "price_sha256": "9ca27ce56ae2cd2875484bf838dbceaa8b14a2a0ecad017aaa3c6324cdf23959",
+    "sentiment_through": "2026-12-29",
+    "sentiment_sha256": "67f0c2db4c712cc380db76c1331eb93f0e706306fc5451f210ea9e9c177b04f4",
     "gate": "ready",
-    "fetched_at": "2026-12-28T16:16:07.137912+08:00",
+    "fetched_at": "2026-12-29T16:25:25.494981+08:00",
     "fetched_at_kind": "observed_completion",
     "news_provenance_status": "observed_at_recorded_time",
     "news_scoring_provenance_status": "resolved_checkpoint_recorded",
     "news_provenance_path": "/home/runner/work/tw-stock-lstm-research/tw-stock-lstm-research/experiments/results/v2/v211/market/news_cache_provenance.jsonl",
-    "news_available_at": "2026-12-28T16:16:07.028310+08:00",
+    "news_available_at": "2026-12-29T16:25:25.408923+08:00",
     "official_price_changed_since_seed": true,
     "official_sentiment_changed_since_seed": true,
     "news_acquisition_implementation": {
@@ -171,10 +180,10 @@
       "valid": true,
       "reason": "validated_complete_pagination",
       "source_contract": "cnyes_tw_stock_pagination_v2",
-      "acquisition_scan_id": "8a8452859b7ce3e830327daa51f63ef0996abc19b30586cfe93c748e22c99df3",
-      "source_available_at": "2026-12-28T16:16:06.336581+08:00",
-      "available_at": "2026-12-28T16:16:07.028310+08:00",
-      "derived_feature_rows_sha256": "c49029cf0e5488233b0ccd124b771f940e87bdc57c18df47ac15462264cebc44"
+      "acquisition_scan_id": "e8f98b84f1642e6e29ea07066b29a572b6dd28efd194f67c9b8feca2150838ff",
+      "source_available_at": "2026-12-29T16:25:25.191628+08:00",
+      "available_at": "2026-12-29T16:25:25.408923+08:00",
+      "derived_feature_rows_sha256": "8883e54f05bdbf5af8ed6b8ebbb6d631caa4b5e2a86f3d82b502fb50c924dc6a"
     },
     "news_acquisition_contract": "cnyes_tw_stock_pagination_v2",
     "source_completeness": "validated_complete_pagination",
@@ -183,28 +192,5 @@
   },
   "risk_cap": 0.5,
   "official_555_replacement": false,
-  "tracker_downloads_data": false,
-  "last_prediction_data": {
-    "prices_through": "2026-12-28",
-    "price_names_on_last_day": [
-      "2002.TW",
-      "2317.TW",
-      "2330.TW",
-      "2603.TW",
-      "2891.TW",
-      "^TWII"
-    ],
-    "official_sentiment_through": "2026-11-05",
-    "official_sentiment_missing_since_october": 0,
-    "last_day_features_complete": true,
-    "incomplete_tickers": [],
-    "frozen_window": 756,
-    "frozen_window_source": "v29c window_choices fold 16 validation Spearman 0.3067",
-    "weights_present_before_run": true,
-    "context_source": "v211_market",
-    "tracker_downloads_data": false
-  },
-  "clock": "2026-12-29T07:31:48.818904+08:00",
-  "maintenance_only": true,
-  "maintenance_updated_at": "2026-12-29T07:31:48.818904+08:00"
+  "tracker_downloads_data": false
 }
